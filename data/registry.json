@@ -355,6 +355,7 @@
   "bertibertig/amped2-recomp": "2026-10-25T15:36:27.479Z",
   "bertibertig/ssx3-recomp": "2026-10-25T15:36:27.479Z",
   "bertrandom/skyroads-pocket": "2026-11-20T07:31:34.975Z",
+  "berzerker96/resonance-vr": "2026-11-29T13:36:16.214Z",
   "berzerker96/witcher2-vr": "2026-11-17T23:34:42.428Z",
   "betotron/maxpayne2vr-release": "2026-10-25T15:36:27.479Z",
   "beveltipdrip/medievil_2019_pc_port": "2026-11-10T02:48:55.931Z",
@@ -733,6 +734,7 @@
   "davewongillies/mister-tailscale": "2026-10-26T15:18:29.150Z",
   "davewongillies/mister-update_stv": "2026-10-26T15:18:29.150Z",
   "david419kr/mahoyo-steam-android-port": "2026-11-23T00:58:07.892Z",
+  "davidciglesias/queens-domain-vr": "2026-11-29T13:36:16.214Z",
   "davidjoffe/dave_gnukem": "2026-11-13T01:13:49.326Z",
   "davidkalil10/heroes-lore-wind-of-soltia-recomp": "2026-11-23T14:59:46.330Z",
   "davidkalil10/heroes-lore-zero-recomp": "2026-11-23T14:59:46.330Z",
@@ -3419,6 +3421,7 @@
   "rhobiusvoid/noisyfairy-gbocf-windows-experimental": "2026-11-20T17:03:06.972Z",
   "rhythia/client": "2026-11-25T00:54:42.170Z",
   "rhythmerc/xelee": "2026-10-27T05:17:56.999Z",
+  "ridgeracerforever/ridgeracertype4modernized": "2026-11-29T13:36:16.214Z",
   "rigaz29/ascension-r": "2026-11-13T01:13:49.326Z",
   "rigsofrods/rigs-of-rods": "2026-11-19T01:55:00.306Z",
   "rinnegatamante/crash-team-racing-high-octane": "2026-10-23T22:25:39.434Z",
@@ -3779,6 +3782,7 @@
   "ssunnking/zeldawwhdrecompandroid---enhanced": "2026-10-25T15:36:27.479Z",
   "st4rwhx/resident-evil-4-native-port": "2026-10-28T15:14:34.148Z",
   "stanriders/ks-summersclover": "2026-10-25T15:36:27.479Z",
+  "stargate-redial/alliance-redial": "2026-11-29T13:36:16.214Z",
   "starkindustriesfinest/ultimatealliancepc": "2026-11-26T14:03:56.403Z",
   "starkka15/skylanders-sa-pc": "2026-11-28T00:08:01.571Z",
   "starkka15/spyro-aht-pc": "2026-11-10T02:48:55.931Z",
@@ -5232,6 +5236,35 @@
    },
    "autoFollow": true
   },
+  "berzerker96/resonance-vr": {
+   "id": "berzerker96/resonance-vr",
+   "name": "Resonance VR",
+   "game": "Resonance VR",
+   "categories": [
+    "Other",
+    "VR Ports"
+   ],
+   "type": "port",
+   "tags": [
+    "VR"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "BerZerker96/Resonance-VR"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "Resonance: A Plague Tale Legacy VR Performance / New Stereo 3D VR Mod with 1st Person Mode",
+    "url": "https://www.youtube.com/watch?v=RKNjPCgAqII",
+    "source": "YouTube: NotAGameAddict",
+    "date": "2026-11-29T11:07:33.000Z"
+   },
+   "autoFollow": true
+  },
   "berzerker96/witcher2-vr": {
    "id": "berzerker96/witcher2-vr",
    "name": "Witcher2 VR",
@@ -6420,6 +6453,35 @@
     "date": "2026-10-26T15:18:29.150Z"
    },
    "autoFollow": false
+  },
+  "davidciglesias/queens-domain-vr": {
+   "id": "davidciglesias/queens-domain-vr",
+   "name": "queens domain vr",
+   "game": "queens domain vr",
+   "categories": [
+    "Other",
+    "VR Ports"
+   ],
+   "type": "port",
+   "tags": [
+    "VR"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "davidciglesias/queens-domain-vr"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "Queen's Domain VR - UEVR Mod and Profile with 6DOF Motion Controls, Native Stereo, Head-Tracking",
+    "url": "https://www.youtube.com/watch?v=opgjWbZ6hg8",
+    "source": "YouTube: FastLawyer",
+    "date": "2026-11-29T04:10:57.000Z"
+   },
+   "autoFollow": true
   },
   "decompals/ido-static-recomp": {
    "id": "decompals/ido-static-recomp",
@@ -16823,6 +16885,7 @@
   "bucklebean/deusexhrvr": "2026-11-20",
   "cannolihq/cannoli": "2026-11-18",
   "cbepx-me/anbernic-h700-rg-xx-stockos-modification": "2026-11-28",
+  "chaputranslations/meremanoidenglishpatch": "2026-11-29",
   "chaputranslations/ningyonorakuinenglishpatch": "2026-11-02",
   "charlottecross1998/awesome-game-decompilations": "2026-10-23",
   "clownacy/clownassembler": "2026-10-23",
@@ -17040,6 +17103,7 @@
   "xemu-project/xemu": "2026-11-02",
   "xusheng6/breaking_encrypted_usb_drives_with_ttd": "2026-11-01",
   "yuvi-app/doc-le-english-translation": "2026-10-23",
+  "zaparooproject/zaparoo-frontend": "2026-11-29",
   "zerophone/zerophone-mod-pcbs": "2026-11-13",
   "zetarancio/zlyme": "2026-10-31",
   "zoe-araujo03/nvidia-dlss-2-win": "2026-11-23",

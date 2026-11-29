@@ -1,6 +1,114 @@
 {
  "articles": [
   {
+   "title": "Donkey Kong Bananza unofficial PC port gains NVIDIA DLSS Frame Generation support",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS2R2V3RHR1JrcWQ4SS01Yi1ZLU1hU3hkQ3loYnhTdUZTWWNhem9ReERoNmRPdVBzb2dOSTFnWWlFRXZLWmxKNVJ4c0E1dUlhTkZ5N2FlRmdrZjhZM1JjX0pVRWJUSnJWeXExZTB6LUFBb3lHaEgtUDNJd2Vac1otdGo2SFBvQTVZblVES25sNGh3aklQcV9Od3FNNlg5TEJab21iZ1VMdXI5alBoUUE?oc=5",
+   "date": "2026-11-29T13:18:01.000Z",
+   "source": "Google News",
+   "outlet": "VideoCardz.com",
+   "summary": "",
+   "image": null,
+   "text": "Donkey Kong Bananza unofficial PC port gains NVIDIA DLSS Frame Generation support - VideoCardz.com Donkey Kong Bananza unofficial PC port gains NVIDIA DLSS Frame Generation support VideoCardz.com",
+   "repos": [],
+   "firstSeen": "2026-11-29T13:36:16.214Z"
+  },
+  {
+   "title": "Daytona USA & Ridge Racer Type 4 with Ray Tracing, Demon's Souls PC Port & More! - 1",
+   "url": "https://www.youtube.com/watch?v=ifiIb1e3RjM",
+   "date": "2026-11-29T13:00:34.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Ways to Support the Channel (some affiliate links) EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a FightBox R10-Pro Arcade Stick with Trackball & Spinner USE CODE \"PixelCherryNinja\" for 10% OFF https://fightboxarcade.com/collections/best-sellers/products/fightbox-r10-pro-arcade-fight-stick",
+   "image": "https://i2.ytimg.com/vi/ifiIb1e3RjM/hqdefault.jpg",
+   "text": "Daytona USA & Ridge Racer Type 4 with Ray Tracing, Demon's Souls PC Port & More! - 1 Ways to Support the Channel (some affiliate links) EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a FightBox R10-Pro Arcade Stick with Trackball & Spinner USE CODE \"PixelCherryNinja\" for 10% OFF https://fightboxarcade.com/collections/best-sellers/products/fightbox-r10-pro-arcade-fight-stick-with-trackball-spinner-retro-game-controller-for-pc-ps3-switch Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa Welcome to Retro Rebuilds Weekly, your regular roundup of the latest developments in retro gaming decompilations, recompilations, PC ports, fan projects and more. Each episode brings together interesting projects from across the retro gaming scene, highlighting new developments, visual enhancements, updated releases and classic games finding a new lease of life on modern hardware. Subscribe for more retro gaming news, FPGA developments, preservation projects, decompilations, recompilations and PC ports. Find sources here https://pixelcherryninja.blogspot.",
+   "repos": [],
+   "firstSeen": "2026-11-29T13:36:16.214Z"
+  },
+  {
+   "title": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
+   "date": "2026-11-29T13:00:00.000Z",
+   "source": "Tom's Hardware",
+   "outlet": "Tom's Hardware",
+   "summary": "An Nvidia Game Ready Driver Update caused the GCC app to introduce stutters to the rhythm of its RGB display.",
+   "image": "https://cdn.mos.cms.futurecdn.net/K5tKpca9KC6A7pq9PQ7SzX-1920-80.jpg",
+   "text": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops Bilibili user 51972 discovered an issue causing performance drops brought on by the Gigabyte Control Center (GCC) app. Uniko’s Hardware shared the story on X , where the tech creator investigated a gaming PC that was apparently suffering from an unknown issue. The unit had an AMD Ryzen 7 9800X3D CPU and a Gigabyte RTX GPU, and it was initially thought that the problem was caused by an unexplained issue allegedly plaguing the 9800X3D, which some members of the Chinese gaming community call “AMDip.” However, upon deeper investigation, the 51972 team discovered that the stuttering problem matched the RGB effects delivered by the GCC. This led them to suspect that the issue was not with the processor, but with the GCC app causing some sort of interference. The problem apparently started after the installation of Nvidia Game Ready Driver 595.71, which was released to fix an issue in the game The Ascent . Although this update fixed an intermittent black bar issue in the title, it has also reportedly caused some interference in the GCC’s communications pipeline to the GPU’s MCU to control its RGB lighting. The team then used AI tools to reverse engineer the GCC app and created a workaround that stopped the two workloads — the main GPU driver and the RGB lighting control — from conflicting with each other. What’s more interesting, though, is that the team reported the problem and their solution to Gigabyt",
+   "repos": [],
+   "firstSeen": "2026-11-29T13:36:16.214Z"
+  },
+  {
+   "title": "Flood of AI-coded games cancels this year’s Atari Homebrew Awards",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai",
+   "date": "2026-11-29T12:30:00.000Z",
+   "source": "Tom's Hardware",
+   "outlet": "Tom's Hardware",
+   "summary": "ZeroPage Homebrew has canceled the ninth Atari Homebrew Awards, citing a flood of AI-made games and no fair way to judge AI use.",
+   "image": "https://cdn.mos.cms.futurecdn.net/NAY7RcgAPARmxyLDSaGNDR-1920-80.jpg",
+   "text": "Flood of AI-coded games cancels this year’s Atari Homebrew Awards The ninth annual Atari Homebrew Awards, which honor new games hobbyists make for classic Atari consoles and computers, have been canceled this year over the abundance of AI-made games, according to a post by ZeroPage Homebrew host James Earl O’Brien. He says he’s found that most developers used AI at some level, and some have even been “releasing multiple games a week,” which has made it more difficult to judge and qualify games. He has no interest in giving awards out to “the output of large language models [but rather] only to humans who coded their own games.” AI tools have changed retro game development “dramatically this year” with a “flood of new AI games,” creating “no path forward” aside from suspending the show. It’s not just AI-assisted creation but the tools being part of the process from testing to creating a game “whole cloth without one typed line of code.” Setting AI-specific rules makes sense, but doing something like banning all AI would disqualify “a large swath of extremely talented coders,” who may have used the technology only in minor ways, such as automating repetitive tasks. Allowing all AI equally has its problems, as fully AI-coded games “made in a few days” would compete with hand-coded games “programmed over many months.” Threading the needle between the two has to rely on more than just the honor system, as some developers “would not say whether AI was used even after several pointe",
+   "repos": [],
+   "firstSeen": "2026-11-29T13:36:16.214Z"
+  },
+  {
+   "title": "Ray tracing in the unofficial PC port of GTA 6 has been accelerated to 25 frames per second on the RTX 5070.",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYm42aWVudkR3RkUtR00xZldEV1RIOHFuREFRbkp3MVdhTzhvODVIU0F3dlEtaHJraTg1V2pmbWJrUW1wN0R4cG1RZXRWYlN2ZHd4Y2oyRkZzZkxzUXYxZFdoYVBUMENVMzB4UWt2VWFJcWk4T1dvWWhOTUZteldNeVhGemhuQllodWFlaVZFOWdHUFZVOHctcC16eC1wU0pmY1Y5TFJNSVpXQ3VickZUSW55VXZUUjRoaGtueTBFdmpkN3pFNGc?oc=5",
+   "date": "2026-11-29T11:39:56.000Z",
+   "source": "Google News",
+   "outlet": "GameGPU",
+   "summary": "",
+   "image": null,
+   "text": "Ray tracing in the unofficial PC port of GTA 6 has been accelerated to 25 frames per second on the RTX 5070. - GameGPU Ray tracing in the unofficial PC port of GTA 6 has been accelerated to 25 frames per second on the RTX 5070. GameGPU",
+   "repos": [],
+   "firstSeen": "2026-11-29T13:36:16.214Z"
+  },
+  {
+   "title": "Forget vibe coded recomps and bask in the human efforts to translate a mermaid RPG and resurrect White Knight Chronicles II's online play from a 13 year slumber",
+   "url": "https://readonlymemo.com/white-knight-chronicles-2-online-servers-mermanoid-translation-interview/",
+   "date": "2026-11-29T11:34:00.000Z",
+   "source": "ReadOnlyMemo",
+   "outlet": "ReadOnlyMemo",
+   "summary": "This issue: a beefy fan translation interview and the new most popular game on emulated PSN.",
+   "image": "https://cdn.synaps.media/readonlymemo/content/images/2026/11/wk2-head.jpg",
+   "text": "Forget vibe coded recomps and bask in the human efforts to translate a mermaid RPG and resurrect White Knight Chronicles II's online play from a 13 year slumber You're safe here, Read Only Memo fam: While the rest of the world is playing GTA 6, it's okay for you to admit that what you're really jonesing for right now is either a 15-year old MMO-lite RPG that hasn't been playable online in 13 years, or an even finer vintage: a 27-year-old RPG set entirely underwater with a flair for the poetic. Starring mermaids, naturally. This is the stuff we're all here for, right? Well, I hope so, because that's what this issue is about! I considered diving deep into the GTA 6 recomp hole this week, but frankly the five minutes I spent in one Discord server seeing what I hope were children (they weren't children) asking in barely legible English if they could play the game on PS5 emulators yet put such a bad taste in myself that I had to tap out. Plus, honestly, my pal Morgan did a beautiful job breaking the whole situation down at PC Gamer this week, anyway. The race to port GTA 6 to PC, explained GTA 6 could be a PC game (illegally) in a matter of days. By the time my next issue rolls around in two weeks, one of these things may actually be dangerously close to competent. But it's also going to be legally thorny in far nastier ways than the Ocarina of Time recomps I was writing about last week, because the basis for most of the GTA 6 stuff right now is a leaked, very much illegal Xbox bu",
+   "repos": [
+    "github:ChapuTranslations/MeremanoidEnglishPatch",
+    "github:stenzek/duckstation",
+    "github:azahar-emu/azahar",
+    "github:Vita3K/Vita3K",
+    "github:MiSTer-devel/Vectrex_MiSTer",
+    "github:ZaparooProject/zaparoo-frontend"
+   ],
+   "firstSeen": "2026-11-29T13:36:16.214Z"
+  },
+  {
+   "title": "Resonance: A Plague Tale Legacy VR Performance / New Stereo 3D VR Mod with 1st Person Mode",
+   "url": "https://www.youtube.com/watch?v=RKNjPCgAqII",
+   "date": "2026-11-29T11:07:33.000Z",
+   "source": "YouTube: NotAGameAddict",
+   "outlet": "YouTube: NotAGameAddict",
+   "summary": "00:00 - VR gameplay 06:15 - VR gameplay with FPS overlay 12:52 - First person mode 17:24 - Game and VR settings Resonance VR mod was made by BerZerker96 - https://github.com/BerZerker96/Resonance-VR Resonance: A Plague Tale Legacy - https://store.steampowered.com/app/2713000/Resonance_A_Plague_Tale_Legacy/",
+   "image": "https://i3.ytimg.com/vi/RKNjPCgAqII/hqdefault.jpg",
+   "text": "Resonance: A Plague Tale Legacy VR Performance / New Stereo 3D VR Mod with 1st Person Mode 00:00 - VR gameplay 06:15 - VR gameplay with FPS overlay 12:52 - First person mode 17:24 - Game and VR settings Resonance VR mod was made by BerZerker96 - https://github.com/BerZerker96/Resonance-VR Resonance: A Plague Tale Legacy - https://store.steampowered.com/app/2713000/Resonance_A_Plague_Tale_Legacy/",
+   "repos": [
+    "github:BerZerker96/Resonance-VR"
+   ],
+   "firstSeen": "2026-11-29T13:36:16.214Z"
+  },
+  {
+   "title": "Queen's Domain VR - UEVR Mod and Profile with 6DOF Motion Controls, Native Stereo, Head-Tracking",
+   "url": "https://www.youtube.com/watch?v=opgjWbZ6hg8",
+   "date": "2026-11-29T04:10:57.000Z",
+   "source": "YouTube: FastLawyer",
+   "outlet": "YouTube: FastLawyer",
+   "summary": "I bought this game! Queen's Domain is a retro-fantasy action RPG with brutal combat and traversal-focused exploration. Queens Domain can be played in Virtual Reality with the UEVR Mod by Praydog (nightly version) / fork by Joey Hodge. Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/1799840/Queens_Domain/ Thank",
+   "image": "https://i4.ytimg.com/vi/opgjWbZ6hg8/hqdefault.jpg",
+   "text": "Queen's Domain VR - UEVR Mod and Profile with 6DOF Motion Controls, Native Stereo, Head-Tracking I bought this game! Queen's Domain is a retro-fantasy action RPG with brutal combat and traversal-focused exploration. Queens Domain can be played in Virtual Reality with the UEVR Mod by Praydog (nightly version) / fork by Joey Hodge. Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/1799840/Queens_Domain/ Thank you DavidCIglesias / Kalth Streil for this wonderful mod profile. FREE UEVR Mod profile here: https://github.com/davidciglesias/queens-domain-vr You can download the UEVR nightly build on Github here: https://github.com/praydog/UEVR-nightly Join the Flatscreen to VR modding community here: https://discord.com/invite/flat2vr Please join my Steam Curator Group here: https://steamcommunity.com/groups/CIVRI",
+   "repos": [
+    "github:davidciglesias/queens-domain-vr",
+    "github:praydog/UEVR-nightly"
+   ],
+   "firstSeen": "2026-11-29T13:36:16.214Z"
+  },
+  {
    "title": "4 jobs I hand to Claude Code that have nothing to do with writing software",
    "url": "https://www.xda-developers.com/x-jobs-i-hand-to-claude-code-that-have-nothing-to-do-with-writing-software/",
    "date": "2026-11-28T22:30:20.000Z",
@@ -516,6 +624,18 @@
    "text": "Grand Theft Auto VI Modded Multiplayer Runs at 25 to 30 FPS on the Unofficial PC Port, With Two Jason Duvals Sharing the Same Leonida - Wccftech Grand Theft Auto VI Modded Multiplayer Runs at 25 to 30 FPS on the Unofficial PC Port, With Two Jason Duvals Sharing the Same Leonida Wccftech",
    "repos": [],
    "firstSeen": "2026-11-27T14:02:07.469Z"
+  },
+  {
+   "title": "Shadow the Hedgehog Recompiled: Native PC Port Out Now",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnZUQ0hRNFJ4WjNJcGNUSHlhSFdoNkwtY1d5TzhmdVphNGlYZVh0a1FYaS1rYTZGRkR3TGs3Y09oWUlDOExJNkJUOUJZZDdIdWRNU2VBRHFvcFlYb0RxcTBKX1VwLWlPRWNnU0xVMlIxay1iSW5lZXB1b3BmYVY4dmRybW40M2JsN0t5czJEVEJHck9XZ05GWDFUZ3ZJQlhCZ2IwYnVSaTlLNnFxcEREQWFNQ2JnRlVwbUhXcWlqNGFHZw?oc=5",
+   "date": "2026-11-27T08:00:00.000Z",
+   "source": "Google News",
+   "outlet": "Broken Joysticks",
+   "summary": "",
+   "image": null,
+   "text": "Shadow the Hedgehog Recompiled: Native PC Port Out Now - Broken Joysticks Shadow the Hedgehog Recompiled: Native PC Port Out Now Broken Joysticks",
+   "repos": [],
+   "firstSeen": "2026-11-29T13:36:16.214Z"
   },
   {
    "title": "The CyberportVR Mod for This Game Has Improved Drastically and is Damn Near Perfect Now...",
