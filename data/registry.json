@@ -1,7 +1,7 @@
 {
  "meta": {
   "seededAt": "2026-10-25T14:56:57.670Z",
-  "lastSearchAt": "2026-11-29T01:25:53.593Z"
+  "lastSearchAt": "2026-11-29T22:44:55.090Z"
  },
  "firstSeen": {
   "00-evan/shattered-pixel-dungeon": "2026-11-18T07:43:56.086Z",
@@ -235,6 +235,7 @@
   "arichmondphoto/dragonwarrior4nesrecomp": "2026-11-01T15:19:44.427Z",
   "arieco57/bo3-recomp": "2026-11-28T00:08:01.571Z",
   "arkana-mechanika-studios/covert-action-enhanced": "2026-11-18T17:22:23.764Z",
+  "arkana-mechanika-studios/dark-sun-shattered-lands-enhanced": "2026-11-29T22:44:55.090Z",
   "arkana-mechanika-studios/darklands-restoration": "2026-11-15T21:07:03.522Z",
   "armaatus/maplethief-port": "2026-11-24T02:57:44.937Z",
   "armagetronad/armagetronad": "2026-10-27T14:45:45.436Z",
@@ -302,6 +303,7 @@
   "ausnick2001/openff3-enhanced": "2026-11-23T14:59:46.330Z",
   "awakenchan/lanternengine": "2026-10-25T15:36:27.479Z",
   "awesomedolphin/openfpga-spaceinvaders": "2026-10-25T15:56:57.670Z",
+  "awis13/liberty-pro-max": "2026-11-29T22:44:55.090Z",
   "awkitsune/tmc_macos": "2026-11-26T00:32:53.661Z",
   "ayozetr/bloodborne_linux": "2026-10-25T15:36:27.479Z",
   "aytp-lab/ueberkill---army-of-two-the-devil-s-cartel-pc-port": "2026-11-16T18:41:30.564Z",
@@ -762,6 +764,7 @@
   "decoryah/arcade-magicalcatadventure_nostradamus_mister": "2026-10-26T15:18:29.150Z",
   "decoryah/arcade-monstermaulers_mister": "2026-10-26T15:18:29.150Z",
   "decoryah/arcade-taitolsystem_mister": "2026-11-04T19:55:48.147Z",
+  "deez-coder/smo-android-port": "2026-11-29T22:44:55.090Z",
   "defaultdotcfg/rr2n": "2026-11-25T14:40:02.244Z",
   "defaultdotcfg/rushlauncher": "2026-11-23T00:58:07.892Z",
   "defaultdotcfg/xenorecomp": "2026-11-25T14:40:02.244Z",
@@ -771,6 +774,7 @@
   "defgenx/openfpga-saturn": "2026-11-10T21:51:16.482Z",
   "defgenx/openfpga-vic20": "2026-11-05T22:08:09.109Z",
   "deivid22srk/dk64-recomp-android": "2026-10-23T22:25:39.434Z",
+  "deivid22srk/naughtybear-restuff-android": "2026-11-29T22:44:55.090Z",
   "demonlorddio/asuras_wrath_recomp": "2026-11-25T14:40:02.244Z",
   "dennisabalo18-bot/red-dead-revolver-pc": "2026-11-06T21:38:46.246Z",
   "dennisabalo18-bot/yugioh-tdod-pc": "2026-11-28T16:59:43.721Z",
@@ -781,13 +785,19 @@
   "desaster/openfpga-pcxt": "2026-10-25T15:56:57.670Z",
   "desaster/openfpga-vector06c": "2026-10-25T15:56:57.670Z",
   "descentdevelopers/descent3": "2026-11-23T00:58:07.892Z",
+  "designgears/xsg-i-decomp": "2026-11-29T22:44:55.090Z",
+  "desm0nt/diablo3-port": "2026-11-29T22:44:55.090Z",
   "destinity13/timesplitters-2-native-recomp-windows-linux-steamdeck": "2026-11-11T22:54:38.255Z",
   "destroyjevski/supermario3dworld-vr": "2026-10-25T15:36:27.479Z",
   "dethrace-labs/dethrace": "2026-10-25T15:36:27.479Z",
+  "devall96/hyperbolic": "2026-11-29T22:44:55.090Z",
   "devall96/templefrog": "2026-11-19T01:55:00.306Z",
   "devall96/unchained": "2026-11-19T01:55:00.306Z",
+  "devnull9090/mjolnir-core": "2026-11-29T22:44:55.090Z",
   "devzer0d4y/megaman64recompiled-mobile": "2026-10-30T06:03:37.031Z",
   "df4l/fnvvr": "2026-10-25T15:36:27.479Z",
+  "dfdx047/dragon-burst": "2026-11-29T22:44:55.090Z",
+  "dfdx047/dragonblast": "2026-11-29T22:44:55.090Z",
   "dfdx047/zandatsu": "2026-11-28T00:08:01.571Z",
   "dgamermohammad09/friday-night-at-funkin-mono-engine": "2026-11-24T02:57:44.937Z",
   "dhaiwat10/cricket07-browser": "2026-10-24T18:51:55.727Z",
@@ -805,6 +815,7 @@
   "dimi-sama/orbitalspcrecomp": "2026-11-29T01:25:53.593Z",
   "dimovitus/sf-pc-port-linux": "2026-11-28T00:08:01.571Z",
   "dinosaurplanetrecomp/dino-recomp": "2026-10-23T22:25:39.434Z",
+  "dinzai/megaman_starforce_recomp": "2026-11-29T22:44:55.090Z",
   "dipshet/gracemeriarecomp": "2026-11-19T23:07:39.871Z",
   "dirtbagxon/model3emu-code-sinden": "2026-11-14T06:46:01.984Z",
   "discostarslayer/pcsx2-reliquary": "2026-11-14T20:48:58.968Z",
@@ -840,7 +851,9 @@
   "dos-ise/power-moon-recomp-k10": "2026-11-13T22:02:20.106Z",
   "dos-ise/settlers-remake": "2026-10-30T06:03:37.031Z",
   "dothacktranslate/dothack-recompilation": "2026-10-23T22:46:33.769Z",
+  "douglasjv/banjorecomp": "2026-11-29T22:44:55.090Z",
   "doukutsu-rs/doukutsu-rs": "2026-10-25T15:36:27.479Z",
+  "doutorraposo/moonpearl": "2026-11-29T22:44:55.090Z",
   "doyagu/ballanceplayer": "2026-11-19T23:07:39.871Z",
   "dpjudas/surrealengine": "2026-11-12T16:54:15.494Z",
   "dpt/the-great-escape-in-c": "2026-11-20T17:03:06.972Z",
@@ -904,6 +917,7 @@
   "dyreschlock/pocket-platform-images": "2026-10-26T15:18:29.150Z",
   "dyzz/srw64-recomp": "2026-10-25T15:36:27.479Z",
   "dzakyraf/pes2017-recomp": "2026-10-25T15:36:27.479Z",
+  "dzepdzep/wwe13-recomp-android": "2026-11-29T22:44:55.090Z",
   "dzierzan/opensa": "2026-11-07T06:15:55.641Z",
   "eandis/sdoj-recomp": "2026-10-25T15:36:27.479Z",
   "ebkr/r2modmanplus": "2026-11-15T06:50:56.415Z",
@@ -927,6 +941,7 @@
   "efroemling/ballistica": "2026-11-18T17:22:23.764Z",
   "egerion/open-atomic-bomberman-97": "2026-10-25T15:36:27.479Z",
   "eglantine-community/eglantine": "2026-11-19T01:55:00.306Z",
+  "ekosaputro14/genma-recomp-android": "2026-11-29T22:44:55.090Z",
   "ekspym/tekken6-native-online": "2026-10-23T22:25:39.434Z",
   "ekspym/tekken6-native-online-source": "2026-10-28T15:14:34.148Z",
   "elasota/aerofoil": "2026-10-25T15:36:27.479Z",
@@ -943,6 +958,7 @@
   "eliasm4r/wondersbeyondrecomp": "2026-11-16T18:41:30.564Z",
   "elie-0066/spr-recomp-project": "2026-11-17T23:34:42.428Z",
   "elkev118/ghostrecon2-recomp": "2026-11-01T15:19:44.427Z",
+  "elkiro1311/smrpg-recompiled-android": "2026-11-29T22:44:55.090Z",
   "elliotttate/bombermanrecomp": "2026-10-25T15:36:27.479Z",
   "elliotttate/dkc1recomp": "2026-10-23T22:25:39.434Z",
   "elliotttate/dkc2recomp": "2026-10-23T22:25:39.434Z",
@@ -1033,6 +1049,7 @@
   "fafarunner/fafarunner": "2026-11-10T02:48:55.931Z",
   "faligame/lost-odyssey-hd-remaster": "2026-10-24T18:51:55.727Z",
   "fallenazazel/btvs_recomp": "2026-11-24T02:57:44.937Z",
+  "fancypantalons/amphitere": "2026-11-29T22:44:55.090Z",
   "farmerarmor/deusexhrvr": "2026-10-25T15:36:27.479Z",
   "farmerarmor/hitmanabsolutionvr": "2026-10-25T19:08:26.092Z",
   "farmerarmor/kcd1vr": "2026-10-25T15:36:27.479Z",
@@ -1154,11 +1171,14 @@
   "gameordie007/star-wars-episode-i-racer-pcvr": "2026-10-25T15:36:27.479Z",
   "gameordie007/unreal-gold-vr": "2026-11-01T15:19:44.427Z",
   "gameordie007/unreal-tournament-99-vr": "2026-11-01T15:19:44.427Z",
+  "gamingfanboy365/smas-gba": "2026-11-29T22:44:55.090Z",
   "gascarcella/ddcb-pc_port": "2026-11-26T00:32:53.661Z",
   "gascarcella/dw2003recomp": "2026-11-10T21:51:16.482Z",
+  "gasqbduv/thps2x-handheld-ports": "2026-11-29T22:44:55.090Z",
   "gawkyorange5/bf2-vr": "2026-11-02T18:34:06.476Z",
   "gborgogno/a3vr-arma3": "2026-10-25T15:36:27.479Z",
   "gbsphenx/skproject": "2026-11-22T07:08:10.493Z",
+  "genissonemilio/futurama-android": "2026-11-29T22:44:55.090Z",
   "geno55/kigold-recomp": "2026-11-14T15:13:09.537Z",
   "geno55/wg3d-recomp": "2026-10-25T15:36:27.479Z",
   "genrythefox0/project-2099": "2026-10-23T22:25:39.434Z",
@@ -1212,6 +1232,8 @@
   "glkarin/com.n0n3m4.diii4a": "2026-11-07T14:57:40.219Z",
   "gloriouseggroll/squarehole360": "2026-11-11T22:54:38.255Z",
   "gm-0856/majin-recompile": "2026-11-08T06:21:14.020Z",
+  "gm0rk/arcade-atari-g1_pocket": "2026-11-29T22:44:55.090Z",
+  "gminustwo/bros35": "2026-11-29T22:44:55.090Z",
   "gminustwo/minustwo": "2026-10-27T14:45:45.436Z",
   "gminustwo/msr2ds": "2026-11-01T15:19:44.427Z",
   "gminustwo/otherm-recomp": "2026-11-25T14:40:02.244Z",
@@ -1227,6 +1249,7 @@
   "godofknife/tmsrecomp": "2026-11-25T14:40:02.244Z",
   "godotengine/godot": "2026-10-30T06:03:37.031Z",
   "goldoire/fefw-recomp": "2026-11-09T18:56:51.851Z",
+  "goldoire/pokeemerald-dualscreen": "2026-11-29T22:44:55.090Z",
   "goliathret/edgeoftimerecomp": "2026-10-23T22:25:39.434Z",
   "gonzorro/generalsvr": "2026-10-25T15:36:27.479Z",
   "gooberrf/alpinefaction": "2026-11-15T15:43:49.692Z",
@@ -1289,6 +1312,7 @@
   "hailey-ross/nativemons": "2026-11-06T07:02:43.643Z",
   "hajdeo/nhl24pc": "2026-11-04T00:42:58.054Z",
   "halmylyseas/vandalhearts-pcport": "2026-10-23T22:25:39.434Z",
+  "hapqe/ssbu-recomp": "2026-11-29T22:44:55.090Z",
   "harbourmasters/2ship2harkinian": "2026-10-23T22:25:39.434Z",
   "harbourmasters/ghostship": "2026-10-23T22:25:39.434Z",
   "harbourmasters/lighthouse": "2026-10-23T22:25:39.434Z",
@@ -1297,6 +1321,7 @@
   "harbourmasters/spaghettikart": "2026-10-23T22:25:39.434Z",
   "harbourmasters/starship": "2026-10-23T22:25:39.434Z",
   "harchvertelol/dangerous-dave-2-modification-edition": "2026-11-12T07:26:48.272Z",
+  "hardsilinder/fabledroid": "2026-11-29T22:44:55.090Z",
   "harmonyhoney/rota": "2026-11-18T07:43:56.086Z",
   "harold0777/eagle_five_recomp": "2026-11-28T00:08:01.571Z",
   "harpmudd/harpmudd.berzerk": "2026-10-25T15:56:57.670Z",
@@ -1360,6 +1385,7 @@
   "hk21x/pgr2-recomp": "2026-10-28T21:12:08.030Z",
   "hkmodd/pcsx2-mcp": "2026-10-23T22:46:33.769Z",
   "hkmodd/ps2-recomp-agent-skill": "2026-10-23T22:46:33.769Z",
+  "hllartyparty/waverace64recompforandroid": "2026-11-29T22:44:55.090Z",
   "hngamers191/ac1-vr-mod": "2026-11-29T01:25:53.593Z",
   "hochgeschwindigkeitsrennfahrer/black-mesa-vr": "2026-10-25T15:36:27.479Z",
   "hochgeschwindigkeitsrennfahrer/grand-theft-auto-iv-vr-mod": "2026-10-25T15:36:27.479Z",
@@ -1374,6 +1400,7 @@
   "hookmanuk/rpcs3": "2026-10-25T15:36:27.479Z",
   "hookshot/hookshot": "2026-11-17T02:59:38.190Z",
   "hopeaero/mlbpowerpros2008recomp": "2026-10-25T15:36:27.479Z",
+  "hoshi82/thecoingamevr": "2026-11-29T22:44:55.090Z",
   "hossez/fifa-world-cup-2014-recompiled": "2026-10-24T18:51:55.727Z",
   "hotwire114/jailbreak-recomp": "2026-11-16T18:41:30.564Z",
   "hoverbike51/star-ocean-integrity-and-faithlessness-ps4rt": "2026-11-03T02:28:07.541Z",
@@ -1392,6 +1419,11 @@
   "i12bp8/decomp.wtf": "2026-10-23T22:46:33.769Z",
   "i2kiselev/fm4-static-recomp": "2026-10-31T05:58:24.466Z",
   "iagodemacedo/openpoptb-macos": "2026-11-25T00:54:42.170Z",
+  "iamwilmar/castlevania-recomp": "2026-11-29T22:44:55.090Z",
+  "iamwilmar/mhs2-recomp": "2026-11-29T22:44:55.090Z",
+  "iamwilmar/p5r-recomp": "2026-11-29T22:44:55.090Z",
+  "iamwilmar/resonance-recomp": "2026-11-29T22:44:55.090Z",
+  "iamwilmar/xenoblade3-recomp": "2026-11-29T22:44:55.090Z",
   "iandrewjj/enchantedarmsrecomp": "2026-10-26T05:01:17.002Z",
   "icedomega13/houseofthedead2vrog": "2026-10-25T15:36:27.479Z",
   "icedomega13/strikehdcollection": "2026-10-26T05:01:17.002Z",
@@ -1406,6 +1438,7 @@
   "igawa6/dualsouls": "2026-10-25T15:36:27.479Z",
   "igawa6/harvestmoon64recomp": "2026-10-23T22:25:39.434Z",
   "igawa6/peanuts-native": "2026-11-28T16:59:43.721Z",
+  "igawa6/tomba2recompds": "2026-11-29T22:44:55.090Z",
   "ignzio/cb2-online": "2026-11-19T13:34:23.519Z",
   "ihatecompvir/band3_recomp": "2026-10-23T22:46:33.769Z",
   "ihhub/fheroes2": "2026-10-30T06:03:37.031Z",
@@ -1423,7 +1456,9 @@
   "imjustadudegamer/voyagerhm-android": "2026-11-23T00:58:07.892Z",
   "imjustadudegamer/voyagersp-android": "2026-11-23T00:58:07.892Z",
   "imnotsharingmyname/pcportastrobot": "2026-11-14T20:48:58.968Z",
+  "imrburn/wwe12-pc": "2026-11-29T22:44:55.090Z",
   "imrburn/wwe2k15-pc": "2026-11-04T00:42:58.054Z",
+  "imrburn/wwe2k17-pc": "2026-11-29T22:44:55.090Z",
   "imyourhuckleberryponcho/pokemon-xd-pc-port": "2026-11-12T07:26:48.272Z",
   "in0finite/sanandreasunity": "2026-11-20T07:31:34.975Z",
   "indicozy/razdor": "2026-11-05T12:33:40.140Z",
@@ -1490,6 +1525,7 @@
   "jacquesdupontd/port0r#virtua-cop-vr": "2026-10-23T22:25:39.434Z",
   "jacquesdupontd/port0r": "2026-10-25T15:36:27.479Z",
   "jacquesdupontd/zelda-inside-the-dream": "2026-11-15T21:07:03.522Z",
+  "jadepixel6865/unreal-engine-vr-mod": "2026-11-29T22:44:55.090Z",
   "jaenhanced/jaenhanced": "2026-11-24T02:57:44.937Z",
   "jaigner-hub/metroid-prime-4-recomp": "2026-11-13T01:13:49.326Z",
   "jaigner-hub/ocarina-of-time-recomp": "2026-11-08T20:37:47.848Z",
@@ -1502,15 +1538,21 @@
   "james2doyle/ffta-recomp": "2026-10-25T15:36:27.479Z",
   "janisc/openfpga-ngpc": "2026-10-25T15:56:57.670Z",
   "jarroddoyle/rogue-patcher": "2026-11-10T02:48:55.931Z",
+  "jarrodfeng/wwe2k14-recomp": "2026-11-29T22:44:55.090Z",
+  "jauidev/gears3recomp": "2026-11-29T22:44:55.090Z",
+  "jauidev/gearsrecomp": "2026-11-29T22:44:55.090Z",
+  "jauidev/halo3recomp": "2026-11-29T22:44:55.090Z",
   "jay-collins/infinite-undiscovery-recomp": "2026-11-26T00:32:53.661Z",
   "jay-day/rmg-k": "2026-10-25T15:36:27.479Z",
   "jaybiggsgmg/bfvr-battlefield-1942-vr-mod": "2026-10-25T15:36:27.479Z",
   "jayeldragon/blue-dragon-android": "2026-11-16T06:50:57.087Z",
+  "jayeldragon/paper-boat-android-port": "2026-11-29T22:44:55.090Z",
   "jaylikesbunda/crashofthetitans-wiicomp": "2026-10-31T05:58:24.466Z",
   "jaylikesbunda/lost-via-recomp": "2026-11-17T13:39:44.494Z",
   "jaylikesbunda/mindovermutant-wiicompiled": "2026-11-16T18:41:30.564Z",
   "jazzneo/marvel-ultimate-alliance-3-recomp": "2026-11-28T00:08:01.571Z",
   "jbalcomb/remom": "2026-11-16T18:41:30.564Z",
+  "jbcgames/sms-android": "2026-11-29T22:44:55.090Z",
   "jbond2003/cod2-bro-xberecomp": "2026-11-24T02:57:44.937Z",
   "jbusfield/submersedvr_bz": "2026-10-25T15:36:27.479Z",
   "jcoker85/mc2recomp": "2026-11-16T06:50:57.087Z",
@@ -1521,6 +1563,7 @@
   "jeddhor/gauntletdlredone": "2026-11-13T22:02:20.106Z",
   "jeddhor/obcr": "2026-11-14T20:48:58.968Z",
   "jedeyesniv-art/pacman-ce-pc-recomp": "2026-10-25T15:36:27.479Z",
+  "jedeyesniv-art/tempest-collection": "2026-11-29T22:44:55.090Z",
   "jedijosh920/swrots-pc": "2026-10-24T18:51:55.727Z",
   "jeff-1amstudios/skifree_sdl": "2026-11-13T22:02:20.106Z",
   "jeff-strutb/stuntracefx": "2026-11-16T18:41:30.564Z",
@@ -1777,6 +1820,7 @@
   "khasinski/parasite-eve-pc": "2026-10-31T05:58:24.466Z",
   "khasinski/rage-racer-pc": "2026-10-23T22:25:39.434Z",
   "khasinski/ridge-racer-type-4-pc": "2026-11-21T12:50:29.411Z",
+  "khorne-hub/4u-native": "2026-11-29T22:44:55.090Z",
   "kiexster/god-of-war-recomp": "2026-10-23T22:46:33.769Z",
   "kijenp/nier-gestalt-port": "2026-11-25T14:40:02.244Z",
   "kilnan/darkriftrecomp": "2026-11-25T00:54:42.170Z",
@@ -1929,6 +1973,7 @@
   "looking-glass-project/lookingglass": "2026-11-22T07:08:10.493Z",
   "looking-glassinsects/magicalpopnrecomp": "2026-11-13T22:02:20.106Z",
   "lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-": "2026-11-11T22:54:38.255Z",
+  "lootjunkieazza/nvforever": "2026-11-29T22:44:55.090Z",
   "lordsouth/psx-recomp-port": "2026-11-14T06:46:01.984Z",
   "loreanxavier/pt-pc": "2026-10-23T22:46:33.769Z",
   "lorendb/kaon": "2026-10-25T15:36:27.479Z",
@@ -2968,6 +3013,7 @@
   "patrickksmdev/eowrecomp": "2026-11-21T12:50:29.411Z",
   "patricksmill/romm-cli": "2026-11-24T02:57:44.937Z",
   "patricksmill/sml2-rs": "2026-10-30T06:03:37.031Z",
+  "patricksmill/uprisinghack": "2026-11-29T22:44:55.090Z",
   "patrickwieth/ymca": "2026-11-09T18:56:51.851Z",
   "paulcombal/mw2-recompiled": "2026-10-23T22:46:33.769Z",
   "paullodec/techbot": "2026-11-16T18:41:30.564Z",
@@ -3280,6 +3326,7 @@
   "quietclubgames/reburiki": "2026-11-13T22:02:20.106Z",
   "quietclubgames/rebusters2nd": "2026-11-23T14:59:46.330Z",
   "quietclubgames/relayer": "2026-11-09T18:56:51.851Z",
+  "quietclubgames/resho64": "2026-11-29T22:44:55.090Z",
   "qurious-pixel/smas_launcher": "2026-10-23T22:25:39.434Z",
   "qw-group/ezquake-source": "2026-11-23T14:59:46.330Z",
   "r0y00/xbox2windows": "2026-11-21T21:43:39.396Z",
@@ -3401,6 +3448,7 @@
   "retrodriven/streetrod2-pocket": "2026-11-02T06:28:55.587Z",
   "retrogameworld/diablo-iii-switch-recomp": "2026-11-19T23:07:39.871Z",
   "retrogameworld/forgotten-sands-android-recomp": "2026-11-28T16:59:43.721Z",
+  "retrogameworld/forgottensandsrecomp": "2026-11-29T22:44:55.090Z",
   "retronas/retronas": "2026-10-26T15:18:29.150Z",
   "retroportingtoolkit/psxrecomp": "2026-10-23T22:46:33.769Z",
   "retroportingtoolkit/retro-launcher": "2026-10-27T14:45:45.436Z",
@@ -3421,6 +3469,7 @@
   "rhobiusvoid/noisyfairy-gbocf-windows-experimental": "2026-11-20T17:03:06.972Z",
   "rhythia/client": "2026-11-25T00:54:42.170Z",
   "rhythmerc/xelee": "2026-10-27T05:17:56.999Z",
+  "ricky69gameplays69caballo/mario-kart-64-pc-ultimate": "2026-11-29T22:44:55.090Z",
   "ridgeracerforever/ridgeracertype4modernized": "2026-11-29T13:36:16.214Z",
   "rigaz29/ascension-r": "2026-11-13T01:13:49.326Z",
   "rigsofrods/rigs-of-rods": "2026-11-19T01:55:00.306Z",
@@ -3546,6 +3595,7 @@
   "saulob/shadow-of-the-beast-pc": "2026-11-29T01:25:53.593Z",
   "saulob/ssf2t-hd-remix-recompiled": "2026-10-23T22:25:39.434Z",
   "saulob/tmnt-turtles-in-time-reshelled-recompiled": "2026-11-08T20:37:47.848Z",
+  "scandro1d/jetpackjoyride-pc-recomp": "2026-11-29T22:44:55.090Z",
   "scandro1d/shootmanyrobots-pc-recomp": "2026-11-29T01:25:53.593Z",
   "scarletnx/scarletnx": "2026-11-05T22:08:09.109Z",
   "schelling/dosbox-pure-unleashed": "2026-11-19T01:55:00.306Z",
@@ -3835,6 +3885,7 @@
   "swfans/syndwarsfx": "2026-10-31T05:58:24.466Z",
   "swordfish90/lemuroid": "2026-10-25T15:36:27.479Z",
   "sy2002/mister2mega65": "2026-10-26T15:18:29.150Z",
+  "syltendo/openfpga-gradius": "2026-11-29T22:44:55.090Z",
   "syncr0ndi/alleycat-recomp": "2026-11-23T00:58:07.892Z",
   "syncr0ndi/ddhm-recomp": "2026-11-23T14:59:46.330Z",
   "syncr0ndi/loht-recomp": "2026-11-20T17:03:06.972Z",
@@ -3848,6 +3899,7 @@
   "talhamudo/nfsu2recomp": "2026-10-31T14:36:47.862Z",
   "tanepiper/unbanished": "2026-11-24T15:00:36.821Z",
   "tangerineturtle1/nx2navi": "2026-11-08T06:21:14.020Z",
+  "tanookistudios/decomp-buddy": "2026-11-29T22:44:55.090Z",
   "tanookistudios/supermarioallstarsrecomp": "2026-11-04T12:19:33.535Z",
   "tasemulators/bizhawk": "2026-10-30T06:03:37.031Z",
   "tasemulators/freej2me-plus": "2026-11-14T06:46:01.984Z",
@@ -3939,6 +3991,7 @@
   "thebardockgames/precursor": "2026-11-27T14:02:07.469Z",
   "theboy181/drmario64_recomp_plus": "2026-10-23T22:25:39.434Z",
   "thebozos/dc_recomp": "2026-11-28T16:59:43.721Z",
+  "thebozos/onimusha_recomp": "2026-11-29T22:44:55.090Z",
   "thebozos/tmb_recomp": "2026-11-04T00:42:58.054Z",
   "thebradshaw/1080-snowboarding-decomp": "2026-10-26T21:06:11.803Z",
   "thebradshaw/hellfire-saga-pc": "2026-11-07T14:57:40.219Z",
@@ -4076,6 +4129,7 @@
   "tsapz/skylanderscoreoflight": "2026-10-28T21:12:08.030Z",
   "ttom795/lbm_android": "2026-11-21T01:36:40.961Z",
   "ttom795/lms_android": "2026-11-21T01:36:40.961Z",
+  "ttom795/oblivion_android": "2026-11-29T22:44:55.090Z",
   "ttom795/skyrim_android": "2026-10-27T14:45:45.436Z",
   "tukidev-lgtm/tera-recomp": "2026-11-13T22:02:20.106Z",
   "turican0/remc2": "2026-11-22T07:08:10.493Z",
@@ -5078,6 +5132,30 @@
     "date": "2026-10-26T18:01:59.000Z"
    },
    "autoFollow": true
+  },
+  "awis13/liberty-pro-max": {
+   "id": "awis13/liberty-pro-max",
+   "name": "liberty pro max",
+   "game": "liberty pro max",
+   "categories": [
+    "Other"
+   ],
+   "type": "recompilation",
+   "tags": [],
+   "repo": {
+    "host": "github",
+    "path": "Awis13/liberty-pro-max"
+   },
+   "links": [],
+   "sources": [
+    "search"
+   ],
+   "discoveredFrom": {
+    "kind": "search",
+    "title": "topic:static-recompilation stars:>20",
+    "date": "2026-11-29T22:44:55.090Z"
+   },
+   "autoFollow": false
   },
   "basaltlevelcleaver/gta": {
    "id": "basaltlevelcleaver/gta",
@@ -8025,6 +8103,32 @@
    },
    "autoFollow": true
   },
+  "gamingfanboy365/smas-gba": {
+   "id": "gamingfanboy365/smas-gba",
+   "name": "smas gba",
+   "game": "smas gba",
+   "categories": [
+    "Game Boy Advance"
+   ],
+   "type": "port",
+   "tags": [],
+   "repo": {
+    "host": "github",
+    "path": "GamingFanboy365/smas-gba"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "Play What? Football Managers, Island Life and Master System Gunplay",
+    "url": "https://retrohandhelds.gg/play-what-football-managers-island-life-and-master-system-gunplay/",
+    "source": "Retro Handhelds",
+    "date": "2026-11-29T18:36:06.000Z"
+   },
+   "autoFollow": true
+  },
   "gawkyorange5/bf2-vr": {
    "id": "gawkyorange5/bf2-vr",
    "name": "BF2 VR",
@@ -8648,6 +8752,35 @@
    },
    "autoFollow": true
   },
+  "hoshi82/thecoingamevr": {
+   "id": "hoshi82/thecoingamevr",
+   "name": "The Coin Game VR",
+   "game": "The Coin Game VR",
+   "categories": [
+    "Other",
+    "VR Ports"
+   ],
+   "type": "port",
+   "tags": [
+    "VR"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "Hoshi82/TheCoinGameVR"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "The Coin Game VR Performance / New Stereo 3D VR Mod / Quest 3 + RTX 4080 Super",
+    "url": "https://www.youtube.com/watch?v=XWYHBy25Q7A",
+    "source": "YouTube: NotAGameAddict",
+    "date": "2026-11-29T19:00:02.000Z"
+   },
+   "autoFollow": true
+  },
   "hossez/fifa-world-cup-2014-recompiled": {
    "id": "hossez/fifa-world-cup-2014-recompiled",
    "name": "fifa world cup 2014 recompiled",
@@ -9199,6 +9332,33 @@
     "date": "2026-11-15T15:53:44.000Z"
    },
    "autoFollow": true
+  },
+  "jadepixel6865/unreal-engine-vr-mod": {
+   "id": "jadepixel6865/unreal-engine-vr-mod",
+   "name": "unreal engine vr mod",
+   "game": "unreal engine vr mod",
+   "categories": [
+    "Other",
+    "VR Ports"
+   ],
+   "type": "port",
+   "tags": [
+    "VR"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "jadepixel6865/unreal-engine-vr-mod"
+   },
+   "links": [],
+   "sources": [
+    "search"
+   ],
+   "discoveredFrom": {
+    "kind": "search",
+    "title": "topic:openxr mod stars:>30",
+    "date": "2026-11-29T22:44:55.090Z"
+   },
+   "autoFollow": false
   },
   "jakeschincariol/console-skill": {
    "id": "jakeschincariol/console-skill",
@@ -15736,6 +15896,32 @@
    },
    "autoFollow": false
   },
+  "tanookistudios/decomp-buddy": {
+   "id": "tanookistudios/decomp-buddy",
+   "name": "decomp buddy",
+   "game": "decomp buddy",
+   "categories": [
+    "Nintendo 64"
+   ],
+   "type": "recompilation",
+   "tags": [],
+   "repo": {
+    "host": "github",
+    "path": "TanookiStudios/decomp-buddy"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "Play Every Recomp and PC Port Easily! Decomp Buddy Preserves Taken Down Projects",
+    "url": "https://www.youtube.com/watch?v=Q1HYIADaUsw",
+    "source": "YouTube: Video Game Esoterica",
+    "date": "2026-11-29T14:00:17.000Z"
+   },
+   "autoFollow": false
+  },
   "terx1232/bioshock-quest-vr": {
    "id": "terx1232/bioshock-quest-vr",
    "name": "Bio Shock Quest VR",
@@ -15812,6 +15998,32 @@
     "date": "2026-10-23T22:46:33.769Z"
    },
    "autoFollow": false
+  },
+  "thebozos/onimusha_recomp": {
+   "id": "thebozos/onimusha_recomp",
+   "name": "Onimusha Recomp",
+   "game": "Onimusha Recomp",
+   "categories": [
+    "PlayStation 2"
+   ],
+   "type": "recompilation",
+   "tags": [],
+   "repo": {
+    "host": "github",
+    "path": "TheBozos/Onimusha_Recomp"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "Play What? Football Managers, Island Life and Master System Gunplay",
+    "url": "https://retrohandhelds.gg/play-what-football-managers-island-life-and-master-system-gunplay/",
+    "source": "Retro Handhelds",
+    "date": "2026-11-29T18:36:06.000Z"
+   },
+   "autoFollow": true
   },
   "thecosmictangerine-cloud/dishonored-2-vr": {
    "id": "thecosmictangerine-cloud/dishonored-2-vr",
@@ -16173,6 +16385,32 @@
     "kind": "search",
     "title": "topic:analogue-pocket stars:>5",
     "date": "2026-10-26T15:18:29.150Z"
+   },
+   "autoFollow": true
+  },
+  "ttom795/oblivion_android": {
+   "id": "ttom795/oblivion_android",
+   "name": "Oblivion Android",
+   "game": "Oblivion Android",
+   "categories": [
+    "Other"
+   ],
+   "type": "recompilation",
+   "tags": [],
+   "repo": {
+    "host": "github",
+    "path": "ttom795/Oblivion_Android"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "The Elder Scrolls IV: Oblivion Recomp Is Here, And It’s Great",
+    "url": "https://retrohandhelds.gg/the-elder-scrolls-iv-oblivion-recomp-setup-guide/",
+    "source": "Retro Handhelds",
+    "date": "2026-11-29T17:05:11.000Z"
    },
    "autoFollow": true
   },
@@ -16889,6 +17127,7 @@
   "chaputranslations/ningyonorakuinenglishpatch": "2026-11-02",
   "charlottecross1998/awesome-game-decompilations": "2026-10-23",
   "clownacy/clownassembler": "2026-10-23",
+  "coral/freemote": "2026-11-29",
   "core-lib/xjar": "2026-10-23",
   "crimier/mykicad": "2026-11-13",
   "danielcamilo1/cemu-plus": "2026-11-18",
@@ -16937,6 +17176,7 @@
   "iisu-network/iisu": "2026-11-18",
   "ilyamez/eldenringvr": "2026-11-02",
   "imranr98/obtainium": "2026-11-18",
+  "incipiens/sony-camera-esp32-bluetooth-control": "2026-11-29",
   "inorirus/kyty": "2026-10-23",
   "inssekt/cocoonfe": "2026-11-18",
   "isod89/sloop-fm1": "2026-11-17",
@@ -16957,6 +17197,7 @@
   "jorrefog/rocknixds": "2026-10-31",
   "josh-daniels/openmw-ds": "2026-11-18",
   "jpd002/play-": "2026-11-18",
+  "jreese702/ds-forever": "2026-11-29",
   "jrejaud/awesome-flat2vr": "2026-11-29",
   "jrubimf/darkprojectvr": "2026-11-25",
   "juaniwck/mister-retroarch-save-sync": "2026-10-23",
