@@ -1771,6 +1771,10 @@
   "discord": null,
   "checked": "2026-11-28"
  },
+ "github:buasfe/twilight-princess-hd-recomp-windows": {
+  "discord": null,
+  "checked": "2026-11-30"
+ },
  "github:budude2/openfpga-atarilynx": {
   "discord": null,
   "checked": "2026-11-20"
@@ -2843,6 +2847,14 @@
   "discord": null,
   "checked": "2026-11-29"
  },
+ "github:deivid22srk/rechan-android": {
+  "discord": null,
+  "checked": "2026-11-30"
+ },
+ "github:deivid22srk/redahm-android": {
+  "discord": null,
+  "checked": "2026-11-30"
+ },
  "github:demonlorddio/asuras_wrath_recomp": {
   "discord": null,
   "checked": "2026-11-25"
@@ -2942,6 +2954,14 @@
  "github:dgamermohammad09/friday-night-at-funkin-mono-engine": {
   "discord": "https://discord.gg/JBMPPHTVjK",
   "checked": "2026-11-24"
+ },
+ "github:dguillot-gh/phantom-hourglass-recomp": {
+  "discord": "https://discord.gg/P3nqgTarW",
+  "checked": "2026-11-30"
+ },
+ "github:dguillot-gh/spirit-tracks-recomp": {
+  "discord": "https://discord.gg/P3nqgTarW",
+  "checked": "2026-11-30"
  },
  "github:dhaiwat10/cricket07-browser": {
   "discord": null,
@@ -5346,6 +5366,10 @@
  "github:ika-musume/mistersh3test-cv1k": {
   "discord": null,
   "checked": "2026-11-21"
+ },
+ "github:ikehkimci/lego-marvel-ps3-android-obb": {
+  "discord": null,
+  "checked": "2026-11-30"
  },
  "github:ikemen-engine/ikemen-go": {
   "discord": null,
@@ -7905,7 +7929,7 @@
  },
  "github:mister-devel/arcade-actfancer_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-alpha68k_mister": {
   "discord": null,
@@ -7913,11 +7937,11 @@
  },
  "github:mister-devel/arcade-arabian_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-arkanoid_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-armedf_mister": {
   "discord": null,
@@ -7925,27 +7949,27 @@
  },
  "github:mister-devel/arcade-asteroids_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-astrocade_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-atari-system1_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-atarisystem2_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-atetris_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-athena_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-aztarac_mister": {
   "discord": null,
@@ -7953,119 +7977,119 @@
  },
  "github:mister-devel/arcade-badlands_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-bagman_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-bankpanic_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-batman_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-battlezone_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-berzerk_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-blackwidow_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-blasteroids_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-blockade_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-bloodbros_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-blueprint_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-bombjack_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-boogiewings_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-bosconian_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-breakout_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-bubsys_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-bubsysrom_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-burgertime_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-burningrubber_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-canyonbomber_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-cave_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-cavebanpresto_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-centipede_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-chameleon_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-championbaseball_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-chinagate_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-cityconnection_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-computerspace_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-congobongo_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-cosmic_mister": {
   "discord": null,
@@ -8073,79 +8097,79 @@
  },
  "github:mister-devel/arcade-cosmicguerilla_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-crazyballoon_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-crazyclimber_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-crazykong_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-crystalcastles_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-darius2ninjawarriors_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-darius2warriorblade_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-darius_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-dcon_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-deco16_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-decocassette_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-defender_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-denjinmakai_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-digdug_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-dominos_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-donkeykong3_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-donkeykong_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-donkeykongjunior_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-dottorikun_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-druaga_mister": {
   "discord": null,
@@ -8153,71 +8177,71 @@
  },
  "github:mister-devel/arcade-escape_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-exerion_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-exidy2_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-expressraider_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-finalizer_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-foodfight_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-freeze_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-frenzy_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-fuuki_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-galaga_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-galaxian_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-galivan_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-gaplus_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-gauntlet_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-godzilla_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-guardians_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-gulfwarii_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-gundamsd_mister": {
   "discord": null,
@@ -8225,131 +8249,131 @@
  },
  "github:mister-devel/arcade-gyruss_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-heatedbarrel_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-hyperduel_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-igspgm_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-ikariwarriors_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-inferno_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-iremm107_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-iremm62_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-iremm72_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-iremm90_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-iremm92_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-ironhorse_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-jackal_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-jailbreak_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-joust2_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-junofirst_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-kangaroo_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-kickandrun_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-klax_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-kyugo_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-ladybug_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-laserdiscgames_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-legionnaire_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-leland_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-majorhavoc_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-marblemadness2_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-mariobros_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-mcr1_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-mcr2_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-mcr3_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-mcr3mono_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-mcr3scroll_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-megasys1a_mister": {
   "discord": null,
@@ -8357,27 +8381,27 @@
  },
  "github:mister-devel/arcade-missilecommand_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-moonpatrol_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-mrdo_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-mrjong_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-mysticmarathon_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-naughtyboy_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-nextspace_mister": {
   "discord": null,
@@ -8385,39 +8409,39 @@
  },
  "github:mister-devel/arcade-nightslashers_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-ninjakun_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-offthewall_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-pacman_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-pengo_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-penguinkunwars_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-performan_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-phoenix_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-pinballaction": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-pleiads_mister": {
   "discord": null,
@@ -8633,7 +8657,7 @@
  },
  "github:mister-devel/arcade-taitoasuka_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/arcade-taitof2_mister": {
   "discord": null,
@@ -8765,7 +8789,7 @@
  },
  "github:mister-devel/arduboy_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/astrocade_mister": {
   "discord": null,
@@ -8845,11 +8869,11 @@
  },
  "github:mister-devel/chess_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/chip8_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/coco2_mister": {
   "discord": null,
@@ -8873,7 +8897,7 @@
  },
  "github:mister-devel/creativision_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/distribution_mister": {
   "discord": null,
@@ -8881,7 +8905,7 @@
  },
  "github:mister-devel/donut_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/downloader_mister": {
   "discord": null,
@@ -8901,11 +8925,11 @@
  },
  "github:mister-devel/epochgalaxy2_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/flappybird_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/fm-7_mister": {
   "discord": null,
@@ -8941,7 +8965,7 @@
  },
  "github:mister-devel/gbmidi_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/genesis_mister": {
   "discord": null,
@@ -8949,7 +8973,7 @@
  },
  "github:mister-devel/genmidi_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/gnw_mister": {
   "discord": null,
@@ -9001,7 +9025,7 @@
  },
  "github:mister-devel/life_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/loopy_mister": {
   "discord": null,
@@ -9233,7 +9257,7 @@
  },
  "github:mister-devel/slugcross_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/sms_mister": {
   "discord": null,
@@ -9285,7 +9309,7 @@
  },
  "github:mister-devel/supervision_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/svi328_mister": {
   "discord": null,
@@ -9293,7 +9317,7 @@
  },
  "github:mister-devel/tamagotchi_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/tandy1000_mister": {
   "discord": null,
@@ -9317,7 +9341,7 @@
  },
  "github:mister-devel/tomyscramble_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/tomytutor_mister": {
   "discord": null,
@@ -9333,7 +9357,7 @@
  },
  "github:mister-devel/turbografx16_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/uk101_mister": {
   "discord": null,
@@ -9353,7 +9377,7 @@
  },
  "github:mister-devel/vectrex_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/vg5000_mister": {
   "discord": null,
@@ -9369,7 +9393,7 @@
  },
  "github:mister-devel/virtualboy_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/vt52_mister": {
   "discord": null,
@@ -9377,7 +9401,7 @@
  },
  "github:mister-devel/wonderswan_mister": {
   "discord": null,
-  "checked": "2026-11-18"
+  "checked": "2026-11-30"
  },
  "github:mister-devel/x68000_mister": {
   "discord": null,
@@ -11399,6 +11423,10 @@
   "discord": null,
   "checked": "2026-11-28"
  },
+ "github:playingkarrde/nbashowtime-recomp": {
+  "discord": null,
+  "checked": "2026-11-30"
+ },
  "github:playnowknux/vibribbonminusrelease": {
   "discord": null,
   "checked": "2026-11-21"
@@ -11590,6 +11618,10 @@
  "github:privacymatters42069-del/pokinative": {
   "discord": null,
   "checked": "2026-11-27"
+ },
+ "github:prizz/iron-sights": {
+  "discord": null,
+  "checked": "2026-11-30"
  },
  "github:project-holon/eidos": {
   "discord": "https://discord.gg/Fpyemx4qp",
@@ -13754,6 +13786,10 @@
  "github:stjr/srb2": {
   "discord": null,
   "checked": "2026-11-19"
+ },
+ "github:stoniac/inscryption-vr": {
+  "discord": null,
+  "checked": "2026-11-30"
  },
  "github:stopsine/gga64recomp": {
   "discord": null,
@@ -15986,6 +16022,10 @@
  "gitlab:choria/code": {
   "discord": null,
   "checked": "2026-11-29"
+ },
+ "gitlab:deozaan/quiverward": {
+  "discord": null,
+  "checked": "2026-11-30"
  },
  "gitlab:dringgstein/commander-genius": {
   "discord": null,
