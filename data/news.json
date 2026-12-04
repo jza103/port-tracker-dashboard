@@ -1,6 +1,112 @@
 {
  "articles": [
   {
+   "title": "Neo Geo Launcher Brings Arcade & CD Games to Windows and Linux",
+   "url": "https://www.youtube.com/watch?v=OiOvbTr8sF0",
+   "date": "2026-12-04T13:50:07.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Ways to Support the Channel (some affiliate links) EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a FightBox R10-Pro Arcade Stick with Trackball & Spinner USE CODE \"PixelCherryNinja\" for 10% OFF https://fightboxarcade.com/collections/best-sellers/products/fightbox-r10-pro-arcade-fight-stick",
+   "image": "https://i4.ytimg.com/vi/OiOvbTr8sF0/hqdefault.jpg",
+   "text": "Neo Geo Launcher Brings Arcade & CD Games to Windows and Linux Ways to Support the Channel (some affiliate links) EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a FightBox R10-Pro Arcade Stick with Trackball & Spinner USE CODE \"PixelCherryNinja\" for 10% OFF https://fightboxarcade.com/collections/best-sellers/products/fightbox-r10-pro-arcade-fight-stick-with-trackball-spinner-retro-game-controller-for-pc-ps3-switch Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa Special thanks to channel Patreon's Neo Geo games are getting another way to play on PC, this time through static recompilation rather than traditional emulation. Neo Geo Launcher by vornoff allows you to play Neo Geo AES, MVS and Neo Geo CD games on Windows and Linux as native code. It translates the original 68000 game code into C, compiles it, and runs it directly on your PC. The launcher includes a gamepad-friendly library, CRT shaders, save states, remappable controls, two-player support and per-game settings. Games can initially run through a built-in interpreter while t",
+   "repos": [
+    "github:vornoff/neogeo-launcher"
+   ],
+   "firstSeen": "2026-12-04T13:55:39.545Z"
+  },
+  {
+   "title": "Need for Speed Hot Pursuit 2 Recomp Out NOW! It's AWESOME Too!",
+   "url": "https://www.youtube.com/watch?v=TO1KkZvKZDc",
+   "date": "2026-12-04T13:45:36.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica I told everyone PS2 recomps and PS2 PC ports were about to start heating up...and now we have a Need to Speed Hot Pursuit Recomp to go along with all the other PS2 recomps and PS2 PC ports...specifically a Need For Speed Hot Pursuit 2 recomp! and considering Hot Pursuit 2 is one of the best PS2 racing games ever...let's talk about mor",
+   "image": "https://i1.ytimg.com/vi/TO1KkZvKZDc/hqdefault.jpg",
+   "text": "Need for Speed Hot Pursuit 2 Recomp Out NOW! It's AWESOME Too! SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica I told everyone PS2 recomps and PS2 PC ports were about to start heating up...and now we have a Need to Speed Hot Pursuit Recomp to go along with all the other PS2 recomps and PS2 PC ports...specifically a Need For Speed Hot Pursuit 2 recomp! and considering Hot Pursuit 2 is one of the best PS2 racing games ever...let's talk about more PlayStation PC ports! While PS5 emulation and PS5 recomps heat up...let's now forget about the beloved PlayStation 2! Check it out here: https://github.com/ZloiKILLER/nfshp2-port-win Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica VGE",
+   "repos": [
+    "github:ZloiKILLER/nfshp2-port-win"
+   ],
+   "firstSeen": "2026-12-04T13:55:39.545Z"
+  },
+  {
+   "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
+   "date": "2026-12-04T12:10:12.000Z",
+   "source": "Tom's Hardware",
+   "outlet": "Tom's Hardware",
+   "summary": "A YouTuber has added AI agents to his 1994 Jeep Cherokee, originally using it to pass an emissions test; it now can control the entire vehicle.",
+   "image": "https://cdn.mos.cms.futurecdn.net/T9BoZcTAABrisDLhPY8da6-1920-80.jpg",
+   "text": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer A YouTube user has documented the further adventures of integrating artificial intelligence into his 1994 Jeep Cherokee. Originally using Anthropic's Claude to get it through California's emissions test , the online creator is now back using ChatGPT - or any AI - as the car's \"brain.\" In his latest video, Muhammed Zulali reveals AI can now control multiple functions on the 32-year-old Jeep and supports a multitude of different AI models. Muhammad Zulali has followed up this week by showing ChatGPT not only starting his car and wipers, but also activating \"eco-mode.\" Originally doing this with an Arduino Nano, he is now also using an ESP-32 , which is typically more capable. According to Zulali, the AI isn't limited to just OpenAI's options, supporting multiple popular AI agents (\"focused\" versions of LLMs that are intended to complete tasks). Zulali jokes that he wanted a Tesla, but preferred the Jeep. After a week of following an AI chatbot's instructions on how to wire up the car properly, it's now significantly smarter than the original project. Through various connected sensors, the Jeep can now detect Zulali through the hardware inside, connecting to a phone hotspot. When the seatbelt is plugged in, the car will automatically start. The AI enthusiast has also built a central computer for the Jeep to pilot all the electronics around the car. Using that ESP-32, Zulali",
+   "repos": [],
+   "firstSeen": "2026-12-04T13:55:39.545Z"
+  },
+  {
+   "title": "Night City Has NEVER Looked This Sharp! Cyberpunk 2077 VR (Pimax Crystal Super)",
+   "url": "https://www.youtube.com/watch?v=-Tn1YV8jcdw",
+   "date": "2026-12-04T12:00:36.000Z",
+   "source": "YouTube: VR DaD",
+   "outlet": "YouTube: VR DaD",
+   "summary": "🔗 Get a Pimax Crystal Super, Use code VRDad and support the channel at no additional cost : https://store.pimax.com/products/pimax-headset-with-pimax-evo-software?ref=VrDad 🔗 Get yourself a motion sim with a $200 VR Dad discount: https://shallxr.com/products/yaw-u-the-only-full-360-motion-simulator-for-flight-sims?ref=VRDaD 🔗 Join my Discord: https://discord.gg/S2hpcXasER 💖 Support the channel",
+   "image": "https://i2.ytimg.com/vi/-Tn1YV8jcdw/hqdefault.jpg",
+   "text": "Night City Has NEVER Looked This Sharp! Cyberpunk 2077 VR (Pimax Crystal Super) 🔗 Get a Pimax Crystal Super, Use code VRDad and support the channel at no additional cost : https://store.pimax.com/products/pimax-headset-with-pimax-evo-software?ref=VrDad 🔗 Get yourself a motion sim with a $200 VR Dad discount: https://shallxr.com/products/yaw-u-the-only-full-360-motion-simulator-for-flight-sims?ref=VRDaD 🔗 Join my Discord: https://discord.gg/S2hpcXasER 💖 Support the channel by becoming a Member: https://www.youtube.com/channel/UCk3kCEYhdR6mJX1wsaYPsOw/join 📌 Useful Links & Resources: 🔗 Installation Tutorial: https://youtu.be/h96S5xZOba0 🔗 Cyberpunk VR Port (GitHub — by dariulone): https://github.com/dariulone/cyberpunk-vr-port 🔗 Cyberpunk VR Port (Nexus Mods): https://www.nexusmods.com/cyberpunk2077/mods/30093 Cruising through rainy Night City in Cyberpunk 2077 VR using the Pimax Crystal Super is on a completely different level! In this video, I share my gameplay impressions of running Cyberpunk 2077 in VR on the Pimax Crystal Super and compare the visual clarity, brightness, and contrast directly against what you get on a standard Meta Quest 3. From neon reflections on wet streets to distant city skylines, the jump in sharpness makes Night City feel more alive and immersive than ever. 💬 Join the Discussion: Have you played Cyberpunk 2077 in VR yet, and how much does extreme clarity matter to you compared to wireless freedom? Drop a comment below! 👍 Like & Subscribe f",
+   "repos": [
+    "github:dariulone/cyberpunk-vr-port"
+   ],
+   "firstSeen": "2026-12-04T13:55:39.545Z"
+  },
+  {
+   "title": "Tom Clancy's Rainbow Six Siege VR Performance / New VR Mod with 6DOF Motion Controls / PCVR",
+   "url": "https://www.youtube.com/watch?v=R8859wtNvrk",
+   "date": "2026-12-04T11:00:27.000Z",
+   "source": "YouTube: NotAGameAddict",
+   "outlet": "YouTube: NotAGameAddict",
+   "summary": "00:00 - VR gameplay 05:43 - VR gameplay with FPS overlay How to install the mod: - Install the game - Install Throwback Launcher and download Y5S3 — Shadow Legacy - Launch Shadow Legacy once and close it - Copy the mod folder to the Throwbacklauncher installation folder. - Launch the game in vr Tom Clancy's Rainbow Six Siege - https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege",
+   "image": "https://i3.ytimg.com/vi/R8859wtNvrk/hqdefault.jpg",
+   "text": "Tom Clancy's Rainbow Six Siege VR Performance / New VR Mod with 6DOF Motion Controls / PCVR 00:00 - VR gameplay 05:43 - VR gameplay with FPS overlay How to install the mod: - Install the game - Install Throwback Launcher and download Y5S3 — Shadow Legacy - Launch Shadow Legacy once and close it - Copy the mod folder to the Throwbacklauncher installation folder. - Launch the game in vr Tom Clancy's Rainbow Six Siege - https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/ https://github.com/xeralin/ThrowbackLauncher/releases/latest",
+   "repos": [
+    "github:xeralin/ThrowbackLauncher"
+   ],
+   "firstSeen": "2026-12-04T13:55:39.545Z"
+  },
+  {
+   "title": "Tekken 6 unofficial PC port taken down following request from Bandai Namco Entertainment. Creators “not taking any chances”",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZjAxTFh0RTYwY1dQNEZ2TzBiMGQzem9EOXJsV1hJS2ZjX2t5MVFGUXVjN0FvUm9kMVo3SF9SMlFGaHRlcDBoTnVublpvbzQwNXYzc0pxOFFfQUJGZUFFb1RtbjlvZHRSVVd5TlNjblBROGctT3NXaC1KTUh4Yi1YY3RRVHBtOFMyUUFZX2t6QnZPRGVVdUZSZUVxU0NYUUN0ZmtvOGFVaTJyNEZFYXJUb3BKWHZvMUxVeF9Vc0tLSkxkaVFTc1BjR3h1NmxNZ0c0UU54c3VUbUVHbUx1a0U2NjFJWnJqdlgzdkcxYlZ3?oc=5",
+   "date": "2026-12-04T07:54:21.000Z",
+   "source": "Google News",
+   "outlet": "AUTOMATON",
+   "summary": "",
+   "image": null,
+   "text": "Tekken 6 unofficial PC port taken down following request from Bandai Namco Entertainment. Creators “not taking any chances” - AUTOMATON Tekken 6 unofficial PC port taken down following request from Bandai Namco Entertainment. Creators “not taking any chances” AUTOMATON",
+   "repos": [],
+   "firstSeen": "2026-12-04T13:55:39.545Z"
+  },
+  {
+   "title": "GTA 6 Unofficial PC Port Developer Has Been Arrested",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdWM2XzdrcmREV2dwY0dkRV9nVkRtcGk3ZTZneDFpZjZXOHc5ZE54enhNeHpmMmoxWW1CYlA5bGxZdHdvWVg0d3hCb1RXdjBmdVZhaHo3UHJ0MFdJUkpURGk4MlhTNzd3djlWY3JoazA4Xy1zUDk3TmQtbWdCa1hRMVV0MkpmS1JlSzdRdkNEYw?oc=5",
+   "date": "2026-12-04T07:39:42.000Z",
+   "source": "Google News",
+   "outlet": "OpenCritic",
+   "summary": "",
+   "image": null,
+   "text": "GTA 6 Unofficial PC Port Developer Has Been Arrested - OpenCritic GTA 6 Unofficial PC Port Developer Has Been Arrested OpenCritic",
+   "repos": [],
+   "firstSeen": "2026-12-04T13:55:39.545Z"
+  },
+  {
+   "title": "IT HAPPENED! Beast Busters Second Nightmare Recomp Out NOW",
+   "url": "https://www.youtube.com/watch?v=TWVTbjQHsnA",
+   "date": "2026-12-04T02:00:20.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica Everyone loves recomps and everyone loves Neo Geo games and while we have had a ton of fun fighting game recomps and arcade recomps...we FINALLY have a Beast Busters: Second Nightmare recomp! and if you know me and the channel...you know I am having a moment with this one! We have N64 Recomps, Dreamcast recomps, Switch 2 recomps, PS3 ",
+   "image": "https://i1.ytimg.com/vi/TWVTbjQHsnA/hqdefault.jpg",
+   "text": "IT HAPPENED! Beast Busters Second Nightmare Recomp Out NOW SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica Everyone loves recomps and everyone loves Neo Geo games and while we have had a ton of fun fighting game recomps and arcade recomps...we FINALLY have a Beast Busters: Second Nightmare recomp! and if you know me and the channel...you know I am having a moment with this one! We have N64 Recomps, Dreamcast recomps, Switch 2 recomps, PS3 recomps...PS4 PC ports...and more! But this is even better :) Check it out: https://github.com/QuietClubGames/ReBusters2nd Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica You can follow us at IG : ChicagoGameCollector , or join our Discord Server : https://discord.gg/6uFNZmHs8",
+   "repos": [
+    "github:QuietClubGames/ReBusters2nd"
+   ],
+   "firstSeen": "2026-12-04T13:55:39.545Z"
+  },
+  {
    "title": "DARIUS Gaiden Recomp Is HERE! First Taito F3 Game Has Dropped",
    "url": "https://www.youtube.com/watch?v=bzWJV9W5qQU",
    "date": "2026-12-03T23:50:10.000Z",
@@ -65,14 +171,14 @@
    "firstSeen": "2026-12-04T01:15:00.928Z"
   },
   {
-   "title": "They Jailbroke a PS5 PRO for GTA 6 VR",
+   "title": "GTA 6 in VR on PS5 Pro Actually Works… With One HUGE Catch",
    "url": "https://www.youtube.com/watch?v=eiMKueClVw4",
    "date": "2026-12-03T18:06:24.000Z",
    "source": "YouTube: Gamertag VR",
    "outlet": "YouTube: Gamertag VR",
-   "summary": "GTA 6 in VR on a jailbroken PS5 Pro with PSVR2 — and while the engineering behind the mod is impressive, buying a PS5 Pro just to play it might be a mistake. Here is why PSVR2 owners need to hold off, how 40fps-to-120Hz frame generation and PSVR2's OLED panel persistence hold the experience back, and why PCVR is still the only serious way to play flat-to-VR mods. ⭐️How To Support The Channel and m",
+   "summary": "GTA 6 in VR on PS5 Pro is actually running on PSVR2 thanks to a new jailbroken PS5 Pro homebrew mod—and while the technical breakthrough is impressive, there is one huge catch you need to know before spending any money. Here is how Grand Theft Auto VI (GTA VI) handles 6DOF head tracking, 40fps-to-120Hz frame generation, resolution drops, and PSVR2's OLED persistence blur inside the headset. Timest",
    "image": "https://i2.ytimg.com/vi/eiMKueClVw4/hqdefault.jpg",
-   "text": "They Jailbroke a PS5 PRO for GTA 6 VR GTA 6 in VR on a jailbroken PS5 Pro with PSVR2 — and while the engineering behind the mod is impressive, buying a PS5 Pro just to play it might be a mistake. Here is why PSVR2 owners need to hold off, how 40fps-to-120Hz frame generation and PSVR2's OLED panel persistence hold the experience back, and why PCVR is still the only serious way to play flat-to-VR mods. ⭐️How To Support The Channel and my Content: ⭐️Become a YouTube channel member with exclusive benefits: https://www.youtube.com/channel/UCnrAvt4i_2WV3yEKWyEUMlg/join ⭐️Sign up as aPatron with exclusive benefits: https://www.patreon.com/c/GamertagVR ⭐️Save 10% on all Meta Quest Games by using code ‘GTVR’ at the checkout ⭐️Grab some prescription lenses for your VR headsets Vr Rock and save 10% using code 'GTVR' https://www.vr-rock.com/?ref=gamertagvr ⭐️GFuel Energy and using my code 'GTVR' to save 20% on all your purchases at checkout👉 https://gfuel.com #PSVR2 #GTA6 #PS5Pro #VRGaming #PCVR #PlayStationVR2 #gamertagvr",
+   "text": "GTA 6 in VR on PS5 Pro Actually Works… With One HUGE Catch GTA 6 in VR on PS5 Pro is actually running on PSVR2 thanks to a new jailbroken PS5 Pro homebrew mod—and while the technical breakthrough is impressive, there is one huge catch you need to know before spending any money. Here is how Grand Theft Auto VI (GTA VI) handles 6DOF head tracking, 40fps-to-120Hz frame generation, resolution drops, and PSVR2's OLED persistence blur inside the headset. Timestamps: 0:00 – GTA 6 VR Running on a Jailbroken PS5 Pro 0:52 – The Resolution Drop (1290p on Pro / 720p on Base PS5) 1:13 – 40fps to 120Hz Frame Generation & Reprojection Concerns 2:20 – 6DOF Head Tracking, Eye-Tracked Sharpening & VR HUD 4:20 – The Huge Catch: Frame Gen Smearing & OLED Persistence Blur 5:50 – Don't Buy a PS5 Pro for This Mod (PCVR Alternative) 7:15 – Social Screen vs. Inside the PSVR2 Headset ⭐️How To Support The Channel and my Content: ⭐️Become a YouTube channel member with exclusive benefits: https://www.youtube.com/channel/UCnrAvt4i_2WV3yEKWyEUMlg/join ⭐️Sign up as aPatron with exclusive benefits: https://www.patreon.com/c/GamertagVR ⭐️Save 10% on all Meta Quest Games by using code ‘GTVR’ at the checkout ⭐️Grab some prescription lenses for your VR headsets Vr Rock and save 10% using code 'GTVR' https://www.vr-rock.com/?ref=gamertagvr ⭐️GFuel Energy and using my code 'GTVR' to save 20% on all your purchases at checkout👉 https://gfuel.com Tags / Keywords: GTA 6 VR, GTA VI VR, GTA 6 PSVR2, GTA 6 PS5 Pro VR, G",
    "repos": [],
    "firstSeen": "2026-12-04T01:15:00.928Z"
   },
