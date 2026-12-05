@@ -846,6 +846,7 @@
   "danimanx/tengaipoketto": "2026-11-19T01:55:00.306Z",
   "danindev/bf4-vr": "2026-12-04T01:15:00.928Z",
   "danisandoval/fukami": "2026-10-23T22:46:33.769Z",
+  "danisandoval/kamata": "2026-12-05T08:05:53.367Z",
   "dankzonestudios/cv64recomp": "2026-10-25T15:36:27.479Z",
   "danmorelle/openfpga-astrocade": "2026-10-25T15:56:57.670Z",
   "danmorelle/openfpga-atari5200": "2026-10-25T15:56:57.670Z",
@@ -2791,6 +2792,7 @@
   "mister-devel/ondraspo186_mister": "2026-10-25T15:56:57.670Z",
   "mister-devel/orao_mister": "2026-10-25T15:56:57.670Z",
   "mister-devel/oric_mister": "2026-10-25T15:56:57.670Z",
+  "mister-devel/osborne_mister": "2026-12-05T08:05:53.367Z",
   "mister-devel/p2000t_mister": "2026-12-02T21:45:39.072Z",
   "mister-devel/pasopia7_mister": "2026-11-21T01:36:40.961Z",
   "mister-devel/pc-6001_mister": "2026-11-11T22:54:38.255Z",
@@ -7188,6 +7190,32 @@
     "kind": "search",
     "title": "XenonRecomp in:readme stars:>30",
     "date": "2026-10-23T22:46:33.769Z"
+   },
+   "autoFollow": false
+  },
+  "danisandoval/kamata": {
+   "id": "danisandoval/kamata",
+   "name": "Kamata",
+   "game": "Kamata",
+   "categories": [
+    "Other"
+   ],
+   "type": "port",
+   "tags": [],
+   "repo": {
+    "host": "github",
+    "path": "danisandoval/Kamata"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "Ridge Racer 5 PC Port Out NOW! With Ray Tracing and More",
+    "url": "https://www.youtube.com/watch?v=O14_3a6_BTM",
+    "source": "YouTube: Video Game Esoterica",
+    "date": "2026-12-05T02:00:26.000Z"
    },
    "autoFollow": false
   },
