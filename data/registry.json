@@ -1,7 +1,7 @@
 {
  "meta": {
   "seededAt": "2026-10-25T14:56:57.670Z",
-  "lastSearchAt": "2026-12-04T23:22:13.576Z"
+  "lastSearchAt": "2026-12-06T01:47:58.559Z"
  },
  "firstSeen": {
   "00-evan/shattered-pixel-dungeon": "2026-11-18T07:43:56.086Z",
@@ -66,6 +66,7 @@
   "actionquake/distrib": "2026-11-13T22:02:20.106Z",
   "adamkulik/pocket-wormhole": "2026-11-23T00:58:07.892Z",
   "adamlbunch/rac-rs-multiplayer": "2026-11-21T12:50:29.411Z",
+  "adamlovattdevops/elfbowling-recomp": "2026-12-06T01:47:58.559Z",
   "adeelshah001/dwg2recomp": "2026-11-14T20:48:58.968Z",
   "adi0900/greenkid-mv": "2026-11-11T22:54:38.255Z",
   "adil192/super_nonogram": "2026-11-04T00:42:58.054Z",
@@ -964,6 +965,12 @@
   "devnull9090/mjolnir-core": "2026-11-29T22:44:55.090Z",
   "devyukine/rom-converto": "2026-12-04T01:15:00.928Z",
   "devzer0d4y/megaman64recompiled-mobile": "2026-10-30T06:03:37.031Z",
+  "devzer0d4y/minecraftstorymode-ios": "2026-12-06T01:47:58.559Z",
+  "devzer0d4y/p4g-ios": "2026-12-06T01:47:58.559Z",
+  "devzer0d4y/skate2-ios": "2026-12-06T01:47:58.559Z",
+  "devzer0d4y/sonicfreeriders-ios": "2026-12-06T01:47:58.559Z",
+  "devzer0d4y/sonicgenerations-ios": "2026-12-06T01:47:58.559Z",
+  "devzer0d4y/ut3-ios": "2026-12-06T01:47:58.559Z",
   "df4l/fnvvr": "2026-10-25T15:36:27.479Z",
   "dfdx047/dragon-burst": "2026-11-29T22:44:55.090Z",
   "dfdx047/dragonblast": "2026-11-29T22:44:55.090Z",
@@ -1171,6 +1178,10 @@
   "elyosh/openxwa": "2026-10-25T15:36:27.479Z",
   "elzyh/lma-2007-static-recomp": "2026-11-25T00:54:42.170Z",
   "emawind84/selacovr": "2026-10-25T15:36:27.479Z",
+  "emdavfpga-code/openfpga-mortalkombat2": "2026-12-06T01:47:58.559Z",
+  "emdavfpga-code/openfpga-mortalkombat3": "2026-12-06T01:47:58.559Z",
+  "emdavfpga-code/openfpga-rampageworldtour": "2026-12-06T01:47:58.559Z",
+  "emdavfpga-code/openfpga-wwfwrestlemania": "2026-12-06T01:47:58.559Z",
   "emirmrkaljevic/usb-rea": "2026-11-15T15:43:49.692Z",
   "empire-unearthed/openee64": "2026-12-05T17:19:38.558Z",
   "emurphy04/lbppc": "2026-11-12T07:26:48.272Z",
@@ -1202,6 +1213,7 @@
   "erikomis/resistance3-recomp": "2026-11-25T14:40:02.244Z",
   "erikveland/lemmings": "2026-11-20T17:03:06.972Z",
   "erreib/pure-recomp": "2026-10-25T15:36:27.479Z",
+  "erutoruru/battlefield-bad-company-recomp-project": "2026-12-06T01:47:58.559Z",
   "espiox/jts16_complete": "2026-10-26T15:18:29.150Z",
   "espiox/pocket-betas": "2026-10-26T15:18:29.150Z",
   "espyo/pikifen": "2026-11-06T21:38:46.246Z",
@@ -2122,6 +2134,7 @@
   "king-ej/lake-lake---season-s-greetings-vr": "2026-11-05T12:33:40.140Z",
   "king-ej/nightmare-of-decay-vr": "2026-11-02T18:34:06.476Z",
   "king-ej/penguin-colony-vr": "2026-10-25T15:36:27.479Z",
+  "king-ej/perished-truth-vr": "2026-12-06T01:47:58.559Z",
   "king-ej/rustler-vr": "2026-10-25T19:08:26.092Z",
   "king-ej/tanuki-pons-summer-vr": "2026-11-23T14:59:46.330Z",
   "king-ej/the-mortuary-assistant-vr": "2026-10-25T15:36:27.479Z",
@@ -2863,6 +2876,7 @@
   "mister-devel/supercassettevision_mister": "2026-10-25T15:56:57.670Z",
   "mister-devel/supervision_mister": "2026-10-25T15:56:57.670Z",
   "mister-devel/svi328_mister": "2026-10-25T15:56:57.670Z",
+  "mister-devel/symbolics-xl1200_mister": "2026-12-06T01:47:58.559Z",
   "mister-devel/tamagotchi_mister": "2026-10-25T15:56:57.670Z",
   "mister-devel/tandy1000_mister": "2026-10-25T15:56:57.670Z",
   "mister-devel/tatungeinstein_mister": "2026-10-25T15:56:57.670Z",
@@ -4065,6 +4079,7 @@
   "shadowbrian/7dfps": "2026-10-25T15:36:27.479Z",
   "shadowmario/fnf-psychengine": "2026-11-10T02:48:55.931Z",
   "shadps4-emu/shadps4-qtlauncher": "2026-11-07T14:57:40.219Z",
+  "shaeon/mega65_mister": "2026-12-06T01:47:58.559Z",
   "shagg88/athelas": "2026-10-23T22:25:39.434Z",
   "shagg88/cogbox": "2026-10-29T15:18:58.463Z",
   "shaneomac1337/svr2011-recomp": "2026-12-04T01:15:00.928Z",
@@ -8337,6 +8352,30 @@
    },
    "autoFollow": false
   },
+  "erutoruru/battlefield-bad-company-recomp-project": {
+   "id": "erutoruru/battlefield-bad-company-recomp-project",
+   "name": "Battlefield Bad Company Recomp Project",
+   "game": "Battlefield Bad Company Recomp Project",
+   "categories": [
+    "Xbox 360"
+   ],
+   "type": "recompilation",
+   "tags": [],
+   "repo": {
+    "host": "github",
+    "path": "erutoruru/Battlefield-Bad-Company-Recomp-Project"
+   },
+   "links": [],
+   "sources": [
+    "search"
+   ],
+   "discoveredFrom": {
+    "kind": "search",
+    "title": "rexglue in:readme stars:>30",
+    "date": "2026-12-06T01:47:58.559Z"
+   },
+   "autoFollow": false
+  },
   "espiox/jts16_complete": {
    "id": "espiox/jts16_complete",
    "name": "jts16 complete",
@@ -11540,6 +11579,35 @@
     "url": "https://www.youtube.com/watch?v=v3_NWlZ6fFg",
     "source": "YouTube: FastLawyer",
     "date": "2026-10-25T01:25:13.000Z"
+   },
+   "autoFollow": true
+  },
+  "king-ej/perished-truth-vr": {
+   "id": "king-ej/perished-truth-vr",
+   "name": "Perished Truth VR",
+   "game": "Perished Truth VR",
+   "categories": [
+    "Other",
+    "VR Ports"
+   ],
+   "type": "port",
+   "tags": [
+    "VR"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "King-EJ/Perished-Truth-VR"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "We Have SAW at Home for 3 Bucks - Perished Truth VR Mod - 1st / 3rd POV, Native Stereo, 6DOF Weapons",
+    "url": "https://www.youtube.com/watch?v=R1kL99lZyu0",
+    "source": "YouTube: FastLawyer",
+    "date": "2026-12-05T21:30:09.000Z"
    },
    "autoFollow": true
   },
@@ -15780,6 +15848,32 @@
     "url": "https://retrohandhelds.gg/retroid-pocket-duo-setup-guide/",
     "source": "Retro Handhelds",
     "date": "2026-11-18T14:00:00.000Z"
+   },
+   "autoFollow": false
+  },
+  "shaeon/mega65_mister": {
+   "id": "shaeon/mega65_mister",
+   "name": "MEGA65 Mi STer",
+   "game": "MEGA65",
+   "categories": [
+    "MiSTer FPGA"
+   ],
+   "type": "core",
+   "tags": [
+    "FPGA"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "shaeon/MEGA65_MiSTer"
+   },
+   "links": [],
+   "sources": [
+    "search"
+   ],
+   "discoveredFrom": {
+    "kind": "search",
+    "title": "topic:mister-fpga stars:>5",
+    "date": "2026-12-06T01:47:58.559Z"
    },
    "autoFollow": false
   },
