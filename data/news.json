@@ -1,6 +1,46 @@
 {
  "articles": [
   {
+   "title": "Homemade Pentium Pro-class PC released for Xilinx FPGA users",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake",
+   "date": "2026-12-06T13:05:00.000Z",
+   "source": "Tom's Hardware",
+   "outlet": "Tom's Hardware",
+   "summary": "An entire late-90s Pentium Pro-class PC has been built for users of Xilinx UltraScale+ FPGA boards.",
+   "image": "https://cdn.mos.cms.futurecdn.net/Eqxw6ZBg7BiNwJe2nryS4U-1920-80.jpg",
+   "text": "Homemade Pentium Pro-class PC released for Xilinx FPGA users An entire late-90s Pentium Pro -class PC platform has been built for users of Xilinx UltraScale+ FPGA boards. If you have a board like the $250 Kria KV260, or the (much more expensive) ZCU104, you can now realize your retro computing hardware dreams on these SBCs thanks to developer nand2mario. z86_pc is free and open source released under the Apache license, and is built around the same developer’s z86 - superscalar out-of-order 32-bit x86 CPU project. Introducing z86 and z86_pc🚀 - an open-source out-of-order Pentium Pro-class CPU and PC on FPGA.Full i686 + 80-bit x87 + open microcode, booting MS-DOS, Win 95/98/NT 4.0, and Linux on Xilinx ZCU104 and $250 Kria KV260.https://t.co/Y1RJnBT8Dwhttps://t.co/WtUPukc7wD https://t.co/I2yrcKIKIC December 1, 2026 nand2mario’s Tweet shows legendary 3D PC title Quake running on a ZCU104 board. Gallery images also show the board running the classic Windows 95, Windows NT 4.0 , and Linux 6.18. DOS system info tool SpeedSys reveals some of the underlying hardware that the z86_pc ‘sees’ including the Intel Pentium Pro 150, Tseng Labs ET4000 VESA graphics, and 16MB of RAM. nand2mario’s project also furnishes the FPGA board retro computing enthusiast with Sound Blaster 16 / OPL3 audio, IDE HDD, PS/2 keyboard & mouse and an integrated hardware debugger. nand2mario nand2mario nand2mario Since the z86_pc 0.1 release earlier this week, nand2mario has already updated to version 0.2. This ",
+   "repos": [
+    "github:nand2mario/z86_pc"
+   ],
+   "firstSeen": "2026-12-06T13:44:36.890Z"
+  },
+  {
+   "title": "Tron 2.0 Is a FULL VR Game Now",
+   "url": "https://www.youtube.com/watch?v=jCJPECsVPLU",
+   "date": "2026-12-06T08:54:54.000Z",
+   "source": "YouTube: Game Or Die",
+   "outlet": "YouTube: Game Or Die",
+   "summary": "Tron 2.0 is now a full PC VR game. Throw your identity disc with your own arm, ride light cycles in first person, and play the real Tron and Discs of Tron arcade games inside Flynn's Arcade. It's a free mod for Monolith's 2003 classic. Download (one click): https://gameordie.net/mods GitHub release: https://github.com/GameOrDie007/Tron-2.0-VR/releases/latest Get an email when each new VR port ship",
+   "image": "https://i3.ytimg.com/vi/jCJPECsVPLU/hqdefault.jpg",
+   "text": "Tron 2.0 Is a FULL VR Game Now Tron 2.0 is now a full PC VR game. Throw your identity disc with your own arm, ride light cycles in first person, and play the real Tron and Discs of Tron arcade games inside Flynn's Arcade. It's a free mod for Monolith's 2003 classic. Download (one click): https://gameordie.net/mods GitHub release: https://github.com/GameOrDie007/Tron-2.0-VR/releases/latest Get an email when each new VR port ships (free, mods are never paywalled): https://www.patreon.com/cw/GameOrDie Join the Game Or Die Discord: https://discord.com/invite/tZdccWFpAc You need: Tron 2.0 for PC (Steam or GOG, works with the Killer App Mod too), a PC VR headset (Quest 3 through Virtual Desktop or Steam Link, Steam Frame, Index and others) and Windows 10 or 11. Windows says \"protected your PC\" the first time? Click More info, then Run anyway. CHAPTERS 00:00 I'm inside Tron 00:38 One-click install 03:32 First launch 03:57 The Holodeck and comfort settings 04:44 Fit the grip to your controllers 04:56 The weapon wall 05:19 Firing range: throw and catch the disc 06:50 Flynn's Arcade: Tron and Discs of Tron 08:49 The jukebox: the Tron soundtracks 09:28 Game Tome: the manual in your hands 11:56 Team colors for multiplayer 12:44 The campaign in VR 13:04 Weapon wheel 13:39 Press the buttons with your hand 15:23 Light cycles online 16:21 The derez diorama 18:01 VR is Tron Tron 2.0 by Monolith Productions and Buena Vista Interactive. Tron and Discs of Tron arcade games by Bally Midway. VR by",
+   "repos": [
+    "github:GameOrDie007/Tron-2.0-VR"
+   ],
+   "firstSeen": "2026-12-06T13:44:36.890Z"
+  },
+  {
+   "title": "How mkw-recomp recompiles Mario Kart World for PC",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUVhaLWRKd0dOMzlad2d3a2ZXMjdUN3FOM3BjcHdWeEw4ekp0eU9yemtuWjVJdGtFb1U3OUx1WnR0MnJ6Q2IyczljOF9USHlJcVA3OEVib0tCbTE3TVlaZWR6MUhrOTFVZXNHRU1wT2hZWjBzbThJWHFIbzZuR3ZUSQ?oc=5",
+   "date": "2026-12-06T05:21:53.000Z",
+   "source": "Google News",
+   "outlet": "NeoTeo",
+   "summary": "",
+   "image": null,
+   "text": "How mkw-recomp recompiles Mario Kart World for PC - NeoTeo How mkw-recomp recompiles Mario Kart World for PC NeoTeo",
+   "repos": [],
+   "firstSeen": "2026-12-06T13:44:36.890Z"
+  },
+  {
    "title": "Ridge Racer V PC Update Adds Ray Tracing and Music Fixes",
    "url": "https://www.youtube.com/watch?v=4T1luk_4CCA",
    "date": "2026-12-05T23:50:12.000Z",
@@ -89,6 +129,47 @@
    "firstSeen": "2026-12-06T01:47:58.559Z"
   },
   {
+   "title": "Retro Handhelds Weekly: Anbernic and MANGMI Are Kicking December Off Early",
+   "url": "https://retrohandhelds.gg/retro-handhelds-weekly-edition-128/",
+   "date": "2026-12-05T18:13:54.000Z",
+   "source": "Retro Handhelds",
+   "outlet": "Retro Handhelds",
+   "summary": "MANGMI confirms Air X Pro pricing, Anbernic shows off the RG DDS before launch, and Android handheld software gets several major updates. The post Retro Handhelds Weekly: Anbernic and MANGMI Are Kicking December Off Early first appeared on Retro Handhelds .",
+   "image": null,
+   "text": "Retro Handhelds Weekly: Anbernic and MANGMI Are Kicking December Off Early Welcome to the latest edition of Retro Handhelds Weekly. This week, we saw a bunch of news in the world of hardware and software. Our writing team continues to be on an absolute tear, and there’s even a surprise or two sprinkled in! So sit back, grab a cup of coffee, and catch up on what’s happened this week in the world of Retro Handhelds. Table of Contents Hardware and Industry News Apps and Software Emulation Corner Custom Core Decomps/Ports/Recomps Game of the Month From the Writers On the YouTubes Looking for Deals? Sign Up For the Retro Handhelds Weekly Newsletter Hardware and Industry News MANGMI Air X Pro Black and Retro GB 2 MANGMI Air X Pro Pre-orders Open Next Week for $179 : MANGMI confirmed that the Air X Pro will launch at 9 PM ET on December 10, with a pre-order price of $178.99 . The Early Bird price for the Air X Pro will last for 72 hours before it jumps up to its $199.99 retail price. Anbernic RG DDS Gets Its First Unboxing Ahead of Launch : We’re about a week away from the expected release of the Anbernic RG DDS, and to help get everyone get excited, the company has posted its “Official Unboxing.” Along with learning about what we’ll get in the box, this gave Anbernic another excuse to show off some of the features we can expect. GamerCard Compute : A little over a year after the Pi Zero 2W-powered GamerCard made its debut, the GamerCard Compute has been officially unveiled. It's po",
+   "repos": [
+    "github:robbyczgw-cla/pocket-ui",
+    "github:utkarshdalal/GameNative",
+    "github:nexus382/Hollycast",
+    "github:ARMSX2/ARMSX2",
+    "github:mamcjr/Swap2-Native",
+    "github:crazyriddler/xbased",
+    "github:sharpemu/sharpemu",
+    "github:AzaharPlus/AzaharPlus",
+    "github:ARMSX2/ARMSX3",
+    "github:Ahmed-Abousaif/Omnidroid",
+    "github:codingncaffeine/Emutastic",
+    "github:ROCKNIX/distribution",
+    "github:Utility-Muffin-Research-Kitchen/Leaf-beta",
+    "github:transentient/holodor",
+    "github:ericreinsmidt/TortOS",
+    "github:cbepx-me/Anbernic-RK3568-RGdsxx-StockOS-Modification",
+    "github:Qilin1066/SimsponsRoadRage--QilinRecomp",
+    "github:erikomis/heavenly-sword-recomp",
+    "github:Fabiano-Gelain/YsRecomp",
+    "github:mrnecromancer247/ghostbusters-reconnected",
+    "github:ps4star/WeissRecomp",
+    "github:dawoodtogoo2020-code/shadow-hearts-native",
+    "github:Qilin1066/BillyHatcher--QilinRecomp",
+    "github:VdustR/pokebonk-offline",
+    "github:dylosama/EarthboundDS",
+    "github:keklick1337/silent-hill-pc",
+    "github:NaiSenshin/ShulkDS",
+    "github:TypingTurtle/red_three"
+   ],
+   "firstSeen": "2026-12-06T13:44:36.890Z"
+  },
+  {
    "title": "How to Play Gears of War: Reloaded in VR with 6DoF Motion Controls! (Under 3 Minutes!)",
    "url": "https://www.youtube.com/watch?v=GZNt0mpHLEo",
    "date": "2026-12-05T17:06:32.000Z",
@@ -128,14 +209,14 @@
    "firstSeen": "2026-12-05T17:19:38.558Z"
   },
   {
-   "title": "Mirror's Edge VR with Motion Controls is out!",
+   "title": "Mirror's Edge VR is out!",
    "url": "https://www.youtube.com/watch?v=-Pt8yUOsjSE",
    "date": "2026-12-05T15:04:45.000Z",
    "source": "YouTube: LunchAndVR",
    "outlet": "YouTube: LunchAndVR",
    "summary": "This is a new and improved Mirror's Edge VR mod which has motion controls, and it follows the STRIDE system. This is because it's made by modder MrDRKy who worked on STRIDE. So you would swing your hands to run, crouch in real life to slide, and swing both hands up to jump, and physically grab on to ledges. Pretty neat! It's still a work in progress, the visuals needs more work, but motion control",
    "image": "https://i2.ytimg.com/vi/-Pt8yUOsjSE/hqdefault.jpg",
-   "text": "Mirror's Edge VR with Motion Controls is out! This is a new and improved Mirror's Edge VR mod which has motion controls, and it follows the STRIDE system. This is because it's made by modder MrDRKy who worked on STRIDE. So you would swing your hands to run, crouch in real life to slide, and swing both hands up to jump, and physically grab on to ledges. Pretty neat! It's still a work in progress, the visuals needs more work, but motion controls are quite playable. Mod here: https://github.com/MrDRKy/MirrorsEdgeVR 1. Download MirrorsEdgeVR-v*.zip from GitHub Releases and extract it into a permanent folder (not Downloads or a temporary folder). 2. Run MirrorsEdgeVR.exe. It finds the game (Steam, EA or GOG; otherwise pick the folder) — press Install, then Play. A desktop shortcut is created. 3. Start your OpenXR runtime first (Meta Quest Link / Air Link, SteamVR or Virtual Desktop), then press Play. Windows SmartScreen may say \"Windows protected your PC\" because the launcher is not code-signed. Click More info → Run anyway. Check that the ZIP's SHA-256 matches the one in the release notes. Tested with Steam version of game Played on: Quest 3, Virtual Desktop Ultra 90hz _ Thanks for coming! Appreciate you dropping by here, you're a cool person. If you want to stay around, I do all things VR & gaming related. (lunch included) Lunch's Discounts/affiliates here: https://linktr.ee/lunchandvr #vr #virtualreality #ar #mr #mirrorsedge #vrmod",
+   "text": "Mirror's Edge VR is out! This is a new and improved Mirror's Edge VR mod which has motion controls, and it follows the STRIDE system. This is because it's made by modder MrDRKy who worked on STRIDE. So you would swing your hands to run, crouch in real life to slide, and swing both hands up to jump, and physically grab on to ledges. Pretty neat! It's still a work in progress, the visuals needs more work, but motion controls are quite playable. Mod here: https://github.com/MrDRKy/MirrorsEdgeVR 1. Download MirrorsEdgeVR-v*.zip from GitHub Releases and extract it into a permanent folder (not Downloads or a temporary folder). 2. Run MirrorsEdgeVR.exe. It finds the game (Steam, EA or GOG; otherwise pick the folder) — press Install, then Play. A desktop shortcut is created. 3. Start your OpenXR runtime first (Meta Quest Link / Air Link, SteamVR or Virtual Desktop), then press Play. Windows SmartScreen may say \"Windows protected your PC\" because the launcher is not code-signed. Click More info → Run anyway. Check that the ZIP's SHA-256 matches the one in the release notes. Tested with Steam version of game Played on: Quest 3, Virtual Desktop Ultra 90hz _ Thanks for coming! Appreciate you dropping by here, you're a cool person. If you want to stay around, I do all things VR & gaming related. (lunch included) Lunch's Discounts/affiliates here: https://linktr.ee/lunchandvr #vr #virtualreality #ar #mr #mirrorsedge #vrmod",
    "repos": [
     "github:MrDRKy/MirrorsEdgeVR"
    ],
