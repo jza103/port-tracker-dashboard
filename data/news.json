@@ -1,6 +1,32 @@
 {
  "articles": [
   {
+   "title": "Fresh Tracks VR - Live Gameplay & Commentary on the Meta Quest 3 (PCVR)",
+   "url": "https://www.youtube.com/watch?v=tf1Llz3LcTg",
+   "date": "2026-12-07T06:58:47.000Z",
+   "source": "YouTube: FastLawyer",
+   "outlet": "YouTube: FastLawyer",
+   "summary": "I bought this game! Playing on the Meta Quest 3 using Virtual Desktop on my RTX 5090. Per the dev: \"The critically acclaimed rhythm roguelite, Fresh Tracks, is now in VR! Jump, dodge, and fight to the rhythm of the gods in this thrilling music-action game on skis. Take on obstacles and menacing enemies as you ski further into the darkness that has befallen the snow-covered land of Norwyn.\" You can",
+   "image": "https://i1.ytimg.com/vi/tf1Llz3LcTg/hqdefault.jpg",
+   "text": "Fresh Tracks VR - Live Gameplay & Commentary on the Meta Quest 3 (PCVR) I bought this game! Playing on the Meta Quest 3 using Virtual Desktop on my RTX 5090. Per the dev: \"The critically acclaimed rhythm roguelite, Fresh Tracks, is now in VR! Jump, dodge, and fight to the rhythm of the gods in this thrilling music-action game on skis. Take on obstacles and menacing enemies as you ski further into the darkness that has befallen the snow-covered land of Norwyn.\" You can purchase game on Steam here: https://store.steampowered.com/app/4200240/Fresh_Tracks_VR/ Please join my Steam Curator Group here: https://steamcommunity.com/groups/Oculus_WMR",
+   "repos": [],
+   "firstSeen": "2026-12-07T08:38:38.404Z"
+  },
+  {
+   "title": "SEGA NAOMI Arcade on MiSTer FPGA | 24 Games Already Playing! WIP",
+   "url": "https://www.youtube.com/watch?v=hpJHfqR9HVw",
+   "date": "2026-12-06T22:50:19.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.c",
+   "image": "https://i1.ytimg.com/vi/hpJHfqR9HVw/hqdefault.jpg",
+   "text": "SEGA NAOMI Arcade on MiSTer FPGA | 24 Games Already Playing! WIP Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Ways to Support the Channel (some affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa SEGA's NAOMI arcade hardware has arrived on MiSTer FPGA through a new core developed by decoryah. Based on the Dreamcast architecture, NAOMI powered some fantastic arcade games between 1998 and 2005. This early release already has 24 cartridge games working, including: - Cannon Spike - Capcom vs SNK - Cosmic Smash - Dead or Alive 2 - Giga Wing 2 - Guilty Gear X - Marvel vs Capcom 2 - Power Stone and Power Stone 2 - Project Justice - Spawn: In the Demon's Hand - Virtua Tennis - Virtua Striker 2 - Zero Gunner 2 - And more! The core is still a work in progress. Some games have graphical or audio issues, and performance varies, with slowdowns in demanding titles. At present, it supports direct video and analogue output to a 15",
+   "repos": [
+    "github:decoryah/Arcade-Naomi_MiSTer"
+   ],
+   "firstSeen": "2026-12-07T08:38:38.404Z"
+  },
+  {
    "title": "Apple Crumble VR Mod - Full Walkthrough with Commentary - Native Stereo & Head-Tracking",
    "url": "https://www.youtube.com/watch?v=eE2CZlPIEE0",
    "date": "2026-12-06T22:11:09.000Z",
@@ -126,9 +152,9 @@
    "date": "2026-12-06T18:04:12.000Z",
    "source": "YouTube: LunchAndVR",
    "outlet": "YouTube: LunchAndVR",
-   "summary": "Gameplay of Ghost of Tsushima VR. Ghost of Tsushima VR is an Early Build First-Person Motion Control VR mod by AleLv, which features native stereo, motion controls, range weapons, and VR interactions. It also supports VR performance mods like DLSS, OFXR & CheekyDLSS. Ghost of Tsushima Director's Cut on Steam: https://store.steampowered.com/app/2215430/Ghost_of_Tsushima_DIRECTORS_CUT/ Mod link: htt",
+   "summary": "Gameplay of Ghost of Tsushima VR. Ghost of Tsushima VR is an Early Build First-Person Motion Control VR mod by AleLv, which features native stereo, motion controls, range weapons, and VR interactions. It also supports VR performance mods like DLSS, OFXR & CheekyDLSS. Ghost of Tsushima Director's Cut on Steam: https://store.steampowered.com/app/2215430/Ghost_of_Tsushima_DIRECTORS_CUT/ 1. Mod link, ",
    "image": "https://i4.ytimg.com/vi/kjo036Mgomg/hqdefault.jpg",
-   "text": "Ghost of Tsushima VR: Gameplay Gameplay of Ghost of Tsushima VR. Ghost of Tsushima VR is an Early Build First-Person Motion Control VR mod by AleLv, which features native stereo, motion controls, range weapons, and VR interactions. It also supports VR performance mods like DLSS, OFXR & CheekyDLSS. Ghost of Tsushima Director's Cut on Steam: https://store.steampowered.com/app/2215430/Ghost_of_Tsushima_DIRECTORS_CUT/ Mod link: https://github.com/YouBungy/GhostofTsushimaVR 0:00 Intro 1:49 VR Interactions 2:45 Open World Fights 3:14 Samurai Duels 6:50 How To Install 11:30 Summary #vr #virtualreality #ar #mr #ghostoftsushima #ghostoftsushimavr #samuraivr #vrmod #pcvr - Ghost of Tsushima VR / Ghost of Tsushima VR Gameplay - Ghost of Tsushima VR Mod / AleLv Ghost of Tsushima VR - How to Install Ghost of Tsushima VR / YouBungy GhostofTsushimaVR - Ghost of Tsushima Motion Controls VR / Samurai Sword Fighting VR - Ghost of Tsushima VR OFXR CheekyDLSS / First Person Samurai VR - Ghost of Tsushima PC VR Setup / OpenXR Samurai Games",
+   "text": "Ghost of Tsushima VR: Gameplay Gameplay of Ghost of Tsushima VR. Ghost of Tsushima VR is an Early Build First-Person Motion Control VR mod by AleLv, which features native stereo, motion controls, range weapons, and VR interactions. It also supports VR performance mods like DLSS, OFXR & CheekyDLSS. Ghost of Tsushima Director's Cut on Steam: https://store.steampowered.com/app/2215430/Ghost_of_Tsushima_DIRECTORS_CUT/ 1. Mod link, download \"Launcher Only\": https://github.com/YouBungy/GhostofTsushimaVR/releases 2. If a Windows Defender Antivirus pops up, press Ignore (False Positive) 3. Launch GoTVRLauncher.exe and press \"Install this Launcher's Mod\" and pick your game folder 0:00 Intro 1:49 VR Interactions 2:45 Open World Fights 3:14 Samurai Duels 6:50 How To Install 11:30 Summary #vr #virtualreality #ar #mr #ghostoftsushima #ghostoftsushimavr #samuraivr #vrmod #pcvr - Ghost of Tsushima VR / Ghost of Tsushima VR Gameplay - Ghost of Tsushima VR Mod / AleLv Ghost of Tsushima VR - How to Install Ghost of Tsushima VR / YouBungy GhostofTsushimaVR - Ghost of Tsushima Motion Controls VR / Samurai Sword Fighting VR - Ghost of Tsushima VR OFXR CheekyDLSS / First Person Samurai VR - Ghost of Tsushima PC VR Setup / OpenXR Samurai Games",
    "repos": [
     "github:YouBungy/GhostofTsushimaVR"
    ],
