@@ -1,6 +1,132 @@
 {
  "articles": [
   {
+   "title": "Need for Speed III: Hot Pursuit Recompiled to Run Natively on PC, PS3, and PS Vita",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZVFYQzBfeFNiZUE0Q1B4ZDBucWQ5YVVYZ3paNzZWZjZIeEhMTWRpaVJLVTFmWVFjRUVxeS00X296clp0TzhZZWRPQUNvcGhEY05FV1U3NEtIX2hHUHFQU2N3dmRJV1lZaExKWFhKUklVb0Q1VGtDaDJZVkpRLWUyMmJLQ3gtZ1NYV3ktSnh4S2ZFMHFYMW1aQXp5SkxZRDdud3ExdU9sMEFTdjI4WjZpd2JsVW_SAboBQVVfeXFMT0I2dVBhSzRqLVRvbnQ1U3Bidk5pVllfYlVqTUFNbTFYRHIyTVFyT1ZkSW1jbHlNR3lheUV4YzVxdDJPc0hKQlh3ZFFQODBmTXoxUlFBMlhKX050dWRneUZ1eTNPV2dROUFYYVU0eERvczhmUmRKMTZfeWtPb21NM3V2TmZlUXhGYXd1MlJxWWhvWFRtV3VWWEo4NTFiTWtrOG1wcWh1Vk1vZDJuQkRQU0kwTkxwTEx6SnV3?oc=5",
+   "date": "2026-12-09T01:01:35.000Z",
+   "source": "Google News",
+   "outlet": "TechPowerUp",
+   "summary": "",
+   "image": null,
+   "text": "Need for Speed III: Hot Pursuit Recompiled to Run Natively on PC, PS3, and PS Vita - TechPowerUp Need for Speed III: Hot Pursuit Recompiled to Run Natively on PC, PS3, and PS Vita TechPowerUp",
+   "repos": [],
+   "firstSeen": "2026-12-09T01:57:04.677Z"
+  },
+  {
+   "title": "Neo Geo MVS Multi-Slot on MiSTer – Load 4 Games at Once!",
+   "url": "https://www.youtube.com/watch?v=LYno7GRGDQQ",
+   "date": "2026-12-08T23:50:09.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.c",
+   "image": "https://i1.ytimg.com/vi/LYno7GRGDQQ/hqdefault.jpg",
+   "text": "Neo Geo MVS Multi-Slot on MiSTer – Load 4 Games at Once! Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Ways to Support the Channel (some affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa The Neo Geo MVS experience gets an upgrade on MiSTer FPGA with a new multi-slot core by Mungrin. This modified version of the existing Neo Geo core lets you load up to four games simultaneously and switch between them without having to reload ROMs manually. Features include: - Four selectable cartridge slots - Five configurable memory layouts - Fast arcade-style game switching - Automatic skipping of empty slots and oversized games - Customisable game-select button Designed for 128MB SDRAM, the core aims to recreate the convenience of a multi-slot Neo Geo MVS arcade cabinet at home. Project: https://github.com/mungrin/Neo-Geo-MVS-Multi-Slot Special thanks to channel Patreon's Silver Ninja's - John Gillotte, Matt Rogers, Meathax, R",
+   "repos": [
+    "github:mungrin/Neo-Geo-MVS-Multi-Slot"
+   ],
+   "firstSeen": "2026-12-09T01:57:04.677Z"
+  },
+  {
+   "title": "Sonic Heroes Recomp Out NOW! FINALLY",
+   "url": "https://www.youtube.com/watch?v=qGKCDwD6YaM",
+   "date": "2026-12-08T22:00:08.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica MORE GameCube recomps are here and its the one everyone has been asking for! A Sonic Heroes recomp! Sure we have a lot of Switch Recomps, PS4 PC ports, Switch 2 recomps and more but...we need more Sonic recomps! The Legend of Zelda: Twilight Princess PC port may have been the GameCube decomp that started the GameCube PC port trend...b",
+   "image": "https://i2.ytimg.com/vi/qGKCDwD6YaM/hqdefault.jpg",
+   "text": "Sonic Heroes Recomp Out NOW! FINALLY SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica MORE GameCube recomps are here and its the one everyone has been asking for! A Sonic Heroes recomp! Sure we have a lot of Switch Recomps, PS4 PC ports, Switch 2 recomps and more but...we need more Sonic recomps! The Legend of Zelda: Twilight Princess PC port may have been the GameCube decomp that started the GameCube PC port trend...but now it's time for a Sonic Heroes GameCube recomp! More Nintendo PC ports? More GameCube recomps? yes please! Check it out: https://github.com/projectarchangelrecomped/RecompHeroes Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica VGE",
+   "repos": [
+    "github:projectarchangelrecomped/RecompHeroes"
+   ],
+   "firstSeen": "2026-12-09T01:57:04.677Z"
+  },
+  {
+   "title": "VR Games Showcase LIVE Reaction | New Quest 3, PSVR2 & PCVR Reveals!",
+   "url": "https://www.youtube.com/watch?v=tAAKVFk5w0c",
+   "date": "2026-12-08T19:51:34.000Z",
+   "source": "YouTube: Gamertag VR",
+   "outlet": "YouTube: Gamertag VR",
+   "summary": "Welcome to the VR Games Showcase December 2026 LIVE Watch Party & Reaction! 🥽🔥Join me live as we watch the final VR Games Showcase of 2026—featuring over 20 upcoming VR games, world premieres, surprise drops, and major updates heading to Meta Quest 3 / 3S, PCVR, Steam Frame, and PlayStation VR2 (PSVR2) in late 2026 and 2027. We’ll be breaking down every trailer in real time, separating genuine m",
+   "image": "https://i1.ytimg.com/vi/tAAKVFk5w0c/hqdefault.jpg",
+   "text": "VR Games Showcase LIVE Reaction | New Quest 3, PSVR2 & PCVR Reveals! Welcome to the VR Games Showcase December 2026 LIVE Watch Party & Reaction! 🥽🔥Join me live as we watch the final VR Games Showcase of 2026—featuring over 20 upcoming VR games, world premieres, surprise drops, and major updates heading to Meta Quest 3 / 3S, PCVR, Steam Frame, and PlayStation VR2 (PSVR2) in late 2026 and 2027. We’ll be breaking down every trailer in real time, separating genuine must-play VR titles from the hype, and discussing what this lineup actually means for VR gamers going into 2027. Drop your predictions and reactions in the live chat! ⭐️How To Support The Channel and my Content: ⭐️Become a YouTube channel member with exclusive benefits: https://www.youtube.com/channel/UCnrAvt4i_2WV3yEKWyEUMlg/join ⭐️Sign up as aPatron with exclusive benefits: https://www.patreon.com/c/GamertagVR ⭐️Save 10% on all Meta Quest Games by using code ‘GTVR’ at the checkout ⭐️Grab some prescription lenses for your VR headsets Vr Rock and save 10% using code 'GTVR' https://www.vr-rock.com/?ref=gamertagvr ⭐️GFuel Energy and using my code 'GTVR' to save 20% on all your purchases at checkout👉 https://gfuel.com Comment which game you’re most excited for! #VRGamesShowcase #VRGS #MetaQuest #PSVR2 #PCVR #VRGamingOfficial",
+   "repos": [],
+   "firstSeen": "2026-12-09T01:57:04.677Z"
+  },
+  {
+   "title": "MiSTer PGM2, z486 Update, Analogue Pocket DAC Arrives, CPS3 is Playable & Tang 20K Amiga - 416",
+   "url": "https://www.youtube.com/watch?v=XR8aI1vN5_c",
+   "date": "2026-12-08T19:50:24.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Buy a Octopus TR Fightstick - currently $349 https://www.trfightstick.com/ USE CODE \"PixelCherryNinja\" for 10% OFF Site wide https://fightboxarcade.com/ EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Za",
+   "image": "https://i1.ytimg.com/vi/XR8aI1vN5_c/hqdefault.jpg",
+   "text": "MiSTer PGM2, z486 Update, Analogue Pocket DAC Arrives, CPS3 is Playable & Tang 20K Amiga - 416 Buy a Octopus TR Fightstick - currently $349 https://www.trfightstick.com/ USE CODE \"PixelCherryNinja\" for 10% OFF Site wide https://fightboxarcade.com/ EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" (affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa Find all the sources here https://pixelcherryninja.blogspot.com/ Special thanks to channel Patreon's Silver Ninja's - John Gillotte, Matt Rogers, Meathax, RGM, SmoMo, VimDiesel Bronze Ninja's - Adrian Mackerill, Alessandro Gulli, Alexander Facchini, Anime0t4ku, Bjamiork, craigpow, Curt Dittmer, Ernie D, Fizzun Dirtnap, Juan Alvarez, Keith F. Kelly, Mando5, ncc1701p, Nicholas Robertson-Muir, Peter Davis, phillai, Rap, Rap, Scott Dowdle, Tamariel, theypsilon, ZXFace A special Thanks to all Channel Members I Really Really Like PCN! - RGM - Random Gaming Moments https://www.youtube.com/channel/UCIm6dft7oV92-zMCn4A6g2Q I Really Like PCN! - Aleem Tayyab, Alphanu1, Anime0t4ku, ArinoSeb, Bjamiork, CryptoCSguy, Giuliano Pedersoli, Iñaki Etxebarria, Michael O’Hara, RaudoKun, Silent253, Terry BD",
+   "repos": [],
+   "firstSeen": "2026-12-09T01:57:04.677Z"
+  },
+  {
+   "title": "Arcade Racer FlatOut 4: Total Insanity VR Speeds Onto PlayStation VR2 Next Week",
+   "url": "https://www.uploadvr.com/arcade-racer-flatout-4-total-insanity-vr-speeds-onto-playstation-vr2-next-week/",
+   "date": "2026-12-08T19:50:00.000Z",
+   "source": "UploadVR",
+   "outlet": "UploadVR",
+   "summary": "FlatOut 4: Total Insanity VR brings the carnage to PlayStation VR2 on December 15.",
+   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/flatout-4-vr-key-art.png",
+   "text": "Arcade Racer FlatOut 4: Total Insanity VR Speeds Onto PlayStation VR2 Next Week Impact Inked & Flat2VR Spark have confirmed a December 15 date for FlatOut 4: Total Insanity VR's long-awaited launch on PlayStation VR2. The announcement was made during today's VR Games Showcase as part of Impact Inked's Unlock the Vault initiative, a series of reveals for new PS VR2 titles being made by known figures in the PlayStation community. The FlatOut news was delivered by Rob Pearson from the PlayStation Access YouTube channel in this video: 0:00 / 1:07 1× Pearson also announced that he would be livestreaming the game on the PlayStation Access channel the day it releases, exposing the game to the channel's 2.18M subscribers. Total Insanity launched in Steam Early Access in May. I played it then and had an absolute blast, saying it delivered \"in spades\" when it came to fun factor . The arcade racer would go on to a full 1.0 release in October with a slew of new features and a price increase from $19.99 to $29.99, matching its flatscreen equivalent. A Flat2VR post on X confirmed the new version will run at a native 90Hz with eye-tracked dynamic foveated rendering and support for racing wheels and adaptive triggers. Otherwise, we will all find out together when FlatOut 4: Total Insanity VR arrives on PS VR2 on December 15.",
+   "repos": [],
+   "firstSeen": "2026-12-09T01:57:04.677Z"
+  },
+  {
+   "title": "Make Your OWN VR Mods! #VR #VRMods #VRMod",
+   "url": "https://www.youtube.com/watch?v=wgIjCKYb9yM",
+   "date": "2026-12-08T19:15:10.000Z",
+   "source": "YouTube: Paradise Decay",
+   "outlet": "YouTube: Paradise Decay",
+   "summary": "►►►Buy me a Coffee! https://buymeacoffee.com/paradisede1 (Helps me to get MORE games to showcase with VR Mods!) ►Patreon: https://www.patreon.com/ParadiseDecay ►Discord: https://discordapp.com/invite/hBgUqYD ►PD Steam Curator Group: http://store.steampowered.com/curator/6659922-Paradise-Decay-Game-Reviews/ --------------------------------------------------------------------------------------------",
+   "image": "https://i4.ytimg.com/vi/wgIjCKYb9yM/hqdefault.jpg",
+   "text": "Make Your OWN VR Mods! #VR #VRMods #VRMod ►►►Buy me a Coffee! https://buymeacoffee.com/paradisede1 (Helps me to get MORE games to showcase with VR Mods!) ►Patreon: https://www.patreon.com/ParadiseDecay ►Discord: https://discordapp.com/invite/hBgUqYD ►PD Steam Curator Group: http://store.steampowered.com/curator/6659922-Paradise-Decay-Game-Reviews/ --------------------------------------------------------------------------------------------- ☆ MY PC Specs: https://www.scan.co.uk/products/3xs-edge-rtx-intel-core-ultra-9-285k-32gb-ddr5-16gb-nvidia-rtx-5080-2tb-ssd-win-11? ☆ My Dedicated Router: https://www.amazon.co.uk/dp/B0B42GCD76?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1 ☆ Meta Quest 3 ☆ GeForce RTX 5080 ☆ Windows 11, 64 bit ☆ Intel(R) Core(TM) Ultra 9 285K 3.70 GHz ☆ 32.0GB Ram #ai #AIMods #AIVRMods #VRMod #Quest3 #QuestCreatorPartner #quest3s #metaquest #metaquest3 #metaquest3s #quest3games #roomscale #steam #steamvr #Quest3 #vrmods --------------------------------------------------------------- Thank you for watching the video! Please leave a 👍 Subscribe if you enjoy VR & hit the 🔔 🎵 - My NEW Digital Album 'Ai2': https://paradisedecay.bandcamp.com/album/ai2 👀➦ PayPal (Buy me a coffee!): paradisedecay@virginmedia.com 👾Patreon - https://www.patreon.com/ParadiseDecayTM 👕 PD Merch - https://paradise-decay-merch-shop.myspreadshop.co.uk/ 🐦 X - https://x.com/ParadiseDecayVR 📽️ Youtube - https://www.youtube.com/user/ParadiseDecay 💁🏻‍♂️ Facebook - https://www.faceb",
+   "repos": [],
+   "firstSeen": "2026-12-09T01:57:04.677Z"
+  },
+  {
+   "title": "GTA VR Has Never Looked THIS REAL!",
+   "url": "https://www.youtube.com/watch?v=MQgxNYCq4sk",
+   "date": "2026-12-08T17:00:15.000Z",
+   "source": "YouTube: Beardo Benjo",
+   "outlet": "YouTube: Beardo Benjo",
+   "summary": "GTA 5 VR has never looked THIS REAL! Thanks to experimental Neural Rendering technology and the MVGA mod (Make Visuals Great Again), the world of Los Santos is looking more realistic than ever before, with incredible lighting, reflections and enhanced visual detail that take GTA VR to another level. Combine these impressive visuals with full VR motion controls, physical interactions and immersive ",
+   "image": "https://i2.ytimg.com/vi/MQgxNYCq4sk/hqdefault.jpg",
+   "text": "GTA VR Has Never Looked THIS REAL! GTA 5 VR has never looked THIS REAL! Thanks to experimental Neural Rendering technology and the MVGA mod (Make Visuals Great Again), the world of Los Santos is looking more realistic than ever before, with incredible lighting, reflections and enhanced visual detail that take GTA VR to another level. Combine these impressive visuals with full VR motion controls, physical interactions and immersive first-person gameplay and Grand Theft Auto V is starting to feel like a whole new game... but is it better than GTA 6? Grab the GTA VR mod here: https://github.com/LVL-VR/GTAVXR Join this channel to get access to perks: https://www.youtube.com/channel/UCSzUG-hFZgaKpYA6w2WS8sQ/join If you want more VR gameplay videos, VR game reviews & VR first impressions then make sure to leave a like, drop a comment down below & hit subscribe to be rewarded with a constant stream of endless content made with love and care. I release a new pure gameplay video every Monday & cover first impressions & VR horror longplays 3 to 4 times a week. All your support is appreciated & simply engaging with these videos helps me to continue improving the content I make. Follow me on Twitter here - https://twitter.com/BeardoBenjoYT #VR #gta #VRGameplay #Quest3 #PSVR2 #Quest2 #PCVR #Questcreatorpartner - GTA 5 VR Mod / New GTA 5 VR Gameplay - VR GTA Game / New VR GTA Game - GTA 5 VR Mod / GTA 5 VR Motion Controls - GTA 5 Enhanced VR Mod / GTA 5 VR Luke Ross 2026 - New GTA 5 VR Mod",
+   "repos": [
+    "github:LVL-VR/GTAVXR"
+   ],
+   "firstSeen": "2026-12-09T01:57:04.677Z"
+  },
+  {
+   "title": "HyperYuki in VR! (SSX like Snowboard)",
+   "url": "https://www.youtube.com/shorts/jJ2Q_G7XxzU",
+   "date": "2026-12-08T17:00:00.000Z",
+   "source": "YouTube: LunchAndVR",
+   "outlet": "YouTube: LunchAndVR",
+   "summary": "_ Thanks for coming! Appreciate you dropping by here, you're a cool person. If you want to stay around, I do all things VR & gaming related. (lunch included) Lunch's Discounts/affiliates here: https://linktr.ee/lunchandvr #vr #virtualreality #ar #mr #questcreatorpartner #gaming",
+   "image": "https://i3.ytimg.com/vi/jJ2Q_G7XxzU/hqdefault.jpg",
+   "text": "HyperYuki in VR! (SSX like Snowboard) _ Thanks for coming! Appreciate you dropping by here, you're a cool person. If you want to stay around, I do all things VR & gaming related. (lunch included) Lunch's Discounts/affiliates here: https://linktr.ee/lunchandvr #vr #virtualreality #ar #mr #questcreatorpartner #gaming",
+   "repos": [],
+   "firstSeen": "2026-12-09T01:57:04.677Z"
+  },
+  {
+   "title": "Finally, KCD2 Gets Real Motion Controls In VR! #kcd2 #gaming #vr",
+   "url": "https://www.youtube.com/shorts/jJeOOWRrgBQ",
+   "date": "2026-12-08T16:45:27.000Z",
+   "source": "YouTube: ReaperzVR",
+   "outlet": "YouTube: ReaperzVR",
+   "summary": "KCD2 in VR With Motion Controls is INSANE! #kingdomcomedeliverance2 #vr #quest3",
+   "image": "https://i3.ytimg.com/vi/jJeOOWRrgBQ/hqdefault.jpg",
+   "text": "Finally, KCD2 Gets Real Motion Controls In VR! #kcd2 #gaming #vr KCD2 in VR With Motion Controls is INSANE! #kingdomcomedeliverance2 #vr #quest3",
+   "repos": [],
+   "firstSeen": "2026-12-09T01:57:04.677Z"
+  },
+  {
    "title": "Ravenfield VR Performance / New VR Mod with 6DOF Motion Controls / Quest 3 + RTX 4080 Super",
    "url": "https://www.youtube.com/watch?v=-9qdlappQDk",
    "date": "2026-12-08T15:00:23.000Z",
@@ -11,6 +137,18 @@
    "text": "Ravenfield VR Performance / New VR Mod with 6DOF Motion Controls / Quest 3 + RTX 4080 Super 00:00 - VR gameplay 04:21 - VR gameplay with FPS overlay 09:10 - Vehicles 11:00 - Manual reloading 13:21 - Dual wield 14:10 - VR settings Ravenfield VR mod was made by - Ravenfield - https://store.steampowered.com/app/636480/Ravenfield/",
    "repos": [],
    "firstSeen": "2026-12-08T15:43:27.804Z"
+  },
+  {
+   "title": "RetroAchievements Now Available for Recomps and Decomps",
+   "url": "https://retrohandhelds.gg/retroachievements-now-available-for-recomps-and-decomps/",
+   "date": "2026-12-08T14:36:46.000Z",
+   "source": "Retro Handhelds",
+   "outlet": "Retro Handhelds",
+   "summary": "RetroAchievements announced that they would be supporting recomp and decomp projects, with developers using existing achievement sets for the games. The post RetroAchievements Now Available for Recomps and Decomps first appeared on Retro Handhelds .",
+   "image": null,
+   "text": "RetroAchievements Now Available for Recomps and Decomps In an announcement made on the RetroAchievement forums , RetroAchievements stated that the service will now be available for recompilation and decompilation gaming projects . As more and more of these recomp and decomp projects begin to surface, it's great to see that RetroAchievements is open to supporting achievement sets for these games. What We Know MK64 Reloaded widescreen using MarioKart64Recomp RetroAchievements has stated that “developers are welcome to integrate with existing RA sets in casual mode starting today, with no approval process whatsoever required”. These projects would use existing in-game achievement sets as-is, with a unique User-Agent header to be able to clearly identify them from the existing achievement sets for users. Since most of these projects preserve the actual assets and gameplay of the original, while layering on modern conveniences, it makes sense to use existing achievement sets for these games as nothing in the game has changed to warrant a new one. For games like Space Station Silicon Valley Recompiled , Quest 64 Recompilation , The Legend of Zelda: Majora's Mask Recompilation , and many more, this means that players will be able to play these games with the existing RetroAchievement sets, while taking advantage of the modern conveniences these recompilation projects offer, like better framerate and resolution, modern control options, widescreen support, and low-power requirements. ",
+   "repos": [],
+   "firstSeen": "2026-12-09T01:57:04.677Z"
   },
   {
    "title": "An unofficial PC port of Grand Theft Auto VI was launched on a GeForce GTX 1080 Ti graphics card with 33 FPS.",
@@ -6929,14 +7067,14 @@
    "firstSeen": "2026-11-15T15:43:49.692Z"
   },
   {
-   "title": "Assetto Corsa VR in 140° FOV Is UNREAL! (Pimax Crystal Super Ultra-Wide)",
+   "title": "Assetto Corsa VR in 140° FOV Is INSANE! (Pimax Crystal Super Ultra-Wide)",
    "url": "https://www.youtube.com/watch?v=DUzZ0wHfxvA",
    "date": "2026-11-15T12:29:34.000Z",
    "source": "YouTube: VR DaD",
    "outlet": "YouTube: VR DaD",
    "summary": "🔗 Get a Pimax Crystal Super, Use code VRDad and support the channel at no additional cost : https://store.pimax.com/products/pimax-headset-with-pimax-evo-software?ref=VrDad 🔗 Get yourself a motion sim with a $200 VR Dad discount: https://shallxr.com/products/yaw-u-the-only-full-360-motion-simulator-for-flight-sims?ref=VRDaD 🔗 Join my Discord: https://discord.gg/S2hpcXasER 💖 Support the channel",
    "image": "https://i1.ytimg.com/vi/DUzZ0wHfxvA/hqdefault.jpg",
-   "text": "Assetto Corsa VR in 140° FOV Is UNREAL! (Pimax Crystal Super Ultra-Wide) 🔗 Get a Pimax Crystal Super, Use code VRDad and support the channel at no additional cost : https://store.pimax.com/products/pimax-headset-with-pimax-evo-software?ref=VrDad 🔗 Get yourself a motion sim with a $200 VR Dad discount: https://shallxr.com/products/yaw-u-the-only-full-360-motion-simulator-for-flight-sims?ref=VRDaD 🔗 Join my Discord: https://discord.gg/S2hpcXasER 💖 Support the channel by becoming a Member: https://www.youtube.com/channel/UCk3kCEYhdR6mJX1wsaYPsOw/join Jumping into the cockpit of Assetto Corsa with the Pimax Crystal Super Ultra-Wide to see what high-end optical clarity and a massive 140° field of view actually feel like at full speed! Sim racing is easily one of the biggest beneficiaries of ultra-wide VR lenses—being able to spot apexes, read your steering wheel telemetry clearly, and check your side mirrors with natural peripheral vision completely changes the sense of speed. In this video, I share my honest, no-nonsense thoughts on the visual sharpness, comfort during a race, and overall performance in Assetto Corsa. 💬 Join the Discussion: For sim racing in VR, do you prioritize raw pixel clarity or a wider field of view? Let me know your setup in the comments below! 👍 Like & Subscribe for more honest PCVR benchmarks, sim racing tests, and hardware reviews! Ciao! #️⃣ Hashtags:#AssettoCorsa #PimaxCrystalSuper #SimRacing #PCVR #VRGaming ⏱️ Timestamps: 00:00 - Intro 00:15 - O",
+   "text": "Assetto Corsa VR in 140° FOV Is INSANE! (Pimax Crystal Super Ultra-Wide) 🔗 Get a Pimax Crystal Super, Use code VRDad and support the channel at no additional cost : https://store.pimax.com/products/pimax-headset-with-pimax-evo-software?ref=VrDad 🔗 Get yourself a motion sim with a $200 VR Dad discount: https://shallxr.com/products/yaw-u-the-only-full-360-motion-simulator-for-flight-sims?ref=VRDaD 🔗 Join my Discord: https://discord.gg/S2hpcXasER 💖 Support the channel by becoming a Member: https://www.youtube.com/channel/UCk3kCEYhdR6mJX1wsaYPsOw/join Jumping into the cockpit of Assetto Corsa with the Pimax Crystal Super Ultra-Wide to see what high-end optical clarity and a massive 140° field of view actually feel like at full speed! Sim racing is easily one of the biggest beneficiaries of ultra-wide VR lenses—being able to spot apexes, read your steering wheel telemetry clearly, and check your side mirrors with natural peripheral vision completely changes the sense of speed. In this video, I share my honest, no-nonsense thoughts on the visual sharpness, comfort during a race, and overall performance in Assetto Corsa. 💬 Join the Discussion: For sim racing in VR, do you prioritize raw pixel clarity or a wider field of view? Let me know your setup in the comments below! 👍 Like & Subscribe for more honest PCVR benchmarks, sim racing tests, and hardware reviews! Ciao! #️⃣ Hashtags:#AssettoCorsa #PimaxCrystalSuper #SimRacing #PCVR #VRGaming ⏱️ Timestamps: 00:00 - Intro 00:15 - O",
    "repos": [],
    "firstSeen": "2026-11-15T15:43:49.692Z"
   },
@@ -7820,14 +7958,14 @@
    "firstSeen": "2026-11-12T16:54:15.494Z"
   },
   {
-   "title": "Testing the Pimax Crystal Super in Skyrim VR! (140° FOV Mad God Overhaul)",
+   "title": "Skyrim VR NEVER Looked so Crisp! (Pimax Crystal Super)",
    "url": "https://www.youtube.com/watch?v=McHY8C3FkqE",
    "date": "2026-11-11T22:57:30.000Z",
    "source": "YouTube: VR DaD",
    "outlet": "YouTube: VR DaD",
    "summary": "📌 Useful Links & Resources: Get a Pimax Crystal Super, Use code VRDad and support the channel at no additional cost : 🔗 https://store.pimax.com/products/pimax-headset-with-pimax-evo-software?ref=VrDad 🔗 Subreddit: r/PCVR 🔗 Discord: https://discord.gg/S2hpcXasER 💖 Support the channel by becoming a Member: https://www.youtube.com/channel/UCk3kCEYhdR6mJX1wsaYPsOw/join We are jumping back into on",
    "image": "https://i2.ytimg.com/vi/McHY8C3FkqE/hqdefault.jpg",
-   "text": "Testing the Pimax Crystal Super in Skyrim VR! (140° FOV Mad God Overhaul) 📌 Useful Links & Resources: Get a Pimax Crystal Super, Use code VRDad and support the channel at no additional cost : 🔗 https://store.pimax.com/products/pimax-headset-with-pimax-evo-software?ref=VrDad 🔗 Subreddit: r/PCVR 🔗 Discord: https://discord.gg/S2hpcXasER 💖 Support the channel by becoming a Member: https://www.youtube.com/channel/UCk3kCEYhdR6mJX1wsaYPsOw/join We are jumping back into one of the most heavily modded, jaw-dropping VR experiences possible—Skyrim VR running the massive Mad God Overhaul (featuring over 2,000+ mods)—but this time, we are experiencing it through the brand-new Pimax Crystal Super Ultra-Wide headset! Pimax sent this beast over, and I wanted to see if its mind-blowing visual clarity and insanely wide field of view could truly do justice to this next-level visual overhaul. In this video, we explore how the game looks under these ultra-wide lenses. If you want to see just how far we can push Skyrim's visuals and see if high-end PCVR headsets are the ultimate way to experience heavily modded open worlds, let's dive into the gameplay! 💬 Join the Discussion: Do you think the extra FOV and clarity of high-end headsets are worth the massive hardware demands, or are you sticking with more mainstream gear? Let's talk in the comments! 👍 Like & Subscribe for more honest PCVR benchmarks, hardware reviews, and VR mod showcases! Ciao!",
+   "text": "Skyrim VR NEVER Looked so Crisp! (Pimax Crystal Super) 📌 Useful Links & Resources: Get a Pimax Crystal Super, Use code VRDad and support the channel at no additional cost : 🔗 https://store.pimax.com/products/pimax-headset-with-pimax-evo-software?ref=VrDad 🔗 Subreddit: r/PCVR 🔗 Discord: https://discord.gg/S2hpcXasER 💖 Support the channel by becoming a Member: https://www.youtube.com/channel/UCk3kCEYhdR6mJX1wsaYPsOw/join We are jumping back into one of the most heavily modded, jaw-dropping VR experiences possible—Skyrim VR running the massive Mad God Overhaul (featuring over 2,000+ mods)—but this time, we are experiencing it through the brand-new Pimax Crystal Super Ultra-Wide headset! Pimax sent this beast over, and I wanted to see if its mind-blowing visual clarity and insanely wide field of view could truly do justice to this next-level visual overhaul. In this video, we explore how the game looks under these ultra-wide lenses. If you want to see just how far we can push Skyrim's visuals and see if high-end PCVR headsets are the ultimate way to experience heavily modded open worlds, let's dive into the gameplay! 💬 Join the Discussion: Do you think the extra FOV and clarity of high-end headsets are worth the massive hardware demands, or are you sticking with more mainstream gear? Let's talk in the comments! 👍 Like & Subscribe for more honest PCVR benchmarks, hardware reviews, and VR mod showcases! Ciao!",
    "repos": [],
    "firstSeen": "2026-11-12T16:54:15.494Z"
   },
