@@ -1,7 +1,7 @@
 {
  "meta": {
   "seededAt": "2026-10-25T14:56:57.670Z",
-  "lastSearchAt": "2026-12-09T01:57:04.677Z"
+  "lastSearchAt": "2026-12-10T08:55:05.615Z"
  },
  "firstSeen": {
   "00-evan/shattered-pixel-dungeon": "2026-11-18T07:43:56.086Z",
@@ -455,6 +455,8 @@
   "baywilly/crazy-taxi-vr-standalone": "2026-10-23T22:25:39.434Z",
   "baywilly/metal-gear-solid-vr-standalone": "2026-10-23T22:25:39.434Z",
   "bazset/openfpga_bazset#bazset-chacknpop": "2026-12-09T18:06:06.747Z",
+  "bazset/openfpga_bazset#bazset-cps3": "2026-12-10T08:55:05.615Z",
+  "bazset/openfpga_bazset#bazset-packnbangbang": "2026-12-10T08:55:05.615Z",
   "bazset/openfpga_bazset#bazset-turtleship": "2026-12-09T18:06:06.747Z",
   "bbbbbr/gameboy_button_test": "2026-10-26T15:18:29.150Z",
   "bbelgg/rs-rearmed": "2026-11-25T00:54:42.170Z",
@@ -2323,6 +2325,7 @@
   "king-ej/high-entropy-challenges-vr": "2026-10-25T15:36:27.479Z",
   "king-ej/i-hate-this-place-vr-mod": "2026-11-15T15:43:49.692Z",
   "king-ej/lake-lake---season-s-greetings-vr": "2026-11-05T12:33:40.140Z",
+  "king-ej/mik-vr": "2026-12-10T08:55:05.615Z",
   "king-ej/nightmare-of-decay-vr": "2026-11-02T18:34:06.476Z",
   "king-ej/penguin-colony-vr": "2026-10-25T15:36:27.479Z",
   "king-ej/perished-truth-vr": "2026-12-06T01:47:58.559Z",
@@ -4637,6 +4640,7 @@
   "stoniac/inscryption-vr": "2026-11-30T08:45:35.469Z",
   "stopsine/gga64recomp": "2026-11-03T02:28:07.541Z",
   "stormy1701/dd2enhanced": "2026-11-28T16:59:43.721Z",
+  "stormy1701/gt-enhanced": "2026-12-10T08:55:05.615Z",
   "strider973/einhander-recompiled": "2026-10-23T22:25:39.434Z",
   "strider973/street-fighter-ex2-plus-recompiled": "2026-10-23T22:25:39.434Z",
   "strider973/strider-2-recompiled": "2026-10-23T22:25:39.434Z",
@@ -4801,6 +4805,7 @@
   "thebozos/dc_recomp": "2026-11-28T16:59:43.721Z",
   "thebozos/onimusha_recomp": "2026-11-29T22:44:55.090Z",
   "thebozos/tmb_recomp": "2026-11-04T00:42:58.054Z",
+  "thebozos/vp2s_recomp": "2026-12-10T08:55:05.615Z",
   "thebradshaw/1080-snowboarding-decomp": "2026-10-26T21:06:11.803Z",
   "thebradshaw/hellfire-saga-pc": "2026-11-07T14:57:40.219Z",
   "thebradshaw/topgear-pc": "2026-10-25T15:36:27.479Z",
@@ -4894,6 +4899,7 @@
   "tmcleroy/muscle-march-recomp": "2026-11-14T15:13:09.537Z",
   "tmcleroy/sf3comp": "2026-11-14T20:48:58.968Z",
   "tmcleroy/soulcalibur2-recomp": "2026-11-04T00:42:58.054Z",
+  "tmcleroy/spelunkomp": "2026-12-10T08:55:05.615Z",
   "tmewett/broguece": "2026-11-02T06:28:55.587Z",
   "tmodloader/tmodloader": "2026-11-07T20:20:18.275Z",
   "toby01019/openfpga-c64-mister": "2026-10-27T20:48:40.902Z",
@@ -12203,6 +12209,35 @@
    },
    "autoFollow": true
   },
+  "king-ej/mik-vr": {
+   "id": "king-ej/mik-vr",
+   "name": "Mik VR",
+   "game": "Mik VR",
+   "categories": [
+    "Other",
+    "VR Ports"
+   ],
+   "type": "port",
+   "tags": [
+    "VR"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "King-EJ/Mik-VR"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "Test Your Fear of Heights in MIK VR Mod - Native Stereo, Head-Tracking, and Motion Controls",
+    "url": "https://www.youtube.com/watch?v=PdQBIHrykvE",
+    "source": "YouTube: FastLawyer",
+    "date": "2026-12-10T07:46:30.000Z"
+   },
+   "autoFollow": true
+  },
   "king-ej/nightmare-of-decay-vr": {
    "id": "king-ej/nightmare-of-decay-vr",
    "name": "Nightmare of Decay VR",
@@ -18153,6 +18188,30 @@
    },
    "autoFollow": true
   },
+  "thebozos/vp2s_recomp": {
+   "id": "thebozos/vp2s_recomp",
+   "name": "VP2S Recomp",
+   "game": "VP2S Recomp",
+   "categories": [
+    "PlayStation 2"
+   ],
+   "type": "recompilation",
+   "tags": [],
+   "repo": {
+    "host": "github",
+    "path": "TheBozos/VP2S_Recomp"
+   },
+   "links": [],
+   "sources": [
+    "search"
+   ],
+   "discoveredFrom": {
+    "kind": "search",
+    "title": "PS2Recomp in:readme stars:>20",
+    "date": "2026-12-10T08:55:05.615Z"
+   },
+   "autoFollow": false
+  },
   "thecosmictangerine-cloud/dishonored-2-vr": {
    "id": "thecosmictangerine-cloud/dishonored-2-vr",
    "name": "dishonored 2 vr",
@@ -18484,6 +18543,32 @@
     "date": "2026-10-24T18:51:55.727Z"
    },
    "autoFollow": true
+  },
+  "tmcleroy/spelunkomp": {
+   "id": "tmcleroy/spelunkomp",
+   "name": "spelunkomp",
+   "game": "spelunkomp",
+   "categories": [
+    "Arcade"
+   ],
+   "type": "recompilation",
+   "tags": [],
+   "repo": {
+    "host": "github",
+    "path": "tmcleroy/spelunkomp"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "Cave Arcade Games Recompiled for PC | 26 Games in One Package! (CV1000, Cave 68000, IGS PGM)",
+    "url": "https://www.youtube.com/watch?v=rByOKkfICC4",
+    "source": "YouTube: Pixel Cherry Ninja",
+    "date": "2026-12-09T23:50:00.000Z"
+   },
+   "autoFollow": false
   },
   "tomt113tomt113-star/undisputed---vr": {
    "id": "tomt113tomt113-star/undisputed---vr",
