@@ -1,6 +1,74 @@
 {
  "articles": [
   {
+   "title": "Metal Garden VR - UEVR Mod - 3DOF Weapon, Synchronized Sequential, Head-Tracking - Meta Quest 3 (PC)",
+   "url": "https://www.youtube.com/watch?v=5uu6W1V8-8E",
+   "date": "2026-12-13T07:51:35.000Z",
+   "source": "YouTube: FastLawyer",
+   "outlet": "YouTube: FastLawyer",
+   "summary": "I bought this game! Metal Garden is an indie single-player first-person shooter FPS. Metal Garden can be played in Virtual Reality with the UEVR Mod by Praydog (nightly version) / fork by Joey Hodge. Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/3539440/Metal_Garden/ You can download the UEVR nightly build o",
+   "image": "https://i2.ytimg.com/vi/5uu6W1V8-8E/hqdefault.jpg",
+   "text": "Metal Garden VR - UEVR Mod - 3DOF Weapon, Synchronized Sequential, Head-Tracking - Meta Quest 3 (PC) I bought this game! Metal Garden is an indie single-player first-person shooter FPS. Metal Garden can be played in Virtual Reality with the UEVR Mod by Praydog (nightly version) / fork by Joey Hodge. Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/3539440/Metal_Garden/ You can download the UEVR nightly build on Github here: https://github.com/praydog/UEVR-nightly Download the community profile and join the Flatscreen to VR modding community here: https://discord.com/invite/flat2vr Please join my Steam Curator Group here: https://steamcommunity.com/groups/CIVRI",
+   "repos": [
+    "github:praydog/UEVR-nightly"
+   ],
+   "firstSeen": "2026-12-13T08:45:36.869Z"
+  },
+  {
+   "title": "Mortal Kombat Recomp Out NOW with Rollback Netcode",
+   "url": "https://www.youtube.com/watch?v=Z7Q9WIdLHWE",
+   "date": "2026-12-13T02:00:38.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica A new Xbox 360 recomp is out now! A Mortal Kombat recomp with rollback netcode! Who wouldn't want a Mortal Kombat Komplete Edition recomp? Especially when its an Xbox 360 recomp! More Xbox PC ports are a good thing :) To go along with all the PS5 PC ports, PS4 PC ports, PS3 recomps, Switch 2 recomps and OG Switch recomps we have been ",
+   "image": "https://i3.ytimg.com/vi/Z7Q9WIdLHWE/hqdefault.jpg",
+   "text": "Mortal Kombat Recomp Out NOW with Rollback Netcode SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica A new Xbox 360 recomp is out now! A Mortal Kombat recomp with rollback netcode! Who wouldn't want a Mortal Kombat Komplete Edition recomp? Especially when its an Xbox 360 recomp! More Xbox PC ports are a good thing :) To go along with all the PS5 PC ports, PS4 PC ports, PS3 recomps, Switch 2 recomps and OG Switch recomps we have been getting lately Get it here: https://github.com/machinebreak/mk9-lauta Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica VGE",
+   "repos": [
+    "github:machinebreak/mk9-lauta"
+   ],
+   "firstSeen": "2026-12-13T08:45:36.869Z"
+  },
+  {
+   "title": "Dreamcast on Analogue Pocket?! A New FPGA Core Is Here!",
+   "url": "https://www.youtube.com/watch?v=BqPcLPBiIIM",
+   "date": "2026-12-12T23:42:30.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.c",
+   "image": "https://i3.ytimg.com/vi/BqPcLPBiIIM/hqdefault.jpg",
+   "text": "Dreamcast on Analogue Pocket?! A New FPGA Core Is Here! Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Ways to Support the Channel (some affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa Could the SEGA Dreamcast really run on the Analogue Pocket? An ambitious new project called Pocket Dreamcast is attempting to bring Dreamcast hardware to Analogue's FPGA handheld. This is currently an early alpha proof of concept, rather than a fully working Dreamcast core. Most games won't boot yet, there are still plenty of issues, and the developer acknowledges that the Analogue Pocket's FPGA resources may prevent a properly functioning Dreamcast core from ever being achieved. Nevertheless, it's fascinating to see this work happening, particularly as a foundation for further development by the FPGA community. The project also includes a separate Dreamcast VMU core, recreating the console's iconic memory card. Project and source ",
+   "repos": [
+    "github:tortugaveloz/pocket-dreamcast"
+   ],
+   "firstSeen": "2026-12-13T08:45:36.869Z"
+  },
+  {
+   "title": "DERELIKT VR Performance / New VR Mod with 6DOF Motion Controls / Quest 3 + RTX 4080 Super",
+   "url": "https://www.youtube.com/watch?v=2NV5WllQFEI",
+   "date": "2026-12-12T22:01:36.000Z",
+   "source": "YouTube: NotAGameAddict",
+   "outlet": "YouTube: NotAGameAddict",
+   "summary": "00:00 - VR gameplay 07:41 - VR gameplay with FPS overlay 17:08 - VR settings DERELIKT VR mod made by Jfenton - https://github.com/jfenton/DERELIKTVR DERELIKT - https://store.steampowered.com/app/3810510/DERELIKT/",
+   "image": "https://i3.ytimg.com/vi/2NV5WllQFEI/hqdefault.jpg",
+   "text": "DERELIKT VR Performance / New VR Mod with 6DOF Motion Controls / Quest 3 + RTX 4080 Super 00:00 - VR gameplay 07:41 - VR gameplay with FPS overlay 17:08 - VR settings DERELIKT VR mod made by Jfenton - https://github.com/jfenton/DERELIKTVR DERELIKT - https://store.steampowered.com/app/3810510/DERELIKT/",
+   "repos": [
+    "github:jfenton/DERELIKTVR"
+   ],
+   "firstSeen": "2026-12-13T08:45:36.869Z"
+  },
+  {
+   "title": "Super Mario RPG Recomp Out NOW! The Switch Remake",
+   "url": "https://www.youtube.com/watch?v=8qeHG2mdHwo",
+   "date": "2026-12-12T22:00:24.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica Another 100% playable Nintendo Switch Recomp is out now! A Super Mario RPG recomp! More Nintendo PC ports? yes please...especially when its a Super Mario RPG remake Recomp Sure we have a TON of N64 recomps and N64 PC ports and even GameCube recomps and GameCube PC ports with the Twilight Princess PC port...and even a few Wii recomps! ",
+   "image": "https://i1.ytimg.com/vi/8qeHG2mdHwo/hqdefault.jpg",
+   "text": "Super Mario RPG Recomp Out NOW! The Switch Remake SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica Another 100% playable Nintendo Switch Recomp is out now! A Super Mario RPG recomp! More Nintendo PC ports? yes please...especially when its a Super Mario RPG remake Recomp Sure we have a TON of N64 recomps and N64 PC ports and even GameCube recomps and GameCube PC ports with the Twilight Princess PC port...and even a few Wii recomps! But what about Nintendo Switch recomps? Well that was never possible...until now! Nintendo PC ports from the Nintendo Switch generation...are here! Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica You can follow us at IG : ChicagoGameCollector , or join our Discord Server : https://discord.gg/uBtfwD9b7 VGE",
+   "repos": [],
+   "firstSeen": "2026-12-13T08:45:36.869Z"
+  },
+  {
    "title": "MiSTer Golden Axe Enhanced, 500 Set+ RodimusFVC Drop & 6 CPS3 Games & More Analogue Pocket - 420",
    "url": "https://www.youtube.com/watch?v=NOSERxdFejY",
    "date": "2026-12-12T19:50:27.000Z",
@@ -1233,6 +1301,18 @@
    "text": "Silent Hill Townfall UEVR Second Attempt Shall We? One day I swear I’ll finish this…one day.Just not anytime soon.",
    "repos": [],
    "firstSeen": "2026-12-08T15:43:27.804Z"
+  },
+  {
+   "title": "GTA 6's unofficial PC port is coming together faster than expected, hitting 50 FPS at 4K",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZFFvSDc5Vk5HQkhPZU5EOFZLTW5zQVp2bXpOa2xNd1d3YjRCeFN2MDJ6eU9PdGdHd1ZFTHYwVl9GVEt2emluTEItVXZ3U1RLc2k3M0RqS2l4cDFLc04tYy1Tc0k1MUVfb3ZEOUt2NXdieWRObXZSNnR4WVhEVThLeE1meVRpXzVNQzZoM29iODVEMzg1dU5YenUzTWQ3Z2J0MXY3ZGhaQ0RiNUxid0FjU3VQbHpkSmdSVDA2Mzk0QQ?oc=5",
+   "date": "2026-12-08T06:57:55.000Z",
+   "source": "Google News",
+   "outlet": "Sportskeeda Tech",
+   "summary": "",
+   "image": null,
+   "text": "GTA 6's unofficial PC port is coming together faster than expected, hitting 50 FPS at 4K - Sportskeeda Tech GTA 6's unofficial PC port is coming together faster than expected, hitting 50 FPS at 4K Sportskeeda Tech",
+   "repos": [],
+   "firstSeen": "2026-12-13T08:45:36.869Z"
   },
   {
    "title": "Perfect Dark Zero Recomp Makes the Game Good! Out NOW",
