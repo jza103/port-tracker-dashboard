@@ -1,7 +1,7 @@
 {
  "meta": {
   "seededAt": "2026-10-25T14:56:57.670Z",
-  "lastSearchAt": "2026-12-16T21:16:05.442Z"
+  "lastSearchAt": "2026-12-17T20:39:40.042Z"
  },
  "firstSeen": {
   "00-evan/shattered-pixel-dungeon": "2026-11-18T07:43:56.086Z",
@@ -1943,6 +1943,8 @@
   "gminustwo/primerecomp": "2026-10-28T05:57:15.172Z",
   "gminustwo/red_two": "2026-11-19T13:34:23.519Z",
   "gminustwo/rondorecomp": "2026-11-13T01:13:49.326Z",
+  "gminustwo/spaceship": "2026-12-17T20:39:40.042Z",
+  "gminustwo/spaceship3": "2026-12-17T20:39:40.042Z",
   "gminustwo/ttydrecomp": "2026-12-08T02:21:32.022Z",
   "gmpranav/pop-time-run-relooped": "2026-12-15T19:41:09.825Z",
   "gnome41/dk94-sgb": "2026-10-30T06:03:37.031Z",
@@ -4514,6 +4516,7 @@
   "puckhead73/nhl-legacy-recomp": "2026-10-28T21:12:08.030Z",
   "puddingstudio/mister-toasty-squadron": "2026-10-26T15:18:29.150Z",
   "puddz/astralchain-pc": "2026-11-10T02:48:55.931Z",
+  "purelogiccode/5do": "2026-12-17T20:39:40.042Z",
   "pwiecz/command_series": "2026-11-21T21:43:39.396Z",
   "pyrdacor/ambermoon.net": "2026-10-25T15:36:27.479Z",
   "pyrdacor/freeserf.net": "2026-10-25T15:36:27.479Z",
@@ -5758,6 +5761,7 @@
   "vagenam/nexus-recomp": "2026-11-19T23:07:39.871Z",
   "vahokif/i26": "2026-11-16T18:41:30.564Z",
   "valentderah/totk-pc-recomp": "2026-10-30T15:07:53.073Z",
+  "vancevcs/lcspc": "2026-12-17T20:39:40.042Z",
   "vancevcs/vcspc": "2026-12-06T13:44:36.890Z",
   "vandal438642/diamondrush-java-game-decomp-and-porting-project": "2026-12-15T19:41:09.825Z",
   "vandalsempire/lain-psx-decompiled-android": "2026-11-23T00:58:07.892Z",
@@ -5798,6 +5802,7 @@
   "vini1264/breakdown-xberecomp": "2026-12-09T18:06:06.747Z",
   "vini1264/doa1u-xberecomp": "2026-11-17T02:59:38.190Z",
   "vini1264/doa2u-xberecomp": "2026-12-09T18:06:06.747Z",
+  "vinterus/flatout2-re": "2026-12-17T20:39:40.042Z",
   "vinterus/mafia2-re": "2026-12-01T22:53:52.701Z",
   "vinterus/outlast-re": "2026-12-17T15:13:30.286Z",
   "virgenes/sprout": "2026-12-14T21:15:50.563Z",
@@ -5833,6 +5838,7 @@
   "voodatari/dogs-of-war-atari-st-recomp": "2026-11-04T00:42:58.054Z",
   "voodatari/gods-atari-recomp": "2026-12-09T18:06:06.747Z",
   "vornoff/neogeo-launcher": "2026-12-04T13:55:39.545Z",
+  "vpinball/vpinball": "2026-12-17T20:39:40.042Z",
   "vr-stereo-hub/bioshock-trilogy-vr#bioshock-2-remastered": "2026-12-02T21:45:39.072Z",
   "vr-stereo-hub/bioshock-trilogy-vr#bioshock-infinite-vr": "2026-12-02T21:45:39.072Z",
   "vr-stereo-hub/bioshock-trilogy-vr#bioshock-remastered": "2026-12-02T21:45:39.072Z",
@@ -8709,6 +8715,30 @@
     "url": "https://www.youtube.com/watch?v=O14_3a6_BTM",
     "source": "YouTube: Video Game Esoterica",
     "date": "2026-12-05T02:00:26.000Z"
+   },
+   "autoFollow": false
+  },
+  "darkmatter-productions/openpr06": {
+   "id": "darkmatter-productions/openpr06",
+   "name": "open PR06",
+   "game": "open PR06",
+   "categories": [
+    "Other"
+   ],
+   "type": "source-port",
+   "tags": [],
+   "repo": {
+    "host": "github",
+    "path": "DarkMatter-Productions/openPR06"
+   },
+   "links": [],
+   "sources": [
+    "search"
+   ],
+   "discoveredFrom": {
+    "kind": "search",
+    "title": "topic:openxr port stars:>40",
+    "date": "2026-12-17T20:39:40.042Z"
    },
    "autoFollow": false
   },
@@ -21064,6 +21094,7 @@
   "alex-nax/resource": "2026-10-31",
   "alexgaoth/awesome-reverse-engineered": "2026-10-23",
   "alphanu1/sega-model1-mister": "2026-10-23",
+  "andrewinsidelazarev/hmm2-vdac4": "2026-12-17",
   "androosio/thortune": "2026-11-18",
   "anefzaoui/misterdownloadmanager": "2026-11-07",
   "ansiwen/dualjoy": "2026-10-26",
