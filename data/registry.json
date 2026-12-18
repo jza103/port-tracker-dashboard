@@ -1,7 +1,7 @@
 {
  "meta": {
   "seededAt": "2026-10-25T14:56:57.670Z",
-  "lastSearchAt": "2026-12-17T20:39:40.042Z"
+  "lastSearchAt": "2026-12-18T20:38:55.175Z"
  },
  "firstSeen": {
   "00-evan/shattered-pixel-dungeon": "2026-11-18T07:43:56.086Z",
@@ -427,6 +427,7 @@
   "asukaneo/titanium-legion": "2026-12-08T15:43:27.804Z",
   "atari800/atari800": "2026-12-14T21:15:50.563Z",
   "atecep/50cent-bulletproof-pc-port": "2026-11-29T01:25:53.593Z",
+  "atecep/crimson-sea-pc-port": "2026-12-18T20:38:55.175Z",
   "atlantean98/alien-trilogy-remastered": "2026-11-25T00:54:42.170Z",
   "atmudia/srvr": "2026-10-25T15:36:27.479Z",
   "atrblizzard/vtmb-vr": "2026-10-25T19:08:26.092Z",
@@ -622,6 +623,7 @@
   "bigredreport/bigredreport": "2026-11-05T00:56:45.621Z",
   "bigsnek9/shadowrecomp": "2026-11-03T02:28:07.541Z",
   "bigsnek9/wario-world-recomp": "2026-11-03T02:28:07.541Z",
+  "billymonks/radiant-historia-recomp": "2026-12-18T20:38:55.175Z",
   "binary-knight/usurper-reborn": "2026-11-09T18:56:51.851Z",
   "biorhythmicstudios/maximo-gtg": "2026-11-08T20:37:47.848Z",
   "biorhythmicstudios/warioland4": "2026-11-04T00:42:58.054Z",
@@ -843,6 +845,7 @@
   "cesarus85/tiberian-dawn-for-android-and-meta-quest": "2026-12-01T22:53:52.701Z",
   "cgpartlow/gunvalkyrie-xberecomp": "2026-12-18T15:08:19.430Z",
   "cgpartlow/links2004-xberecomp": "2026-11-13T01:13:49.326Z",
+  "ch1ppyone/floigan-bros-recomp": "2026-12-18T20:38:55.175Z",
   "ch1ppyone/jail-recomp": "2026-11-23T00:58:07.892Z",
   "ch1ppyone/shuffle-recomp": "2026-11-24T15:00:36.821Z",
   "championofwar/gauntlet-legends-windows": "2026-11-29T01:25:53.593Z",
@@ -1895,6 +1898,7 @@
   "gensokyoclub/th06": "2026-10-23T22:46:33.769Z",
   "george0815/halo-3-recomp": "2026-11-28T00:08:01.571Z",
   "getlostin/ctr-nitrofueled-pc": "2026-10-23T22:25:39.434Z",
+  "getmetamorph/digimon-world-launcher": "2026-12-18T20:38:55.175Z",
   "ggmartinez/castlevanialoi-pc": "2026-11-10T21:51:16.482Z",
   "ghost19880/zelda-3-launcher-hd": "2026-12-09T18:06:06.747Z",
   "ghostducky13/speed-force-justice-league-heroes-windows-recompilation": "2026-11-16T18:41:30.564Z",
@@ -3124,6 +3128,7 @@
   "mauriciosuporte/superbomberman5snesrecomp": "2026-10-25T15:36:27.479Z",
   "mauricristiano95-hub/f1_ce_ps3": "2026-11-09T18:56:51.851Z",
   "maurycyliebner/ezeus": "2026-11-10T02:48:55.931Z",
+  "mauryln/bakugan-battle-brawlers-ios-recomp": "2026-12-18T20:38:55.175Z",
   "mauryln/bakugan-battle-brawlers-ps3-recomp": "2026-11-19T23:07:39.871Z",
   "mava-b/folklore-decomp": "2026-11-07T06:15:55.641Z",
   "mavic-pro/specopsthelinevr": "2026-10-25T15:36:27.479Z",
@@ -3845,6 +3850,7 @@
   "nathanknet/cloudpunkvrevival": "2026-12-01T02:43:18.840Z",
   "nathanknet/sulfursanctumvr": "2026-12-02T21:45:39.072Z",
   "nathanknet/vrtrakill": "2026-12-02T21:45:39.072Z",
+  "nathanmaia/dq8-recompiled": "2026-12-18T20:38:55.175Z",
   "natpoh/diablo2-vr-port": "2026-10-25T15:36:27.479Z",
   "nautaro/dbz-bt4-tag-team-decomp": "2026-11-03T02:28:07.541Z",
   "nautilusbits/mdk-sdl": "2026-10-31T05:58:24.466Z",
@@ -5886,6 +5892,7 @@
   "vincecrusty/turokvr": "2026-10-25T15:36:27.479Z",
   "vinceip/fci-recomp": "2026-10-25T15:36:27.479Z",
   "vini1264/breakdown-xberecomp": "2026-12-09T18:06:06.747Z",
+  "vini1264/dnf-enhanced": "2026-12-18T20:38:55.175Z",
   "vini1264/doa1u-xberecomp": "2026-11-17T02:59:38.190Z",
   "vini1264/doa2u-xberecomp": "2026-12-09T18:06:06.747Z",
   "vinterus/flatout2-re": "2026-12-17T20:39:40.042Z",
@@ -14012,7 +14019,7 @@
     "title": "\"static recompilation\" in:description stars:>30",
     "date": "2026-11-21T01:36:40.961Z"
    },
-   "autoFollow": false
+   "autoFollow": true
   },
   "laffer/dirttownvr": {
    "id": "laffer/dirttownvr",
