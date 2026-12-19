@@ -1,6 +1,68 @@
 {
  "articles": [
   {
+   "title": "Cruis'n Exotica Recomp Out NOW! Alpha But Impressive",
+   "url": "https://www.youtube.com/watch?v=5WGxsggR1F8",
+   "date": "2026-12-19T02:00:18.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica Sure we have a Scud Race PC port and a Daytona USA 2 PC port...but Midway games deserve love too and now we have an arcade Cruis'n USA recomp, a Cruis'n World Recomp AND rounding out the franchise...A Cruis'n Exotica recomp! The arcade version! So sure we have Switch 2 recomps and Switch recomps, PS3 recomps and PS4 PC ports...and mor",
+   "image": "https://i2.ytimg.com/vi/5WGxsggR1F8/hqdefault.jpg",
+   "text": "Cruis'n Exotica Recomp Out NOW! Alpha But Impressive SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica Sure we have a Scud Race PC port and a Daytona USA 2 PC port...but Midway games deserve love too and now we have an arcade Cruis'n USA recomp, a Cruis'n World Recomp AND rounding out the franchise...A Cruis'n Exotica recomp! The arcade version! So sure we have Switch 2 recomps and Switch recomps, PS3 recomps and PS4 PC ports...and more...but we need more for the arcade Check it out here: https://www.patreon.com/cw/NEONBitchi or find it on Recomp Launcher, Quiver Launcher or Decomp Buddy Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica You can follow us at IG : ChicagoGameCollector , or join our Discord Server : https://discord.gg/6uFNZmHs8",
+   "repos": [],
+   "firstSeen": "2026-12-19T05:29:26.537Z"
+  },
+  {
+   "title": "Controlling a Toy Jeep With a Real Car Can Be Educational, If You Let It",
+   "url": "https://hackaday.com/2026/12/18/controlling-a-toy-jeep-with-a-real-car-can-be-educational-if-you-let-it/",
+   "date": "2026-12-19T00:00:54.000Z",
+   "source": "Hackaday",
+   "outlet": "Hackaday",
+   "summary": "[RickOOOOOO] dropped us a tip about a fantastic project that ended up being a huge learning experience: remote controlling a PowerWheels Jeep by using his Honda CRV as the controller. …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2018/03/selfdriving.jpg",
+   "text": "Controlling a Toy Jeep With a Real Car Can Be Educational, If You Let It [RickOOOOOO] dropped us a tip about a fantastic project that ended up being a huge learning experience: remote controlling a PowerWheels Jeep by using his Honda CRV as the controller . A lighthearted concept that, like most silly projects, was a great excuse to buy a new tool and learn something new. But what started out as a fun project about tapping into his vehicle's steering wheel and pedals turned out to be much more. [RickOOOOOO] did it all starting pretty much from scratch, so his writeup is chock full of detail that's easy to follow. Reverse engineering the Jeep remote ended up being the lion's share of the work, but also an opportunity to finally invest in a logic analyzer. On one end, his project reads the state of the steering wheel and pedals of his Honda CRV by tapping into the vehicle's CAN Bus (Controller Area Network bus). On the other end, it sends wireless messages to the PowerWheels Jeep with a software defined radio (SDR). While it sounds simple, the project ended up being a deeply educational, months-long reverse-engineering journey in which reading the vehicle's CAN Bus was actually the simplest and most straightforward part by far. To control the Jeep, [RickOOOOOO] doesn't just tap into the Jeep's remote control to simulate button pushes; that would be easy but not very educational. Instead, he committed to reverse-engineering the remote entirely which ended up being a remarkably c",
+   "repos": [],
+   "firstSeen": "2026-12-19T05:29:26.537Z"
+  },
+  {
+   "title": "Turn ANY Real-World Location Into a Super Mario 64 Level!",
+   "url": "https://www.youtube.com/watch?v=YNKUy-GbhsQ",
+   "date": "2026-12-18T23:42:37.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.c",
+   "image": "https://i2.ytimg.com/vi/YNKUy-GbhsQ/hqdefault.jpg",
+   "text": "Turn ANY Real-World Location Into a Super Mario 64 Level! Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Ways to Support the Channel (some affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa What if you could turn your own town, favourite landmark or even famous racing circuit into a playable **Super Mario 64 level**? That's exactly what **Earth 64**, created by Mochi64, allows you to do! This free, open-source browser tool uses real-world map and terrain data to transform locations into custom Super Mario 64 environments. You can choose a landmark, search for a location or draw your own area to create a level. You can customise the level scale, add cars, coins and stars, choose music and characters, and even generate a playable ROM. There's also a built-in 3D preview and browser-based player, so you can try out your creations without needing to open a separate emulator. **Features include:** - Turn real-world locati",
+   "repos": [],
+   "firstSeen": "2026-12-19T05:29:26.537Z"
+  },
+  {
+   "title": "The Getaway Gets Unofficial PC Port With Ray Tracing",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWUFhWVJFYTI2RFJTUnFLSEdtZ2RFVWgxUlo2aVFqZDVtSkVzUWhLRFVNMHZicGJyVi1WdkdGcEhYalBieGRydU0tNkFkenhQak13YVp2X3Z0SnRSWDlSdmlsTERMOTFKZWJ0RFFZU1p6dXQ4ckhCWkJoczV1RV9paExSRVlHMnoxaWdjZA?oc=5",
+   "date": "2026-12-18T22:23:32.000Z",
+   "source": "Google News",
+   "outlet": "DSOGaming",
+   "summary": "",
+   "image": null,
+   "text": "The Getaway Gets Unofficial PC Port With Ray Tracing - DSOGaming The Getaway Gets Unofficial PC Port With Ray Tracing DSOGaming",
+   "repos": [],
+   "firstSeen": "2026-12-19T05:29:26.537Z"
+  },
+  {
+   "title": "Play EVERY Recomp and PC Port Easily! BIG Recomp Launcher Updates",
+   "url": "https://www.youtube.com/watch?v=lXEuh9mGqo4",
+   "date": "2026-12-18T22:00:13.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica Let’s talk about RecompLauncher aka Recomp Launcher, a one stop installer for every retro gaming Recomp and pc source port based upon a decomp you’d want to play! You bring your legally owned games and Recomp Launcher does the rest! now updated with a TON of new features, new recomps, Big Picture mode improvements and more! NOTE: this",
+   "image": "https://i1.ytimg.com/vi/lXEuh9mGqo4/hqdefault.jpg",
+   "text": "Play EVERY Recomp and PC Port Easily! BIG Recomp Launcher Updates SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica Let’s talk about RecompLauncher aka Recomp Launcher, a one stop installer for every retro gaming Recomp and pc source port based upon a decomp you’d want to play! You bring your legally owned games and Recomp Launcher does the rest! now updated with a TON of new features, new recomps, Big Picture mode improvements and more! NOTE: this is just a launcher. You bring your legally owned games to the launcher. It does NOT distribute games nor ever will We have so many N64 recompsXbox 360 recompilations, Switch 2 recomps and Switch recomps and many recomps and PC ports in the works along with many others...but finding all the files and setting it all up can be a chore! So here comes = Recomp Launcher to the rescue in ...and don't let its name fool you...it supports more than just recomps! This is why retro gaming is making a comeback...making it easier to enjoy some of the best retro games of all time! The biggest retro gaming collection is on your PC! Now with Switch 2 recomps, Switch recomps...and more! Here you go: https://github.com/elripalda/RecompLauncher Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica You can follow us at IG : ChicagoGameCollector , or join our Discord Server : https://discord.gg/DjcrGc9 VGE",
+   "repos": [
+    "github:elripalda/RecompLauncher"
+   ],
+   "firstSeen": "2026-12-19T05:29:26.537Z"
+  },
+  {
    "title": "20 x SNKZ80 Games MiSTer, MK Trilogy Back-port Analogue Pocket, Game Bub App & More - 426",
    "url": "https://www.youtube.com/watch?v=u_SjG7RdEf0",
    "date": "2026-12-18T19:50:26.000Z",
