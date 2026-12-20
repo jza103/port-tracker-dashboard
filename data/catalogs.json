@@ -1,6 +1,6 @@
 {
  "questports": {
-  "updatedAt": "2026-12-19T05:29:26.537Z",
+  "updatedAt": "2026-12-20T05:22:29.976Z",
   "projects": [
    {
     "id": "curif/ageofjoy-2022.1",
@@ -886,10 +886,10 @@
      "Quest Pro"
     ],
     "download": {
-     "label": "Download v0.6.3",
-     "url": "https://github.com/MrSco/goldeneye-vr/releases/download/v0.6.3/GoldenEye-VR-v0.6.3.apk"
+     "label": "Download v0.6.4",
+     "url": "https://github.com/MrSco/goldeneye-vr/releases/download/v0.6.4/GoldenEye-VR-v0.6.4.apk"
     },
-    "catalogVersion": "v0.6.3",
+    "catalogVersion": "v0.6.4",
     "links": [
      {
       "label": "QuestPorts",
@@ -4292,10 +4292,10 @@
      "Quest 3"
     ],
     "download": {
-     "label": "Download v0.9.6",
-     "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.6/gt3r-quest.apk"
+     "label": "Download v0.9.7",
+     "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.7/gt3r-quest.apk"
     },
-    "catalogVersion": "v0.9.6",
+    "catalogVersion": "v0.9.7",
     "links": [
      {
       "label": "QuestPorts",
@@ -4335,10 +4335,10 @@
      "Quest Pro"
     ],
     "download": {
-     "label": "Download v0.2.1",
-     "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.1/gt4r-quest.apk"
+     "label": "Download v0.2.2",
+     "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.2/gt4r-quest.apk"
     },
-    "catalogVersion": "v0.2.1",
+    "catalogVersion": "v0.2.2",
     "links": [
      {
       "label": "QuestPorts",
@@ -6489,10 +6489,10 @@
      "Quest 3"
     ],
     "download": {
-     "label": "Download quest-v0.3.110",
-     "url": "https://github.com/Yurgil/timesplitters-future-perfect-quest3/releases/download/quest-v0.3.110/timesplitters-quest3-release.apk"
+     "label": "Download quest-v0.3.111",
+     "url": "https://github.com/Yurgil/timesplitters-future-perfect-quest3/releases/download/quest-v0.3.111/timesplitters-quest3-release.apk"
     },
-    "catalogVersion": "quest-v0.3.110",
+    "catalogVersion": "quest-v0.3.111",
     "links": [
      {
       "label": "QuestPorts",
@@ -31498,7 +31498,7 @@
   ]
  },
  "quiver": {
-  "updatedAt": "2026-12-19T23:12:49.467Z",
+  "updatedAt": "2026-12-20T05:22:29.976Z",
   "projects": [
    {
     "id": "thefixinhixon/splosionmanrecomp",
@@ -33532,7 +33532,7 @@
     "description": "AC1Recomp is a native PC port of Armored Core for PlayStation 1 with enhanced rendering, widescreen support, and customizable controls.",
     "developer": "NeonLightning",
     "targets": [],
-    "catalogVersion": "0.2.16",
+    "catalogVersion": "0.2.18",
     "links": [
      {
       "label": "Quiver",
@@ -35394,7 +35394,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.0",
+    "catalogVersion": "v0.2.1",
     "links": [
      {
       "label": "Quiver",
@@ -36744,7 +36744,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.5",
+    "catalogVersion": "v0.1.6",
     "links": [
      {
       "label": "Quiver",
@@ -38486,7 +38486,7 @@
      "macOS",
      "Linux"
     ],
-    "catalogVersion": "v1.0.4",
+    "catalogVersion": "v1.0.5",
     "links": [
      {
       "label": "Quiver",
@@ -40489,7 +40489,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "preview-476",
+    "catalogVersion": "preview-478",
     "links": [
      {
       "label": "Quiver",
@@ -40755,7 +40755,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.38",
+    "catalogVersion": "v0.2.39",
     "links": [
      {
       "label": "Quiver",
@@ -41601,7 +41601,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.0.2-preview",
+    "catalogVersion": "v0.1.2-preview",
     "links": [
      {
       "label": "Quiver",
@@ -44293,7 +44293,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.03",
+    "catalogVersion": "v1.04",
     "links": [
      {
       "label": "Quiver",
@@ -46390,7 +46390,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.13",
+    "catalogVersion": "v0.1.14",
     "links": [
      {
       "label": "Quiver",
@@ -47836,7 +47836,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "cataclysm-tlg-1.0-2026-12-18-2219",
+    "catalogVersion": "cataclysm-tlg-1.0-2026-12-19-2336",
     "links": [
      {
       "label": "Quiver",
@@ -48465,7 +48465,7 @@
      "iOS",
      "macOS"
     ],
-    "catalogVersion": "v0.19.0",
+    "catalogVersion": "v0.20.0",
     "links": [
      {
       "label": "Quiver",
@@ -49185,10 +49185,8 @@
     },
     "description": "Citadel is a Java port of the Amiga first-person shooter Citadel, rebuilt on jMonkeyEngine using original game data and rules.",
     "developer": "Guillaume Monet",
-    "targets": [
-     "Windows"
-    ],
-    "catalogVersion": "v1.1.0",
+    "targets": [],
+    "catalogVersion": "v1.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -53957,7 +53955,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.0.3",
+    "catalogVersion": "v0.3.2",
     "links": [
      {
       "label": "Quiver",
@@ -54253,7 +54251,7 @@
     "targets": [
      "macOS"
     ],
-    "catalogVersion": "v2.2.0",
+    "catalogVersion": "v2.2.1",
     "links": [
      {
       "label": "Quiver",
@@ -54645,7 +54643,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.9.7.7",
+    "catalogVersion": "v0.9.7.8",
     "links": [
      {
       "label": "Quiver",
@@ -55589,7 +55587,7 @@
     "description": "Dead or Alive 4 Online is a Windows native PC port of Dead or Alive 4.",
     "developer": "dwreckgg",
     "targets": [],
-    "catalogVersion": "alpha-v0.4.39",
+    "catalogVersion": "alpha-v0.4.40",
     "links": [
      {
       "label": "Quiver",
@@ -56280,7 +56278,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v2.0.0",
+    "catalogVersion": "v2.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -56772,7 +56770,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.2.5",
+    "catalogVersion": "v0.2.6",
     "links": [
      {
       "label": "Quiver",
@@ -56969,7 +56967,7 @@
     "description": "Diablo III Switch Recomp is a native PC port of Diablo III: Eternal Collection for Nintendo Switch, running on Vulkan and SDL3.",
     "developer": "retrogameworld",
     "targets": [],
-    "catalogVersion": "v1.10.0",
+    "catalogVersion": "v1.10.1",
     "links": [
      {
       "label": "Quiver",
@@ -60245,7 +60243,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v2.4",
+    "catalogVersion": "ninja-walk-windows",
     "links": [
      {
       "label": "Quiver",
@@ -64350,7 +64348,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.0-rc3",
+    "catalogVersion": "v0.1.0-rc4",
     "links": [
      {
       "label": "Quiver",
@@ -64840,7 +64838,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.9.0",
+    "catalogVersion": "v0.10.0",
     "links": [
      {
       "label": "Quiver",
@@ -65439,7 +65437,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.2.3",
+    "catalogVersion": "v1.2.4",
     "links": [
      {
       "label": "Quiver",
@@ -66385,11 +66383,8 @@
     },
     "description": "F/A-18 Interceptor (retro-foundry) is a native C port of the 1988 Amiga game with enhanced graphics and gamepad support.",
     "developer": "retro-foundry",
-    "targets": [
-     "Windows",
-     "Linux"
-    ],
-    "catalogVersion": "1.0.0",
+    "targets": [],
+    "catalogVersion": "",
     "links": [
      {
       "label": "Quiver",
@@ -67041,7 +67036,7 @@
     "description": "Fallout Android is a native Android port of Fallout 3 and Fallout: New Vegas that requires the PC game files.",
     "developer": "ttom795",
     "targets": [],
-    "catalogVersion": "0.10.6",
+    "catalogVersion": "0.10.7",
     "links": [
      {
       "label": "Quiver",
@@ -67752,9 +67747,7 @@
     },
     "description": "Fears — Java / jMonkeyEngine port is a Java port of the Amiga FPS Fears, rewriting the original 68k code with 3D rendering and fixed 50 Hz logic.",
     "developer": "Guillaume Monet",
-    "targets": [
-     "Windows"
-    ],
+    "targets": [],
     "catalogVersion": "v0.3.0",
     "links": [
      {
@@ -67919,7 +67912,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v2.0.58",
+    "catalogVersion": "v2.0.59",
     "links": [
      {
       "label": "Quiver",
@@ -67951,7 +67944,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.4.27",
+    "catalogVersion": "v0.4.28",
     "links": [
      {
       "label": "Quiver",
@@ -67983,7 +67976,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v1.0.54",
+    "catalogVersion": "v1.0.56",
     "links": [
      {
       "label": "Quiver",
@@ -69892,7 +69885,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.0.2",
+    "catalogVersion": "v1.0.3",
     "links": [
      {
       "label": "Quiver",
@@ -69924,7 +69917,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1",
+    "catalogVersion": "v0.4",
     "links": [
      {
       "label": "Quiver",
@@ -72702,7 +72695,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "1.2.41",
+    "catalogVersion": "1.2.42",
     "links": [
      {
       "label": "Quiver",
@@ -72993,7 +72986,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "1.0.0",
+    "catalogVersion": "1.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -73353,7 +73346,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.5",
+    "catalogVersion": "v1.0.6",
     "links": [
      {
       "label": "Quiver",
@@ -76130,7 +76123,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.8.2-beta",
+    "catalogVersion": "v0.8.3-beta",
     "links": [
      {
       "label": "Quiver",
@@ -78134,7 +78127,7 @@
      "Linux",
      "Android"
     ],
-    "catalogVersion": "v0.3.0",
+    "catalogVersion": "v0.3.1",
     "links": [
      {
       "label": "Quiver",
@@ -78820,7 +78813,7 @@
      "Android",
      "Windows"
     ],
-    "catalogVersion": "v0.2.0",
+    "catalogVersion": "v0.2.3",
     "links": [
      {
       "label": "Quiver",
@@ -78854,7 +78847,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.50",
+    "catalogVersion": "v0.54.0",
     "links": [
      {
       "label": "Quiver",
@@ -79644,7 +79637,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.9.81",
+    "catalogVersion": "v0.9.82",
     "links": [
      {
       "label": "Quiver",
@@ -80725,7 +80718,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v0.4.1",
+    "catalogVersion": "v0.4.2",
     "links": [
      {
       "label": "Quiver",
@@ -81151,7 +81144,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "0.114.1",
+    "catalogVersion": "0.114.4",
     "links": [
      {
       "label": "Quiver",
@@ -82994,7 +82987,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "build-712.1-0d22fee3e09a",
+    "catalogVersion": "build-717.1-fcc9d3b745d5",
     "links": [
      {
       "label": "Quiver",
@@ -83283,7 +83276,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.3.0",
+    "catalogVersion": "v0.3.2",
     "links": [
      {
       "label": "Quiver",
@@ -83348,7 +83341,7 @@
     "targets": [
      "macOS"
     ],
-    "catalogVersion": "mac-v0.3.7",
+    "catalogVersion": "mac-v0.3.7.1",
     "links": [
      {
       "label": "Quiver",
@@ -84173,7 +84166,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.9.10",
+    "catalogVersion": "v0.9.14",
     "links": [
      {
       "label": "Quiver",
@@ -85159,7 +85152,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.4.0",
+    "catalogVersion": "v0.5.0",
     "links": [
      {
       "label": "Quiver",
@@ -85226,7 +85219,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.7.0",
+    "catalogVersion": "v0.8.0",
     "links": [
      {
       "label": "Quiver",
@@ -86461,7 +86454,7 @@
     "targets": [
      "Linux"
     ],
-    "catalogVersion": "v0.2.0",
+    "catalogVersion": "v0.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -87684,7 +87677,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.6.13",
+    "catalogVersion": "v0.6.14",
     "links": [
      {
       "label": "Quiver",
@@ -88544,7 +88537,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v1.62.0",
+    "catalogVersion": "v1.63.0",
     "links": [
      {
       "label": "Quiver",
@@ -89885,7 +89878,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.12-beta",
+    "catalogVersion": "v0.1.13-beta",
     "links": [
      {
       "label": "Quiver",
@@ -91159,7 +91152,7 @@
     "description": "MacAndreas is a native Mac port of Grand Theft Auto: San Andreas that runs the game from your own copy without Wine or emulators.",
     "developer": "Mac-Andreas",
     "targets": [],
-    "catalogVersion": "v2.2.0",
+    "catalogVersion": "v2.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -91317,10 +91310,8 @@
     },
     "description": "MacTech 8 is a native Apple Silicon recompilation of DOOM: The Dark Ages for macOS with MetalFX temporal upscaling and hardware ray tracing.",
     "developer": "Z3r0Glitch22",
-    "targets": [
-     "macOS"
-    ],
-    "catalogVersion": "v1.0.1-beta1",
+    "targets": [],
+    "catalogVersion": "v1.0.2-hotfix",
     "links": [
      {
       "label": "Quiver",
@@ -92665,7 +92656,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.109",
+    "catalogVersion": "v0.2.114",
     "links": [
      {
       "label": "Quiver",
@@ -97946,7 +97937,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "launcher-v0.29.4",
+    "catalogVersion": "mods-v0.72.2",
     "links": [
      {
       "label": "Quiver",
@@ -98565,7 +98556,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.3",
+    "catalogVersion": "v0.1.5",
     "links": [
      {
       "label": "Quiver",
@@ -98762,7 +98753,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v2026.12.18.2344",
+    "catalogVersion": "v2026.12.19.2058",
     "links": [
      {
       "label": "Quiver",
@@ -99579,7 +99570,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.0.4",
     "links": [
      {
       "label": "Quiver",
@@ -99745,7 +99736,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.3",
+    "catalogVersion": "v1.4.1",
     "links": [
      {
       "label": "Quiver",
@@ -102492,7 +102483,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.1.8",
+    "catalogVersion": "v1.2.1",
     "links": [
      {
       "label": "Quiver",
@@ -102588,7 +102579,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.0",
+    "catalogVersion": "v0.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -103811,7 +103802,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.1-beta",
+    "catalogVersion": "v0.2.0-beta",
     "links": [
      {
       "label": "Quiver",
@@ -104005,7 +103996,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.5.5",
+    "catalogVersion": "v0.5.6",
     "links": [
      {
       "label": "Quiver",
@@ -104037,7 +104028,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.4.22",
+    "catalogVersion": "v0.4.23",
     "links": [
      {
       "label": "Quiver",
@@ -104427,7 +104418,7 @@
      "macOS",
      "Android"
     ],
-    "catalogVersion": "v1.1.11",
+    "catalogVersion": "v1.1.12",
     "links": [
      {
       "label": "Quiver",
@@ -104824,7 +104815,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v0.1.14",
+    "catalogVersion": "v0.1.15",
     "links": [
      {
       "label": "Quiver",
@@ -106776,7 +106767,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.1.16",
+    "catalogVersion": "v0.1.17",
     "links": [
      {
       "label": "Quiver",
@@ -107167,11 +107158,8 @@
     },
     "description": "Open It UP: The Premiere 2 Reimplementation is a PC port of Pump It Up: The Premiere 2 that replicates the original game engine and features.",
     "developer": "astralexceed",
-    "targets": [
-     "macOS",
-     "Windows"
-    ],
-    "catalogVersion": "v1.0.3",
+    "targets": [],
+    "catalogVersion": "v1.0.4",
     "links": [
      {
       "label": "Quiver",
@@ -107502,7 +107490,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.0",
+    "catalogVersion": "v0.1.2",
     "links": [
      {
       "label": "Quiver",
@@ -108136,7 +108124,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "build-622",
+    "catalogVersion": "build-633",
     "links": [
      {
       "label": "Quiver",
@@ -108338,7 +108326,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.5.4",
+    "catalogVersion": "v0.5.5",
     "links": [
      {
       "label": "Quiver",
@@ -109948,7 +109936,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.1.2",
     "links": [
      {
       "label": "Quiver",
@@ -111091,7 +111079,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.9.23",
+    "catalogVersion": "v0.9.24",
     "links": [
      {
       "label": "Quiver",
@@ -112029,7 +112017,7 @@
     "targets": [
      "Linux"
     ],
-    "catalogVersion": "v0.82.0",
+    "catalogVersion": "v0.82.1",
     "links": [
      {
       "label": "Quiver",
@@ -112095,7 +112083,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.4.52",
+    "catalogVersion": "v0.4.53",
     "links": [
      {
       "label": "Quiver",
@@ -113186,7 +113174,7 @@
      "Android",
      "iOS"
     ],
-    "catalogVersion": "v1.4.5",
+    "catalogVersion": "v2.0.0",
     "links": [
      {
       "label": "Quiver",
@@ -114401,7 +114389,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.10",
+    "catalogVersion": "v0.1.11",
     "links": [
      {
       "label": "Quiver",
@@ -116402,7 +116390,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.10",
+    "catalogVersion": "v0.1.11",
     "links": [
      {
       "label": "Quiver",
@@ -117427,7 +117415,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.3.1",
+    "catalogVersion": "v0.4.0",
     "links": [
      {
       "label": "Quiver",
@@ -118651,7 +118639,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "2026.12.17-4395c5fe",
+    "catalogVersion": "2026.12.20-ceac5f21",
     "links": [
      {
       "label": "Quiver",
@@ -120258,7 +120246,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.2.19",
+    "catalogVersion": "v0.2.20",
     "links": [
      {
       "label": "Quiver",
@@ -120680,7 +120668,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.23",
+    "catalogVersion": "v0.1.24",
     "links": [
      {
       "label": "Quiver",
@@ -121367,7 +121355,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v2.2.1",
+    "catalogVersion": "v2.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -122692,7 +122680,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.0",
+    "catalogVersion": "v0.1.1",
     "links": [
      {
       "label": "Quiver",
@@ -123836,7 +123824,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.9",
+    "catalogVersion": "v1.0",
     "links": [
      {
       "label": "Quiver",
@@ -125302,7 +125290,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -125956,7 +125944,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "test-pr265-0347a652ef35",
+    "catalogVersion": "test-pr265-76269ea51d13",
     "links": [
      {
       "label": "Quiver",
@@ -126125,7 +126113,7 @@
      "macOS",
      "Android"
     ],
-    "catalogVersion": "v0.25.8",
+    "catalogVersion": "v0.25.9",
     "links": [
      {
       "label": "Quiver",
@@ -127749,7 +127737,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "0.3.1",
+    "catalogVersion": "0.3.2",
     "links": [
      {
       "label": "Quiver",
@@ -128116,7 +128104,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.3.0",
+    "catalogVersion": "v1.3.1",
     "links": [
      {
       "label": "Quiver",
@@ -128668,7 +128656,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.5.3.1",
+    "catalogVersion": "v0.6.0",
     "links": [
      {
       "label": "Quiver",
@@ -128735,7 +128723,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "launcher-v0.1.0",
+    "catalogVersion": "launcher-v0.1.1",
     "links": [
      {
       "label": "Quiver",
@@ -129168,7 +129156,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v2.1.7",
+    "catalogVersion": "v2.1.8",
     "links": [
      {
       "label": "Quiver",
@@ -129791,7 +129779,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.5-alpha",
+    "catalogVersion": "v0.5.2-alpha",
     "links": [
      {
       "label": "Quiver",
@@ -129954,7 +129942,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.7.2",
+    "catalogVersion": "v0.7.3",
     "links": [
      {
       "label": "Quiver",
@@ -133273,7 +133261,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.13.0",
+    "catalogVersion": "v0.14.0",
     "links": [
      {
       "label": "Quiver",
@@ -133864,7 +133852,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.5.14.5-platform-preview.15",
+    "catalogVersion": "v0.5.14.6-platform-preview.16",
     "links": [
      {
       "label": "Quiver",
@@ -133995,7 +133983,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.8.1",
+    "catalogVersion": "v0.8.2",
     "links": [
      {
       "label": "Quiver",
@@ -135899,7 +135887,7 @@
      "Android",
      "iOS"
     ],
-    "catalogVersion": "v9.3.2-ports.3",
+    "catalogVersion": "v9.3.3-ports.1",
     "links": [
      {
       "label": "Quiver",
@@ -136621,7 +136609,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.3.21",
+    "catalogVersion": "v0.3.24",
     "links": [
      {
       "label": "Quiver",
@@ -138458,7 +138446,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "nightly-20261216-f0f0d6c",
+    "catalogVersion": "nightly-20261219-229173c",
     "links": [
      {
       "label": "Quiver",
@@ -139047,7 +139035,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.8.0",
+    "catalogVersion": "v0.8.1",
     "links": [
      {
       "label": "Quiver",
@@ -139934,7 +139922,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "1.0.3",
+    "catalogVersion": "1.1.0",
     "links": [
      {
       "label": "Quiver",
@@ -140485,7 +140473,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.8",
+    "catalogVersion": "v0.1.9",
     "links": [
      {
       "label": "Quiver",
@@ -141143,7 +141131,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.3.3",
+    "catalogVersion": "v0.3.4",
     "links": [
      {
       "label": "Quiver",
@@ -141340,7 +141328,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "build-20261219-002454-63c41056f1fd",
+    "catalogVersion": "build-20261220-025340-2ce43aa2fe4d",
     "links": [
      {
       "label": "Quiver",
@@ -141440,7 +141428,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v3.2.0-enhanced",
+    "catalogVersion": "v3.3.0-enhanced",
     "links": [
      {
       "label": "Quiver",
@@ -142331,7 +142319,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v2.0.1b",
+    "catalogVersion": "v2.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -142398,7 +142386,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.8",
+    "catalogVersion": "v1.1.1",
     "links": [
      {
       "label": "Quiver",
@@ -144668,7 +144656,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "0.6.3",
+    "catalogVersion": "0.6.4",
     "links": [
      {
       "label": "Quiver",
@@ -147042,7 +147030,7 @@
      "Android",
      "Linux"
     ],
-    "catalogVersion": "v2.1.0-unstable.18",
+    "catalogVersion": "v2.1.0-unstable.20",
     "links": [
      {
       "label": "Quiver",
@@ -147174,7 +147162,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.4.11",
+    "catalogVersion": "v1.4.13",
     "links": [
      {
       "label": "Quiver",
@@ -148036,7 +148024,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.3",
+    "catalogVersion": "v0.1.5",
     "links": [
      {
       "label": "Quiver",
@@ -148593,7 +148581,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.0.3",
+    "catalogVersion": "v0.0.4",
     "links": [
      {
       "label": "Quiver",
@@ -148985,7 +148973,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.1.1",
+    "catalogVersion": "v0.1.2",
     "links": [
      {
       "label": "Quiver",
@@ -150076,7 +150064,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.7",
+    "catalogVersion": "v1.0.8",
     "links": [
      {
       "label": "Quiver",
@@ -150304,7 +150292,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.0.1",
+    "catalogVersion": "v0.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -150793,7 +150781,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "android-v1.1.0",
+    "catalogVersion": "android-v1.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -151991,7 +151979,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.2.1",
+    "catalogVersion": "v1.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -153966,7 +153954,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.7",
+    "catalogVersion": "v0.1.8",
     "links": [
      {
       "label": "Quiver",
@@ -154427,7 +154415,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.22",
+    "catalogVersion": "v1.0.23",
     "links": [
      {
       "label": "Quiver",
@@ -155118,7 +155106,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.2.7-beta",
+    "catalogVersion": "v0.2.8-beta",
     "links": [
      {
       "label": "Quiver",
@@ -155251,7 +155239,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.13",
+    "catalogVersion": "v1.0.15",
     "links": [
      {
       "label": "Quiver",
@@ -155285,7 +155273,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.15",
+    "catalogVersion": "v1.0.18",
     "links": [
      {
       "label": "Quiver",
@@ -158376,7 +158364,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.86.064",
+    "catalogVersion": "v0.86.069",
     "links": [
      {
       "label": "Quiver",
@@ -158737,7 +158725,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.1.261",
+    "catalogVersion": "v1.1.262",
     "links": [
      {
       "label": "Quiver",
@@ -159457,7 +159445,7 @@
      "Android",
      "Windows"
     ],
-    "catalogVersion": "5.0.7",
+    "catalogVersion": "5.0.8",
     "links": [
      {
       "label": "Quiver",
@@ -160928,7 +160916,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.1.9",
+    "catalogVersion": "v0.1.10",
     "links": [
      {
       "label": "Quiver",
@@ -161593,7 +161581,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.5.63",
+    "catalogVersion": "v0.5.65",
     "links": [
      {
       "label": "Quiver",
@@ -162648,7 +162636,7 @@
      "Android",
      "Windows"
     ],
-    "catalogVersion": "v0.9.0",
+    "catalogVersion": "v1.0.0",
     "links": [
      {
       "label": "Quiver",
@@ -162682,7 +162670,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.3",
     "links": [
      {
       "label": "Quiver",
@@ -162978,7 +162966,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.4.0",
+    "catalogVersion": "v0.4.1",
     "links": [
      {
       "label": "Quiver",
@@ -164549,7 +164537,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.2.1",
+    "catalogVersion": "v0.2.6",
     "links": [
      {
       "label": "Quiver",
@@ -165957,7 +165945,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.2.18",
+    "catalogVersion": "v0.2.21",
     "links": [
      {
       "label": "Quiver",
@@ -186205,7 +186193,7 @@
   ]
  },
  "pocket": {
-  "updatedAt": "2026-12-19T23:12:49.467Z",
+  "updatedAt": "2026-12-20T05:22:29.976Z",
   "projects": [
    {
     "id": "emdavfpga-code/openfpga-alpha96v#ar-alpha96v",
@@ -186581,11 +186569,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.5.1",
-    "catalogDate": "2026-12-17",
+    "catalogVersion": "0.5.2",
+    "catalogDate": "2026-12-19",
     "download": {
-     "label": "Pocket 0.5.1",
-     "url": "https://github.com/kewalker/gba-core/releases/download/v0.5.1/BitBird.GBA_0.5.1.zip"
+     "label": "Pocket 0.5.2",
+     "url": "https://github.com/kewalker/gba-core/releases/download/v0.5.2/BitBird.GBA_0.5.2.zip"
     },
     "links": [
      {
@@ -197338,11 +197326,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.0.1",
-    "catalogDate": "2026-12-02",
+    "catalogVersion": "1.0.2",
+    "catalogDate": "2026-12-19",
     "download": {
-     "label": "Pocket 1.0.1",
-     "url": "https://github.com/DanimanX/TengaiPoketto/releases/download/v1.0.1/TengaiPoketto_Pocket_v1.0.1.zip"
+     "label": "Pocket 1.0.2",
+     "url": "https://github.com/DanimanX/TengaiPoketto/releases/download/v1.0.2/TengaiPoketto_Pocket_v1.0.2.zip"
     },
     "links": [
      {
@@ -203307,11 +203295,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.1.0",
-    "catalogDate": "2026-11-28",
+    "catalogVersion": "2.0.0",
+    "catalogDate": "2026-12-19",
     "download": {
-     "label": "Pocket 1.1.0",
-     "url": "https://github.com/mincer-ray/openfpga-GBA/releases/download/v1.1.0/mincer_ray.GBA_1.1.0.zip"
+     "label": "Pocket 2.0.0",
+     "url": "https://github.com/mincer-ray/openfpga-GBA/releases/download/v2.0.0/mincer_ray.GBA_2.0.0.zip"
     },
     "links": [
      {

@@ -1,6 +1,74 @@
 {
  "articles": [
   {
+   "title": "STAR WARS Battlefront 1 and 2 VR / New Quest Standalone VR Mod with 6DOF Motion Controls / Tutorial",
+   "url": "https://www.youtube.com/watch?v=7eAy_o4nqOs",
+   "date": "2026-12-20T03:18:48.000Z",
+   "source": "YouTube: NotAGameAddict",
+   "outlet": "YouTube: NotAGameAddict",
+   "summary": "00:00 - Install both games 00:09 - Copy both installation folders 00:31 - Download Install-Battlefront-VR.bat 00:59 - Download openbf apk 01:19 - Install openbf apk 01:32 - Open OpenBF VR once 01:44 - Run Install-Battlefront-VR.bat and keep the Quest connected to your pc (This step could take up to 30 minutes) 02:20 - Copy missions and assets_baked folders to the Quest 03:10 - Launch OpenBF VR 04:",
+   "image": "https://i4.ytimg.com/vi/7eAy_o4nqOs/hqdefault.jpg",
+   "text": "STAR WARS Battlefront 1 and 2 VR / New Quest Standalone VR Mod with 6DOF Motion Controls / Tutorial 00:00 - Install both games 00:09 - Copy both installation folders 00:31 - Download Install-Battlefront-VR.bat 00:59 - Download openbf apk 01:19 - Install openbf apk 01:32 - Open OpenBF VR once 01:44 - Run Install-Battlefront-VR.bat and keep the Quest connected to your pc (This step could take up to 30 minutes) 02:20 - Copy missions and assets_baked folders to the Quest 03:10 - Launch OpenBF VR 04:53 - How to enable VR mode 05:09 - VR gameplay 09:08 - VR gameplay with FPS overlay 12:03 - Rise of the Empire 13:43 - settings 14:22 - Delete Battlefront 1+2 VR (this was installed with Install-Battlefront-VR.bat) OpenBF VR mod was made by Yurgil - https://github.com/Yurgil/openbf-standalonevr Battlefront 1+2 VR - https://portroyale.online/openbf-vr.html?utm_source=chatgpt.com STAR WARS™ Battlefront (Classic, 2004) - https://store.steampowered.com/app/1058020/STAR_WARS_Battlefront_Classic_2004/ STAR WARS™ Battlefront II (Classic, 2005) - https://store.steampowered.com/app/6060/STAR_WARS_Battlefront_II_Classic_2005/",
+   "repos": [
+    "github:Yurgil/openbf-standalonevr"
+   ],
+   "firstSeen": "2026-12-20T05:22:29.976Z"
+  },
+  {
+   "title": "Northern Journey VR Mod - 3DOF Weapons, Native Stereo, Head-Tracking - Meta Quest 3 (PCVR)",
+   "url": "https://www.youtube.com/watch?v=ycgAVwpcolI",
+   "date": "2026-12-20T03:06:17.000Z",
+   "source": "YouTube: FastLawyer",
+   "outlet": "YouTube: FastLawyer",
+   "summary": "I bought this game! Northern Journey is an indie Norwegian folklore dark fantasy adventure game. Metal Garden can be played in Virtual Reality with the UEVR Mod by Praydog (1.05). Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/1639790/Northern_Journey/ You can download the UEVR 1.05 on Github here: https://gi",
+   "image": "https://i2.ytimg.com/vi/ycgAVwpcolI/hqdefault.jpg",
+   "text": "Northern Journey VR Mod - 3DOF Weapons, Native Stereo, Head-Tracking - Meta Quest 3 (PCVR) I bought this game! Northern Journey is an indie Norwegian folklore dark fantasy adventure game. Metal Garden can be played in Virtual Reality with the UEVR Mod by Praydog (1.05). Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/1639790/Northern_Journey/ You can download the UEVR 1.05 on Github here: https://github.com/praydog/UEVR Download the community profile and join the Flatscreen to VR modding community here: https://discord.com/invite/flat2vr Please join my Steam Curator Group here: https://steamcommunity.com/groups/CIVRI",
+   "repos": [
+    "github:praydog/UEVR"
+   ],
+   "firstSeen": "2026-12-20T05:22:29.976Z"
+  },
+  {
+   "title": "A NEW Neo Geo Recomp! Fatal Fury Wild Ambition Recomp Out NOW",
+   "url": "https://www.youtube.com/watch?v=Lgi3g-099Ao",
+   "date": "2026-12-20T02:00:10.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica Everyone loves recomps and everyone loves Neo Geo games and while we have had a ton of fun fighting game recomps and arcade recomps...we FINALLY have a Fatal Fury Wild Ambition recomp! and if you know me and the channel...you know I am having a moment with this one! We have N64 Recomps, Dreamcast recomps, Switch 2 recomps, PS3 recomps",
+   "image": "https://i1.ytimg.com/vi/Lgi3g-099Ao/hqdefault.jpg",
+   "text": "A NEW Neo Geo Recomp! Fatal Fury Wild Ambition Recomp Out NOW SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica Everyone loves recomps and everyone loves Neo Geo games and while we have had a ton of fun fighting game recomps and arcade recomps...we FINALLY have a Fatal Fury Wild Ambition recomp! and if you know me and the channel...you know I am having a moment with this one! We have N64 Recomps, Dreamcast recomps, Switch 2 recomps, PS3 recomps...PS4 PC ports...and more! But this is even better :) Check it out: https://github.com/QuietClubGames/ReFury Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica You can follow us at IG : ChicagoGameCollector , or join our Discord Server : https://discord.gg/6uFNZmHs8",
+   "repos": [
+    "github:QuietClubGames/ReFury"
+   ],
+   "firstSeen": "2026-12-20T05:22:29.976Z"
+  },
+  {
+   "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
+   "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/",
+   "date": "2026-12-20T00:00:30.000Z",
+   "source": "Hackaday",
+   "outlet": "Hackaday",
+   "summary": "Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world's information. Generally, these networks are built and run by …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg",
+   "text": "A Private, Self-Hosted 5G Network On Consumer Hardware Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world's information. Generally, these networks are built and run by huge corporations. Building a personal cellular network for real cell modems has generally been out of reach or, at best, an extremely niche hobbyist project. But thanks to open standards of 5G and the relatively low cost of some off-the-shelf computing components, [Michal] has built his own private 5G network that devices with real cellular modems can join . This build focuses on a radio standard called DECT NR+ which is a separate standard that earned a 5G label, aimed at things like sensors, industrial devices and private networks. It can support mesh networking in some instances too, but [Michal]'s approach in development currently involves a more standard star layout with a base station. He's using Zynq-7020 systems-on-chip with an AD9363 SDR as the base station. The base communicates with Nordic nRF9151 modems. The dectnrp implementation he's using is open source, which is part of what makes a build like this possible, and [Michal] even found two bugs in it during his testing, which he fixed. One of the major hurdles when building a system like this is timing. The components on their own aren't accurate enough for this standard, so the FPGA on the board was reprogrammed to better accommodate the real-time needs of the system. It's",
+   "repos": [],
+   "firstSeen": "2026-12-20T05:22:29.976Z"
+  },
+  {
+   "title": "HUGE Atomiswave MiSTer Update! Loads of Games Now Running Full Speed!",
+   "url": "https://www.youtube.com/watch?v=RvvLdGYcR9g",
+   "date": "2026-12-19T23:45:10.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.c",
+   "image": "https://i3.ytimg.com/vi/RvvLdGYcR9g/hqdefault.jpg",
+   "text": "HUGE Atomiswave MiSTer Update! Loads of Games Now Running Full Speed! Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Ways to Support the Channel (some affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa The Sammy Atomiswave arcade platform is making serious progress on MiSTer FPGA, with an impressive 27 games now playable on this early work-in-progress core. The growing compatibility list includes Metal Slug 6, Dolphin Blue, The King of Fighters XI, NeoGeo Battle Coliseum, Samurai Shodown VI, Guilty Gear Isuka, Guilty Gear X 1.5, Fist of the North Star, The Rumble Fish 1 and 2, and many more. This is an FPGA-only implementation, with the Atomiswave hardware running in the DE10-Nano's FPGA logic rather than relying on software emulation or an external GPU. There are still limitations, including performance issues in some games, missing graphical effects and incomplete audio features. HDMI output is also planned for a ",
+   "repos": [
+    "github:decoryah/Arcade-Atomiswave_MiSTer"
+   ],
+   "firstSeen": "2026-12-20T05:22:29.976Z"
+  },
+  {
    "title": "Super Mario Wonder Recomp Gets a BIG Update! A Great Switch Recomp",
    "url": "https://www.youtube.com/watch?v=GT-qtkuVh8U",
    "date": "2026-12-19T22:00:13.000Z",
@@ -25,14 +93,14 @@
    "firstSeen": "2026-12-19T23:12:49.467Z"
   },
   {
-   "title": "30 New VR Games Coming in 2027",
+   "title": "Virtual Reality Is About to Get Interesting Again",
    "url": "https://www.youtube.com/watch?v=1Vb0y1P28FE",
    "date": "2026-12-19T21:00:38.000Z",
    "source": "YouTube: Gamertag VR",
    "outlet": "YouTube: Gamertag VR",
    "summary": "What does the future of virtual reality look like in 2027? Today we're taking a look at 30 new upcoming VR games heading to Meta Quest 3, Quest 3S, PlayStation VR2, Steam Frame, Meta VR Glasses and PCVR throughout 2027. From massive AAA releases like Squadron 42 and High On Life VR to ambitious independent projects like Rustmourne, AUTOMA and LOW-FI, there's a huge variety of virtual reality games",
    "image": "https://i2.ytimg.com/vi/1Vb0y1P28FE/hqdefault.jpg",
-   "text": "30 New VR Games Coming in 2027 What does the future of virtual reality look like in 2027? Today we're taking a look at 30 new upcoming VR games heading to Meta Quest 3, Quest 3S, PlayStation VR2, Steam Frame, Meta VR Glasses and PCVR throughout 2027. From massive AAA releases like Squadron 42 and High On Life VR to ambitious independent projects like Rustmourne, AUTOMA and LOW-FI, there's a huge variety of virtual reality games currently in development. We'll also be covering the latest upcoming multiplayer shooters, open-world survival games, physics-based combat, survival horror and some of the most interesting uses of mixed reality we've seen so far. Featured VR games include: Squadron 42, Star Citizen VR, High On Life VR, LOW-FI, Guardians Planetfall, Rustmourne, AUTOMA, POSTAL 2 VR, Hellsplit Labyrinth, H3VR 2, PAYDAY Aces High, COVR, Dream Hackers VR, Already Dead, Adrian's Quest, Eldramoor, System Shock VR, DUSK VR and many more. Some featured games are awaiting confirmed release dates, and all release windows are subject to change. What VR game are you most looking forward to in 2027? Let me know in the comments below! Low-Fi Early Access: https://anticleric.itch.io/low-fi 🖥️ MY PC SPECS CPU – Intel Core i9-14900K GPU – MSI RTX 5070 Ti Ventus 3X OC 16GB Motherboard – MSI Z790 Gaming Plus WiFi RAM – 32GB Corsair Vengeance DDR5 6000MHz CL30 Cooling – Corsair iCUE LINK TITAN 360 RX RGB PSU – Corsair RM1000e Storage – 2 x 2TB SSD OS – Windows 64-bit Subscribe to Gamertag",
+   "text": "Virtual Reality Is About to Get Interesting Again What does the future of virtual reality look like in 2027? Today we're taking a look at 30 new upcoming VR games heading to Meta Quest 3, Quest 3S, PlayStation VR2, Steam Frame, Meta VR Glasses and PCVR throughout 2027. From massive AAA releases like Squadron 42 and High On Life VR to ambitious independent projects like Rustmourne, AUTOMA and LOW-FI, there's a huge variety of virtual reality games currently in development. We'll also be covering the latest upcoming multiplayer shooters, open-world survival games, physics-based combat, survival horror and some of the most interesting uses of mixed reality we've seen so far. Featured VR games include: Squadron 42, Star Citizen VR, High On Life VR, LOW-FI, Guardians Planetfall, Rustmourne, AUTOMA, POSTAL 2 VR, Hellsplit Labyrinth, H3VR 2, PAYDAY Aces High, COVR, Dream Hackers VR, Already Dead, Adrian's Quest, Eldramoor, System Shock VR, DUSK VR and many more. Some featured games are awaiting confirmed release dates, and all release windows are subject to change. What VR game are you most looking forward to in 2027? Let me know in the comments below! Low-Fi Early Access: https://anticleric.itch.io/low-fi 🖥️ MY PC SPECS CPU – Intel Core i9-14900K GPU – MSI RTX 5070 Ti Ventus 3X OC 16GB Motherboard – MSI Z790 Gaming Plus WiFi RAM – 32GB Corsair Vengeance DDR5 6000MHz CL30 Cooling – Corsair iCUE LINK TITAN 360 RX RGB PSU – Corsair RM1000e Storage – 2 x 2TB SSD OS – Windows 64-bit Su",
    "repos": [],
    "firstSeen": "2026-12-19T23:12:49.467Z"
   },
@@ -492,7 +560,7 @@
    "outlet": "YouTube: FastLawyer",
    "summary": "I bought this game! Moon Sweepers is a cozy moon cleaning simulation, incremental, and factory-automation game (with up to 16-player online co-op). Moon Sweepers can now be played in virtual reality thanks to the the VR Mod from VEEERRR77. Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/5335510/Moon_Sweepers/ ",
    "image": "https://i1.ytimg.com/vi/lU9ZR5DTNKA/hqdefault.jpg",
-   "text": "Moon Sweepers VR Mod - 1st or 3rd Person POV, Native Stereo, Head-Tracking, VR Motion Controls I bought this game! Moon Sweepers is a cozy moon cleaning simulation, incremental, and factory-automation game (with up to 16-player online co-op). Moon Sweepers can now be played in virtual reality thanks to the the VR Mod from VEEERRR77. Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/5335510/Moon_Sweepers/ FREE VR Mod here: https://github.com/VEEERRR77/Moon-Sweepers-VR Version 1.6.2 played. Please join my Steam Curator Group \"Can I VR It?\" here: https://steamcommunity.com/groups/CIVRI",
+   "text": "Moon Sweepers VR Mod - 1st or 3rd Person POV, Native Stereo, Head-Tracking, VR Motion Controls I bought this game! Moon Sweepers is a cozy moon cleaning simulation, incremental, and factory-automation game (with up to 16-player online co-op). Moon Sweepers can now be played in virtual reality thanks to the the VR Mod from VEEERRR77. Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/5335510/Moon_Sweepers/ FREE VR Mod here: https://github.com/VEEERRR77/Moon-Sweepers-VR Version 1.6.2 played. Please join my Steam Curator Group \"Can I VR It?\" here: https://steamcommunity.com/groups/CIVRI 0:00 Introduction and setup 2:13 Cleaning the moon 6:20 Gameplay and objectives 11:50 Building the research lab 17:28 Grinding for upgrades 24:01 Capitalism and labor 31:07 Optimization and tools 38:26 Purchasing the vacuum 44:54 Refining the workflow 51:03 Final reflections",
    "repos": [
     "github:VEEERRR77/Moon-Sweepers-VR"
    ],
@@ -679,14 +747,14 @@
    "firstSeen": "2026-12-17T15:13:30.286Z"
   },
   {
-   "title": "The Witcher 3 VR mod is out! (Alpha)",
+   "title": "Witcher 3 VR mod is here, Gwent in VR! (Alpha)",
    "url": "https://www.youtube.com/watch?v=BTP0chf6Q6A",
    "date": "2026-12-17T14:30:27.000Z",
    "source": "YouTube: LunchAndVR",
    "outlet": "YouTube: LunchAndVR",
    "summary": "The Witcher 3 VR mod is here! It has motion controls & physics, and Gwent in VR. It's still very early pre-Alpha right now, called Witcher3VR by CastleTroy28. It has a long way to go, but a pretty good start. I hope the modder keeps working on it, it has the bones to be a great one! Graphics wise it has DLSS & Frame Gen, but still not very good in terms of performance. Witcher3VR (Alpha) by Castle",
    "image": "https://i3.ytimg.com/vi/BTP0chf6Q6A/hqdefault.jpg",
-   "text": "The Witcher 3 VR mod is out! (Alpha) The Witcher 3 VR mod is here! It has motion controls & physics, and Gwent in VR. It's still very early pre-Alpha right now, called Witcher3VR by CastleTroy28. It has a long way to go, but a pretty good start. I hope the modder keeps working on it, it has the bones to be a great one! Graphics wise it has DLSS & Frame Gen, but still not very good in terms of performance. Witcher3VR (Alpha) by CastleTroy28: https://github.com/CastleTroy28/Witcher3VR How To Install: 1. Copy your saves somewhere first (Documents\\The Witcher 3\\gamesaves). 2. Download the ZIP from Releases and unpack it anywhere. 3. Close the game and double-click Install-Diagnostic.cmd. It finds the Steam copy of the game by itself. 4. Start the game from Steam with the headset on. Tested on Steam version of Witcher 3 Remastered VR: Quest 3, Virtual Desktop, Ultra 90hz PC: 4090 13900K 64ram 0:00 Intro 0:25 Motion Controls 2:46 Gwent 4:00 Combat _ Thanks for coming! Appreciate you dropping by here, you're a cool person. If you want to stay around, I do all things VR & gaming related. (lunch included) Lunch's Discounts/affiliates here: https://linktr.ee/lunchandvr On this LunchAndVR YouTube Channel you'll always find the latest VR gameplay, PCVR mods, and honest virtual reality hardware reviews across the best headsets like the Meta Quest 3, Meta Quest 3S, Pimax Crystal Super, Steam Frame, and PSVR2. We dive deep into flat-to-VR modding using Praydog's UEVR injector, OpenXR, and c",
+   "text": "Witcher 3 VR mod is here, Gwent in VR! (Alpha) The Witcher 3 VR mod is here! It has motion controls & physics, and Gwent in VR. It's still very early pre-Alpha right now, called Witcher3VR by CastleTroy28. It has a long way to go, but a pretty good start. I hope the modder keeps working on it, it has the bones to be a great one! Graphics wise it has DLSS & Frame Gen, but still not very good in terms of performance. Witcher3VR (Alpha) by CastleTroy28: https://github.com/CastleTroy28/Witcher3VR How To Install: 1. Copy your saves somewhere first (Documents\\The Witcher 3\\gamesaves). 2. Download the ZIP from Releases and unpack it anywhere. 3. Close the game and double-click Install-Diagnostic.cmd. It finds the Steam copy of the game by itself. 4. Start the game from Steam with the headset on. Tested on Steam version of Witcher 3 Remastered VR: Quest 3, Virtual Desktop, Ultra 90hz PC: 4090 13900K 64ram 0:00 Intro 0:25 Motion Controls 2:46 Gwent 4:00 Combat _ Thanks for coming! Appreciate you dropping by here, you're a cool person. If you want to stay around, I do all things VR & gaming related. (lunch included) Lunch's Discounts/affiliates here: https://linktr.ee/lunchandvr On this LunchAndVR YouTube Channel you'll always find the latest VR gameplay, PCVR mods, and honest virtual reality hardware reviews across the best headsets like the Meta Quest 3, Meta Quest 3S, Pimax Crystal Super, Steam Frame, and PSVR2. We dive deep into flat-to-VR modding using Praydog's UEVR injector, Ope",
    "repos": [
     "github:CastleTroy28/Witcher3VR"
    ],
