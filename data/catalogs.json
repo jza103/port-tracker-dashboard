@@ -31498,7 +31498,7 @@
   ]
  },
  "quiver": {
-  "updatedAt": "2026-12-20T05:22:29.976Z",
+  "updatedAt": "2026-12-20T14:40:49.733Z",
   "projects": [
    {
     "id": "thefixinhixon/splosionmanrecomp",
@@ -33677,7 +33677,7 @@
     "aliases": [
      "quiver:ace-combat-5-the-unsung-war-ac5-android-recomp"
     ],
-    "name": "AC5 Android Recomp",
+    "name": "ac5-androidport",
     "game": "Ace Combat 5: The Unsung War",
     "categories": [
      "PlayStation 2"
@@ -46954,7 +46954,7 @@
       "url": "https://quiverlauncher.com/apps/carnage-heart-exa-carnage-heart-exa-pc-port"
      }
     ],
-    "image": "https://github.com/ComfyShorts/Carnage-Heart-EXA-Decomp/blob/main/res/art/157997_front.png?raw=true",
+    "image": "https://github.com/ComfyShorts/Carnage-Heart-EXA-Decomp/blob/main/res/icons/FRONT%20COVER.png",
     "sources": [
      "quiver"
     ]
@@ -53751,9 +53751,9 @@
     "description": "Cursed Lands is a PC and mobile port of Evil Islands: Curse of the Lost Soul and Lost in Astral with online co-op.",
     "developer": "TheWWWorm",
     "targets": [
-     "Android",
      "Windows",
      "Linux",
+     "Android",
      "macOS"
     ],
     "catalogVersion": "v2.3.1",
@@ -53952,8 +53952,8 @@
     "description": "Cyborg Kitty is a native PC port of Rengoku II: The Stairway to H.E.A.V.E.N. that translates the game's MIPS code to C++ ahead of time.",
     "developer": "santiagoarce-rgb",
     "targets": [
-     "Windows",
-     "Linux"
+     "Linux",
+     "Windows"
     ],
     "catalogVersion": "v0.3.2",
     "links": [
@@ -55137,7 +55137,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.2.14",
+    "catalogVersion": "v1.2.15",
     "links": [
      {
       "label": "Quiver",
@@ -61489,9 +61489,9 @@
     "description": "DreamPotato is a Dreamcast VMU emulator that can connect to Hollycast for integrated controller experiences.",
     "developer": "Rikki Gibson",
     "targets": [
+     "Windows",
      "Linux",
-     "macOS",
-     "Windows"
+     "macOS"
     ],
     "catalogVersion": "v1.0.0",
     "links": [
@@ -64344,9 +64344,9 @@
     "description": "EmotionalSense-Metro is a native port of DJMAX Portable Clazziquai Edition and Black Square to Windows, Linux, and Android.",
     "developer": "burnermanx",
     "targets": [
-     "Android",
      "Linux",
-     "Windows"
+     "Windows",
+     "Android"
     ],
     "catalogVersion": "v0.1.0-rc4",
     "links": [
@@ -64836,7 +64836,8 @@
     "description": "Enter the Matrix is a static recompilation of the Xbox game Enter the Matrix for Windows with an in-game Recomp settings menu.",
     "developer": "jeremybris",
     "targets": [
-     "Windows"
+     "Windows",
+     "Linux"
     ],
     "catalogVersion": "v0.10.0",
     "links": [
@@ -71149,7 +71150,7 @@
       "url": "https://quiverlauncher.com/apps/fate-stay-night-remastered-fsnr-native"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/3391c3daa0b1087a14b1e2ca01173600.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/dabd31853e342238d746-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -84161,10 +84162,10 @@
     "description": "Jet Set Radio Future for PC is a source port of Jet Set Radio Future for Windows, macOS, Linux and Android with online multiplayer and HDR.",
     "developer": "2Jet2Set",
     "targets": [
-     "Android",
+     "Windows",
      "Linux",
      "macOS",
-     "Windows"
+     "Android"
     ],
     "catalogVersion": "v0.9.14",
     "links": [
@@ -85870,7 +85871,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.6-beta.194",
+    "catalogVersion": "v0.1.5",
     "links": [
      {
       "label": "Quiver",
@@ -88728,10 +88729,8 @@
     },
     "description": "LEGO Marvel Super Heroes (PC) for Android is a native Android port of the PC version of LEGO Marvel Super Heroes that translates D3D9 to Vulkan 1.1 and includes an optional on-screen overlay.",
     "developer": "ttom795",
-    "targets": [
-     "Android"
-    ],
-    "catalogVersion": "0.4.7",
+    "targets": [],
+    "catalogVersion": "",
     "links": [
      {
       "label": "Quiver",
@@ -96428,6 +96427,7 @@
     "description": "MetroidNESRecomp is a native PC port of Metroid for the Nintendo Entertainment System that offers experimental widescreen support and a first-person voxel view.",
     "developer": "mstan",
     "targets": [
+     "Linux",
      "Windows"
     ],
     "catalogVersion": "v0.2.7",
@@ -97280,7 +97280,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v3.1.0",
+    "catalogVersion": "v3.2.1",
     "links": [
      {
       "label": "Quiver",
@@ -101565,7 +101565,8 @@
     "developer": "Hailey Ross",
     "targets": [
      "Windows",
-     "Linux"
+     "Linux",
+     "macOS"
     ],
     "catalogVersion": "stable",
     "links": [
@@ -103606,6 +103607,7 @@
     "description": "NFSMW2012 Recomp is a native ARM64 port of Need for Speed: Most Wanted for macOS using Metal rendering.",
     "developer": "hankaiyanh-dot",
     "targets": [
+     "Windows",
      "macOS"
     ],
     "catalogVersion": "v5.0.0",
@@ -104523,7 +104525,7 @@
       "url": "https://quiverlauncher.com/apps/ninja-gaiden-ii-the-dark-sword-of-chaos-ninja-gaiden-ii-recompiled"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/1db045b127046cebc16716a595db611c.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/c9600af5ff4eceacfef7-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -109472,7 +109474,7 @@
       "url": "https://quiverlauncher.com/apps/dungeon-keeper-2-openkeeper"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/756e1a22441739c9b6c40b4cd7e07f1a.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/210514bf1b3219f9b478-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -121089,7 +121091,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.6.4",
+    "catalogVersion": "v0.7.0",
     "links": [
      {
       "label": "Quiver",
@@ -125944,7 +125946,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "test-pr265-76269ea51d13",
+    "catalogVersion": "v1.2.9",
     "links": [
      {
       "label": "Quiver",
@@ -128654,7 +128656,8 @@
     "description": "RESPeCt is a PC port of Resident Evil Survivor that adds mouse and keyboard aiming, widescreen, high resolutions, controller support, and HD texture pack support.",
     "developer": "MachinaAeon",
     "targets": [
-     "Windows"
+     "Windows",
+     "Linux"
     ],
     "catalogVersion": "v0.6.0",
     "links": [
@@ -133389,7 +133392,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.23",
+    "catalogVersion": "v0.1.24",
     "links": [
      {
       "label": "Quiver",
@@ -136607,7 +136610,8 @@
     "description": "Silent Hill: Book of Memories for PC is an unofficial native port of the PS Vita game for Windows and Linux, featuring higher resolutions and controller support.",
     "developer": "aphixe",
     "targets": [
-     "Windows"
+     "Windows",
+     "Linux"
     ],
     "catalogVersion": "v0.3.24",
     "links": [
@@ -138444,6 +138448,7 @@
     "description": "slopband3 is a native PC port of Rock Band 3 for Windows, Linux and Mac OS with AI-assisted code.",
     "developer": "idio-sync",
     "targets": [
+     "Linux",
      "Windows"
     ],
     "catalogVersion": "nightly-20261219-229173c",
@@ -139001,7 +139006,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.0.6rc",
+    "catalogVersion": "v0.0.2rc",
     "links": [
      {
       "label": "Quiver",
@@ -140508,7 +140513,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.15.2",
+    "catalogVersion": "v0.15.1",
     "links": [
      {
       "label": "Quiver",
@@ -147162,7 +147167,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.4.13",
+    "catalogVersion": "v1.5.0",
     "links": [
      {
       "label": "Quiver",
@@ -155236,8 +155241,8 @@
     "developer": "PipeKnight",
     "targets": [
      "Linux",
-     "macOS",
-     "Windows"
+     "Windows",
+     "macOS"
     ],
     "catalogVersion": "v1.0.15",
     "links": [
@@ -155270,8 +155275,8 @@
     "developer": "PipeKnight",
     "targets": [
      "Linux",
-     "macOS",
-     "Windows"
+     "Windows",
+     "macOS"
     ],
     "catalogVersion": "v1.0.18",
     "links": [
@@ -155432,7 +155437,9 @@
     "description": "Tokyo Xtreme Racer Drift 2 for Windows is a native PC port of the PlayStation 2 game that supports a wide race camera and windowed presentation.",
     "developer": "PipeKnight",
     "targets": [
-     "Windows"
+     "Windows",
+     "Linux",
+     "macOS"
     ],
     "catalogVersion": "v0.1.15",
     "links": [
@@ -158624,7 +158631,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.94",
+    "catalogVersion": "v1.0.95",
     "links": [
      {
       "label": "Quiver",
@@ -160128,7 +160135,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.5.0",
+    "catalogVersion": "v0.6.0-pr1",
     "links": [
      {
       "label": "Quiver",
@@ -162170,12 +162177,7 @@
     },
     "description": "Vita3K is an experimental PlayStation Vita emulator for Windows, Linux, macOS and Android that runs most homebrew programs and commercial games.",
     "developer": "Vita3K",
-    "targets": [
-     "Android",
-     "macOS",
-     "Linux",
-     "Windows"
-    ],
+    "targets": [],
     "catalogVersion": "",
     "links": [
      {
@@ -165942,8 +165944,8 @@
     "developer": "PipeKnight",
     "targets": [
      "Linux",
-     "macOS",
-     "Windows"
+     "Windows",
+     "macOS"
     ],
     "catalogVersion": "v0.2.21",
     "links": [
@@ -186193,7 +186195,7 @@
   ]
  },
  "pocket": {
-  "updatedAt": "2026-12-20T05:22:29.976Z",
+  "updatedAt": "2026-12-20T14:40:49.733Z",
   "projects": [
    {
     "id": "emdavfpga-code/openfpga-alpha96v#ar-alpha96v",
@@ -189491,11 +189493,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.6.3",
-    "catalogDate": "2026-12-14",
+    "catalogVersion": "0.6.4",
+    "catalogDate": "2026-12-20",
     "download": {
-     "label": "Pocket 0.6.3",
-     "url": "https://github.com/GuardianSoul/openfpga-PlayStation/releases/download/v0.6.3/GuardianSoul.PlayStation_0.6.3_2026-12-14.zip"
+     "label": "Pocket 0.6.4",
+     "url": "https://github.com/GuardianSoul/openfpga-PlayStation/releases/download/v0.6.4/GuardianSoul.PlayStation_0.6.4_2026-12-20.zip"
     },
     "links": [
      {
@@ -191065,6 +191067,84 @@
     ]
    },
    {
+    "id": "rndmnkiii/world-rally-2-pocket",
+    "aliases": [
+     "pocket:rndmnkiii-world-rally-2-analogizer"
+    ],
+    "name": "RndMnkIII.World Rally 2_Analogizer (Pocket)",
+    "game": "World Rally 2",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "RndMnkIII/World-Rally-2-Pocket"
+    },
+    "description": "openFPGA arcade core · Gaelco 1995",
+    "developer": "RndMnkIII",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-20",
+    "download": {
+     "label": "Pocket 1.0.0",
+     "url": "https://github.com/RndMnkIII/World-Rally-2-Pocket/releases/download/v1.0.0-analogizer.1/World-Rally-2-Analogizer-v1.0.0-analogizer.1.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
+    "id": "rndmnkiii/world-rally-pocket",
+    "aliases": [
+     "pocket:rndmnkiii-world-rally-analogizer"
+    ],
+    "name": "RndMnkIII.World Rally_Analogizer (Pocket)",
+    "game": "World Rally",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "RndMnkIII/World-Rally-Pocket"
+    },
+    "description": "openFPGA arcade core · Gaelco 1993",
+    "developer": "RndMnkIII",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.1",
+    "catalogDate": "2026-12-20",
+    "download": {
+     "label": "Pocket 1.0.1",
+     "url": "https://github.com/RndMnkIII/World-Rally-Pocket/releases/download/v1.0.1-analogizer.1/World-Rally-Analogizer-v1.0.1-analogizer.1.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
     "id": "rndmnkiii/analogizer_openfpga-xaindsleena",
     "aliases": [
      "pocket:rndmnkiii-xaindsleena"
@@ -191087,11 +191167,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.1.9",
-    "catalogDate": "2026-09-06",
+    "catalogVersion": "0.2.1",
+    "catalogDate": "2026-12-20",
     "download": {
-     "label": "Pocket 0.1.9",
-     "url": "https://github.com/RndMnkIII/Analogizer_openFPGA-XaindSleena/releases/download/0.1.9/Analogizer_openFPGA-XaindSleena_0.1.9.zip"
+     "label": "Pocket 0.2.1",
+     "url": "https://github.com/RndMnkIII/Analogizer_openFPGA-XaindSleena/releases/download/v0.2.1/RndMnkIII.XaindSleena_0.2.1_20261220.zip"
     },
     "links": [
      {
@@ -197304,6 +197384,45 @@
     ]
    },
    {
+    "id": "rndmnkiii/spacefish",
+    "aliases": [
+     "pocket:danimanx-spacefish-analogizer"
+    ],
+    "name": "danimanx.SpaceFish_Analogizer (Pocket)",
+    "game": "Taito F3 System",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "RndMnkIII/SpaceFish"
+    },
+    "description": "openFPGA arcade core · Taito 1992",
+    "developer": "danimanx",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.2.1",
+    "catalogDate": "2026-12-19",
+    "download": {
+     "label": "Pocket 1.2.1",
+     "url": "https://github.com/RndMnkIII/SpaceFish/releases/download/v1.2.1-analogizer.3/SpaceFish_Analogizer_Pocket_v1.2.1-analogizer.3.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
     "id": "danimanx/tengaipoketto",
     "aliases": [
      "pocket:danimanx-tengaipoketto"
@@ -198571,11 +198690,89 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.2.0",
-    "catalogDate": "2026-12-08",
+    "catalogVersion": "0.3.0",
+    "catalogDate": "2026-12-20",
     "download": {
-     "label": "Pocket 0.2.0",
-     "url": "https://github.com/florianalber/gba-plus/releases/download/v0.2.0/florianalber.GBAPlus_0.2.0.zip"
+     "label": "Pocket 0.3.0",
+     "url": "https://github.com/florianalber/gba-plus/releases/download/v0.3.0/florianalber.GBAPlus_0.3.0.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
+    "id": "florianalber/gbc-plus#florianalber-gbcplus",
+    "aliases": [
+     "pocket:florianalber-gbcplus"
+    ],
+    "name": "florianalber.GBCPlus (Pocket)",
+    "game": "Game Boy / Game Boy Color",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "florianalber/gbc-plus"
+    },
+    "description": "openFPGA handheld core · Nintendo 1998",
+    "developer": "florianalber",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-20",
+    "download": {
+     "label": "Pocket 1.0.0",
+     "url": "https://github.com/florianalber/gbc-plus/releases/download/v1.0.0/florianalber.GBCPlus_1.0.0.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
+    "id": "florianalber/gbc-plus#florianalber-gbplus",
+    "aliases": [
+     "pocket:florianalber-gbplus"
+    ],
+    "name": "florianalber.GBPlus (Pocket)",
+    "game": "Game Boy / Game Boy Color",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "florianalber/gbc-plus"
+    },
+    "description": "openFPGA handheld core · Nintendo 1989",
+    "developer": "florianalber",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-20",
+    "download": {
+     "label": "Pocket 1.0.0",
+     "url": "https://github.com/florianalber/gbc-plus/releases/download/v1.0.0/florianalber.GBPlus_1.0.0.zip"
     },
     "links": [
      {
@@ -198688,11 +198885,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.1.4",
-    "catalogDate": "2026-12-15",
+    "catalogVersion": "1.1.5",
+    "catalogDate": "2026-12-20",
     "download": {
-     "label": "Pocket 1.1.4",
-     "url": "https://github.com/Frazilpop/Great-1000-Miles-Rally-Pocket/releases/download/v1.1.4/Great-1000-Miles-Rally-Pocket-1.1.4.zip"
+     "label": "Pocket 1.1.5",
+     "url": "https://github.com/Frazilpop/Great-1000-Miles-Rally-Pocket/releases/download/v1.1.5/Great-1000-Miles-Rally-Pocket-1.1.5.zip"
     },
     "links": [
      {
@@ -198766,11 +198963,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.0.1",
-    "catalogDate": "2026-12-16",
+    "catalogVersion": "1.0.2",
+    "catalogDate": "2026-12-20",
     "download": {
-     "label": "Pocket 1.0.1",
-     "url": "https://github.com/Frazilpop/Snow-Board-Championship-Pocket/releases/download/v1.0.1/snowboar-1.0.1.zip"
+     "label": "Pocket 1.0.2",
+     "url": "https://github.com/Frazilpop/Snow-Board-Championship-Pocket/releases/download/v1.0.2/snowboar-1.0.2.zip"
     },
     "links": [
      {
@@ -198844,11 +199041,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.0.1",
-    "catalogDate": "2026-12-16",
+    "catalogVersion": "1.0.2",
+    "catalogDate": "2026-12-20",
     "download": {
-     "label": "Pocket 1.0.1",
-     "url": "https://github.com/Frazilpop/World-Rally-2-Pocket/releases/download/v1.0.1/wrally2-1.0.1.zip"
+     "label": "Pocket 1.0.2",
+     "url": "https://github.com/Frazilpop/World-Rally-2-Pocket/releases/download/v1.0.2/wrally2-1.0.2.zip"
     },
     "links": [
      {
@@ -203412,11 +203609,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.5.0",
-    "catalogDate": "2026-12-15",
+    "catalogVersion": "0.6.0",
+    "catalogDate": "2026-12-20",
     "download": {
-     "label": "Pocket 0.5.0",
-     "url": "https://github.com/mmmax4/openFPGA-Konami-PreGX/releases/download/v0.5.0/mmmax4.pregx-v0.5.0.zip"
+     "label": "Pocket 0.6.0",
+     "url": "https://github.com/mmmax4/openFPGA-Konami-PreGX/releases/download/v0.6.0/mmmax4.pregx-v0.6.0.zip"
     },
     "links": [
      {

@@ -1797,6 +1797,8 @@
   "fliperama86/cvlod_recomp": "2026-10-23T22:25:39.434Z",
   "flippage/gears-of-war-3-recomp": "2026-11-01T15:19:44.427Z",
   "florianalber/gba-plus": "2026-12-09T18:06:06.747Z",
+  "florianalber/gbc-plus#florianalber-gbcplus": "2026-12-20T14:40:49.733Z",
+  "florianalber/gbc-plus#florianalber-gbplus": "2026-12-20T14:40:49.733Z",
   "florinp93/hells-gate-recomp": "2026-10-23T22:25:39.434Z",
   "florinp93/xmd-recompiled": "2026-10-23T22:25:39.434Z",
   "flowa1911you/xemu-sinden-lightgun": "2026-11-14T06:46:01.984Z",
@@ -2422,6 +2424,7 @@
   "jauidev/gearsrecomp": "2026-11-29T22:44:55.090Z",
   "jauidev/halo3recomp": "2026-11-29T22:44:55.090Z",
   "jawsotw/silent-hill-origins-native-port": "2026-12-12T19:53:34.520Z",
+  "jaxt0r/potion-vr": "2026-12-20T14:40:49.733Z",
   "jay-collins/infinite-undiscovery-recomp": "2026-11-26T00:32:53.661Z",
   "jay-day/rmg-k": "2026-10-25T15:36:27.479Z",
   "jaybiggsgmg/bfvr-battlefield-1942-vr-mod": "2026-10-25T15:36:27.479Z",
@@ -3256,6 +3259,7 @@
   "metalproz/driver-1-pro": "2026-12-04T13:55:39.545Z",
   "meteo-dream/mf-community-edition": "2026-10-25T15:36:27.479Z",
   "metrist38/fefw-recomp": "2026-11-27T00:41:04.388Z",
+  "mewheninamemyself/amazingspiderman2-quest-vr": "2026-12-20T14:40:49.733Z",
   "mezeporta/erupe": "2026-11-21T01:36:40.961Z",
   "mflr0/arkeyan-launcher": "2026-12-19T14:23:39.425Z",
   "mg1937/asc": "2026-10-23T22:46:33.769Z",
@@ -4924,6 +4928,7 @@
   "rinnegatamante/lighthouse": "2026-10-23T22:25:39.434Z",
   "rio77/engage-recomp": "2026-11-28T00:08:01.571Z",
   "rio77/fe3h-deck-recomp": "2026-11-28T00:08:01.571Z",
+  "rionrage/hotd4-vr-rionrage": "2026-12-20T14:40:49.733Z",
   "riotashley81-jpg/vagrantstory_recomp": "2026-10-25T15:36:27.479Z",
   "riperiperi/simitone": "2026-12-04T01:15:00.928Z",
   "ripleyxlr8/atlantis-native": "2026-10-25T15:36:27.479Z",
@@ -4955,6 +4960,9 @@
   "rndmnkiii/openfpga-pcengine-cd_analogizer": "2026-10-25T15:56:57.670Z",
   "rndmnkiii/openfpga-snes-analogizer": "2026-10-25T15:56:57.670Z",
   "rndmnkiii/pocketalphamission": "2026-10-25T15:56:57.670Z",
+  "rndmnkiii/spacefish": "2026-12-20T14:40:49.733Z",
+  "rndmnkiii/world-rally-2-pocket": "2026-12-20T14:40:49.733Z",
+  "rndmnkiii/world-rally-pocket": "2026-12-20T14:40:49.733Z",
   "rob646464/city-folk-recompiled": "2026-11-16T18:41:30.564Z",
   "rob646464/luigis-mansion-pc-port": "2026-10-23T22:25:39.434Z",
   "robertbeckebans/rbdoom-3-bfg": "2026-12-04T13:55:39.545Z",
@@ -12275,6 +12283,35 @@
    },
    "autoFollow": true
   },
+  "jaxt0r/potion-vr": {
+   "id": "jaxt0r/potion-vr",
+   "name": "potion vr",
+   "game": "potion vr",
+   "categories": [
+    "Other",
+    "VR Ports"
+   ],
+   "type": "port",
+   "tags": [
+    "VR"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "JaXt0r/potion-vr"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "A Place for Every Potion VR Performance / New VR Mod with 6DOF Motion Controls / PCVR",
+    "url": "https://www.youtube.com/watch?v=rho2piYL1NY",
+    "source": "YouTube: NotAGameAddict",
+    "date": "2026-12-20T11:01:27.000Z"
+   },
+   "autoFollow": true
+  },
   "jcooray/shadow-of-the-tomb-raider-vr": {
    "id": "jcooray/shadow-of-the-tomb-raider-vr",
    "name": "Shadow of the Tomb Raider VR",
@@ -15121,6 +15158,35 @@
     "url": "https://www.youtube.com/watch?v=GFqARMyJbV0",
     "source": "YouTube: Pixel Cherry Ninja",
     "date": "2026-11-15T13:00:00.000Z"
+   },
+   "autoFollow": true
+  },
+  "mewheninamemyself/amazingspiderman2-quest-vr": {
+   "id": "mewheninamemyself/amazingspiderman2-quest-vr",
+   "name": "Amazing Spider Man2 Quest VR",
+   "game": "Amazing Spider Man2 Quest VR",
+   "categories": [
+    "Other",
+    "VR Ports"
+   ],
+   "type": "port",
+   "tags": [
+    "VR"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "MeWhenINameMyself/AmazingSpiderMan2-Quest-VR"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "The Amazing Spider-Man 2 VR Performance / New Quest Standalone VR Mod with 6DOF Motion Controls",
+    "url": "https://www.youtube.com/watch?v=ij1U1dTwzH0",
+    "source": "YouTube: NotAGameAddict",
+    "date": "2026-12-20T12:56:57.000Z"
    },
    "autoFollow": true
   },
@@ -18036,6 +18102,35 @@
     "kind": "search",
     "title": "recomp in:name stars:>40",
     "date": "2026-10-25T15:36:27.479Z"
+   },
+   "autoFollow": true
+  },
+  "rionrage/hotd4-vr-rionrage": {
+   "id": "rionrage/hotd4-vr-rionrage",
+   "name": "HOTD4 VR Rion Rage",
+   "game": "HOTD4 VR Rion Rage",
+   "categories": [
+    "Other",
+    "VR Ports"
+   ],
+   "type": "port",
+   "tags": [
+    "VR"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "RionRage/HOTD4-VR-RionRage"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "The House of the Dead 4 VR Performance / New Quest Standalone VR Mod with 6DOF Motion Controls",
+    "url": "https://www.youtube.com/watch?v=ax3dQufTTM4",
+    "source": "YouTube: NotAGameAddict",
+    "date": "2026-12-20T13:56:22.000Z"
    },
    "autoFollow": true
   },
