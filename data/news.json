@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+   "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+   "date": "2026-12-21T01:05:14.000Z",
+   "source": "PC Gamer",
+   "outlet": "PC Gamer",
+   "summary": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
+   "image": "https://cdn.mos.cms.futurecdn.net/LZX2V4XU2JeBrTpea6juFZ-1920-80.jpg",
+   "text": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports Two weeks ago, a YouTuber who goes by AnotherFunkingGamer spotted an oddity. Team Buddies, a PS1 game made by Psygnosis, was released on Steam. The developers are listed as Kaeru Interactive and Hiroshi Shimizu, with Kaeru Interactive also credited as publisher. Neither Psygnosis nor Sony rate a mention. And, while there's no AI disclosure on the store page , players have noticed signs of AI upscaling on textures, entire cutscenes replaced by AI-generated versions, and a bunch of leftovers from the PS1 original like TV screen adjustment. It seems to be a vibecoded recomp of the original game, with Steamworks integration like an achievement system bolted on top. Kaeru Interactive has one other credit on Steam, a page for Alundra with a release date of December, 2026. Like Team Buddies, Alundra's a PS1–exclusive that never received a PC port, and was distributed in Europe by Psygnosis. A look at SteamDB shows that, until two days ago, original creator Matrix Software was listed as the developer. Now, there's no mention of them. Screenshots show the protagonist in front of a fence they should be standing behind, while the trailer, which repeats footage from a handful of locations, makes it seem like something's gone wrong with the hit detection. Posts on Alundra's Steam forum accuse it of being a \"low effort vibe coded recomp\" and suggest anyone wh",
+   "repos": [],
+   "firstSeen": "2026-12-21T05:56:36.114Z"
+  },
+  {
+   "title": "Dreamcast on MiSTer FPGA! 100% FPGA Core",
+   "url": "https://www.youtube.com/watch?v=5E5GY5SnfXw",
+   "date": "2026-12-20T23:41:32.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.c",
+   "image": "https://i2.ytimg.com/vi/5E5GY5SnfXw/hqdefault.jpg",
+   "text": "Dreamcast on MiSTer FPGA! 100% FPGA Core Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Ways to Support the Channel (some affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa SEGA Dreamcast on MiSTer FPGA?! Developer Decoryah is working on an ambitious 100% FPGA implementation of SEGA's iconic 128-bit console. The Dreamcast is a major challenge for FPGA development, and seeing a project like this take shape on MiSTer is incredibly exciting. This is another fascinating development for the FPGA gaming and preservation community. Check out the developer's GitHub for the project and future updates. **Developer:** https://github.com/decoryah Special thanks to channel Patreon's Silver Ninja's - John Gillotte, Matt Rogers, Meathax, RGM, SmoMo, VimDiesel Bronze Ninja's - Adrian Mackerill, Alessandro Gulli, Alexander Facchini, Anime0t4ku, Bjamiork, craigpow, Curt Dittmer, Ernie D, Fizzun Dirtnap, Juan Alvarez, Keith F. Kelly, ",
+   "repos": [],
+   "firstSeen": "2026-12-21T05:56:36.114Z"
+  },
+  {
    "title": "The BEST Recomps, Decomps and PC Ports of 2026!",
    "url": "https://www.youtube.com/watch?v=y84s1G4nRS4",
    "date": "2026-12-20T22:00:35.000Z",
@@ -2598,6 +2622,18 @@
     "github:emdavfpga-code/openFPGA-CPS3"
    ],
    "firstSeen": "2026-12-11T05:59:23.175Z"
+  },
+  {
+   "title": "NX2navi Merges Into Triforce: Ocarina of Time Switch 2 PC Recompilation Requirements",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONlYzRGZJUUNMdmMyRk9STkxOdzdyWEVHRnMxUWVtMlhOdjc3aUtBd0lPaldHd09UQ3A2elcxZkI0OXF2elJzbTVpM1ktb01fU1ZZSE1kbDZ0V1JXczFXWEtRUzRlSDhaQWU0QnRTcERFYUc0UlJUcS1EcFBVTWJZRHllakVDTjNhVTlSSXplU1BkMFhOQ1FCejhWMFlTb21hTF9Bb2NQVlR2Q09hVTlWMWZVOF8xd0tMX3ByN0tB?oc=5",
+   "date": "2026-12-10T23:12:09.000Z",
+   "source": "Google News",
+   "outlet": "Windows Forum",
+   "summary": "",
+   "image": null,
+   "text": "NX2navi Merges Into Triforce: Ocarina of Time Switch 2 PC Recompilation Requirements - Windows Forum NX2navi Merges Into Triforce: Ocarina of Time Switch 2 PC Recompilation Requirements Windows Forum",
+   "repos": [],
+   "firstSeen": "2026-12-21T05:56:36.114Z"
   },
   {
    "title": "Ghosts of Tabor is getting a free VR spinoff that swaps extraction raids for fast arena fights",
