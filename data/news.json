@@ -1,6 +1,138 @@
 {
  "articles": [
   {
+   "title": "A New Unity VR Injector is here! (Uni2VR)",
+   "url": "https://www.youtube.com/watch?v=1jkgDpOooIg",
+   "date": "2026-12-21T16:04:40.000Z",
+   "source": "YouTube: LunchAndVR",
+   "outlet": "YouTube: LunchAndVR",
+   "summary": "A new Unity VR Injector (Similar to UEVR or UUVR) but for a wider range of Unity games has arrived, it's called UNI2VR. I have been testing it, it's still in early stages but it works. Play flat Unity games in VR. Uni2VR is a universal VR mod for Unity games on Windows. It runs as a single program next to the game: pick a game, press Start in VR, put on the headset. Nothing is copied into the game",
+   "image": "https://i2.ytimg.com/vi/1jkgDpOooIg/hqdefault.jpg",
+   "text": "A New Unity VR Injector is here! (Uni2VR) A new Unity VR Injector (Similar to UEVR or UUVR) but for a wider range of Unity games has arrived, it's called UNI2VR. I have been testing it, it's still in early stages but it works. Play flat Unity games in VR. Uni2VR is a universal VR mod for Unity games on Windows. It runs as a single program next to the game: pick a game, press Start in VR, put on the headset. Nothing is copied into the game folder and no game file is changed. Flat Unity games: Mono games from Unity 4.3 on and 64-bit IL2CPP games, Direct3D 11 and Direct3D 9. Not every game works; the profile list lets you rate how playable each one is. Stereo rendering through OpenXR, with dynamic resolution, SMAA / SMAA Temporal / Supersampling and sharpening. In-game menu in VR (hold both sticks for 0.5 s) and on the monitor (Home key). Link to Uni2VR by eiseneuter: https://github.com/eiseneuter/uni2vr Games tested in this video (Steam versions): - Dave the Diver - Peak - Vampire Party I think it still needs more work, like Gamepass games aren't detecting yet, and some general UI stuff, but it works with a lot of Steam games I tested! Hope it keeps developing. 0:00 Intro 1:06 How To Use 4:10 Summary _ Thanks for coming! Appreciate you dropping by here, you're a cool person. If you want to stay around, I do all things VR & gaming related. (lunch included) Lunch's Discounts/affiliates here: https://linktr.ee/lunchandvr #vr #virtualreality #ar #mr #unity #vrmod #injector",
+   "repos": [
+    "github:eiseneuter/uni2vr"
+   ],
+   "firstSeen": "2026-12-21T17:59:54.627Z"
+  },
+  {
+   "title": "Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
+   "date": "2026-12-21T15:17:49.000Z",
+   "source": "Tom's Hardware",
+   "outlet": "Tom's Hardware",
+   "summary": "Indie Developer decides to throw in the towel after a vibe coding enthusiast ripped off and shared a clone of the game they had spent five years developing and refining.",
+   "image": "https://cdn.mos.cms.futurecdn.net/4he2kBJWB8G4nS2s7bg8Db-1920-80.jpg",
+   "text": "Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes Indie Developer Rozz Games has decided to throw in the towel after years in the game creation industry. In a BlueSky post, the unhappy developer and creator signaled that they had reached a breaking point after a vibe coding troll ripped off a game they had spent five years developing and refining. “They just paid chat GPT and cloned my game,” lamented Rozz Games. “5 years work stolen with $11 dollars and 20mins.” Rozz Games has been working in earnest to finalize and polish their SPGP Super Polygon Grand Prix game, which already has hundreds of Very Positive ratings on Steam. It is at v0.996, an Early Access title, but clearly very close to being ready for prime time. Lately, retro gaming -loving Rozz has been distracted, though, by so-called vibe coders “mainly messaging me night and day telling me I'm an idiot and secondly telling me they could do everything I did in 30mins with some money.” The admittedly old-school dev has stated they will exit the world of game development in February 2027. That’s timed for just after SPGP graduates from early access (January) and becomes a fully polished offering. I've decided to exit the game dev world as of Feb next year. The AI vibe coding community has given my nothing other than abuse, threats and stolen my work.It's sad in a way but I can no longer be part of that industry. — @rozzgames.bsky.social ( @rozzgames.bsky.social.bsky",
+   "repos": [],
+   "firstSeen": "2026-12-21T17:59:54.627Z"
+  },
+  {
+   "title": "GTA 6 Unofficial PC Port Gets Major Performance Update With Reduced Stuttering",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOGdHeUhGbFpOQXVDVV9OOEtpa0ZmaGJIejhUNkJsR1BJSUVZdWxuUlNzUHBuWndrblBEeWZPa3dUakN3QWNfV0ZoOERHRHFGUTZodW94ZXdPc0o2M2J1ZzJjSHEzN0RLQmdFWjhFZjREaHowdzU0d2owbTB2UjhBa3lzLXBYU0g2QjV1Q1ZnZ0I1ZnpueE42OXRVVk5sVzRCMWk3bS1pei11eUhfSjB5alNlcTBfUHhYWm5j?oc=5",
+   "date": "2026-12-21T14:54:24.000Z",
+   "source": "Google News",
+   "outlet": "KeenGamer",
+   "summary": "",
+   "image": null,
+   "text": "GTA 6 Unofficial PC Port Gets Major Performance Update With Reduced Stuttering - KeenGamer GTA 6 Unofficial PC Port Gets Major Performance Update With Reduced Stuttering KeenGamer",
+   "repos": [],
+   "firstSeen": "2026-12-21T17:59:54.627Z"
+  },
+  {
+   "title": "A NEW 3DS Recomp! Paper Mario: Sticker Star Recomp is Here",
+   "url": "https://www.youtube.com/watch?v=bsDZa5DsMQY",
+   "date": "2026-12-21T13:45:37.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica We dont have a TON of 3DS recomps and we just got a Kid Icarus Uprising recomp....but everyone wanted a Paper Mario Sticker Star Recomp because who WOULDNT want another Paper Mario recomp? Sure 3DS emulation is great but...this is fun too! N64 decomps, N64 recomps and N64 PC ports are legit heating up in 2026 but so are Switch recomps",
+   "image": "https://i3.ytimg.com/vi/bsDZa5DsMQY/hqdefault.jpg",
+   "text": "A NEW 3DS Recomp! Paper Mario: Sticker Star Recomp is Here SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica We dont have a TON of 3DS recomps and we just got a Kid Icarus Uprising recomp....but everyone wanted a Paper Mario Sticker Star Recomp because who WOULDNT want another Paper Mario recomp? Sure 3DS emulation is great but...this is fun too! N64 decomps, N64 recomps and N64 PC ports are legit heating up in 2026 but so are Switch recomps and Switch 2 recomps...along with PS3 recomps and PS4 PC ports...but handhelds need love too! To find it: Recomp Launcher, Quiver Launcher and Decomp Buddy will have it! Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica You can follow us at IG : ChicagoGameCollector , or join our Discord Server : https://discord.gg/MytAhrhsR",
+   "repos": [],
+   "firstSeen": "2026-12-21T17:59:54.627Z"
+  },
+  {
+   "title": "Final Fight 2 on CPS1! 3-Player Arcade Edition Comes to MiSTer!",
+   "url": "https://www.youtube.com/watch?v=baI9y40nFEY",
+   "date": "2026-12-21T13:41:30.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.c",
+   "image": "https://i3.ytimg.com/vi/baI9y40nFEY/hqdefault.jpg",
+   "text": "Final Fight 2 on CPS1! 3-Player Arcade Edition Comes to MiSTer! Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Ways to Support the Channel (some affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa What if Final Fight 2 had been an arcade game? Final Fight 2 Arcade Edition does exactly that, rebuilding Capcom's 1993 SNES beat 'em up as a full CPS1 arcade game. Created by AMMO, this ambitious project features a completely new engine written in C for the CPS1's Motorola 68000 processor. It includes arcade attract mode, coin-op gameplay, an ending and support for up to three players simultaneously. The original SNES graphics and data are adapted for the wider CPS1 display, while the music has been rearranged for the arcade board's Yamaha YM2151 and OKI sound hardware. Even better, it runs on real CPS1 hardware, MAME, HBMAME, Darksoft CPS-1 Multi and MiSTer FPGA using the JTCPS1 core. A brilliant example of bringing a hom",
+   "repos": [
+    "github:CodyTravers/FF2AE_CPS1_AMMO"
+   ],
+   "firstSeen": "2026-12-21T17:59:54.627Z"
+  },
+  {
+   "title": "Stranglehold VR Performance + 4x Textures / New VR Mod with 6DOF Motion Controls / PCVR",
+   "url": "https://www.youtube.com/watch?v=d0tVmTwKmyU",
+   "date": "2026-12-21T11:00:35.000Z",
+   "source": "YouTube: NotAGameAddict",
+   "outlet": "YouTube: NotAGameAddict",
+   "summary": "00:00 - VR gameplay 06:46 - VR gameplay with FPS overlay 15:32 - VR settings Stranglehold was made by MrSurviv0r - https://github.com/MrSurviv0r/Stranglehold-VR Stranglehold - https://www.gog.com/en/game/stranglehold",
+   "image": "https://i1.ytimg.com/vi/d0tVmTwKmyU/hqdefault.jpg",
+   "text": "Stranglehold VR Performance + 4x Textures / New VR Mod with 6DOF Motion Controls / PCVR 00:00 - VR gameplay 06:46 - VR gameplay with FPS overlay 15:32 - VR settings Stranglehold was made by MrSurviv0r - https://github.com/MrSurviv0r/Stranglehold-VR Stranglehold - https://www.gog.com/en/game/stranglehold",
+   "repos": [
+    "github:MrSurviv0r/Stranglehold-VR"
+   ],
+   "firstSeen": "2026-12-21T17:59:54.627Z"
+  },
+  {
+   "title": "Springfield VR Performance / Discover the Simpson family's home and yard / PCVR",
+   "url": "https://www.youtube.com/watch?v=75JNLm4wuak",
+   "date": "2026-12-21T09:23:22.000Z",
+   "source": "YouTube: NotAGameAddict",
+   "outlet": "YouTube: NotAGameAddict",
+   "summary": "00:00 - VR settings 00:50 - Garage 06:03 - Living room 11:25 - Kitchen 16:08 - Dinner room 17:53 - Play room 18:54 - Basement 20:48 - Toilet 21:14 - Garden 22:48 - Upstairs Springfield VR mod was made by Maxdsmichael - https://github.com/maxdsmichael/springfield-vr/ Note - This is an unofficial fan project. To play this mod we need to make the build ourself. I made the build with the help of Chatg",
+   "image": "https://i4.ytimg.com/vi/75JNLm4wuak/hqdefault.jpg",
+   "text": "Springfield VR Performance / Discover the Simpson family's home and yard / PCVR 00:00 - VR settings 00:50 - Garage 06:03 - Living room 11:25 - Kitchen 16:08 - Dinner room 17:53 - Play room 18:54 - Basement 20:48 - Toilet 21:14 - Garden 22:48 - Upstairs Springfield VR mod was made by Maxdsmichael - https://github.com/maxdsmichael/springfield-vr/ Note - This is an unofficial fan project. To play this mod we need to make the build ourself. I made the build with the help of Chatgpt",
+   "repos": [
+    "github:maxdsmichael/springfield-vr"
+   ],
+   "firstSeen": "2026-12-21T17:59:54.627Z"
+  },
+  {
+   "title": "‘GTA VI’ Comes to VR in Unofficial Mod (and why you might want to wait)",
+   "url": "https://roadtovr.com/gta-vi-pc-vr-mod-quest-3/",
+   "date": "2026-12-21T09:12:34.000Z",
+   "source": "Road to VR",
+   "outlet": "Road to VR",
+   "summary": "GTA VI (2026) isn't even officially available on PC yet, although that certainly hasn't stopped the community from trying, and even bringing unofficial PC VR support too. The News YouTuber ‘LunchAndVR' tested it out. And while the results (seen below) are far from perfect, they are promising, as they show off a stereo first-person view […] The post ‘GTA VI' Comes to VR in Unofficial Mod (and why y",
+   "image": null,
+   "text": "‘GTA VI’ Comes to VR in Unofficial Mod (and why you might want to wait) GTA VI (2026) isn't even officially available on PC yet, although that certainly hasn't stopped the community from trying, and even bringing unofficial PC VR support too. The News YouTuber ‘LunchAndVR' tested it out. And while the results (seen below) are far from perfect, they are promising, as they show off a stereo first-person view and basic motion control support. Notably, LunchAndVR played on a Quest 3 via Virtual Desktop , running an RTX 4090, a Core i9-13900K and 64 GB of RAM at 2x frame gen. We can't provide a detailed how-to, although LunchAndVR says they used vilaherba-design's GTA VI VR repo on GitHub, which includes a fork of LARP (no game files provided). LARP is the Xbox Series compatibility layer based on CyberLeek's leaked Xbox Series X version of the game , which was distributed the same day the official game launched on PlayStation 5 and Xbox. While the VR project mentioned above is safe for now, Rockstar Games' parent company Take-Two has been on issuing DMCA takedowns against multiple related projects, as well as cease-and-desist notices in effort to tamp down on PC emulation efforts. Once the company finally releases the official PC port of GTA VI , however, all bets are off. The studio hasn't mentioned dates yet, however rumors currently point to an early 2027 release . My Take GTA VI is so detailed and densely-packed with things to do, it might actually be one of the most promising",
+   "repos": [
+    "github:vilaherba-design/gta6-vr"
+   ],
+   "firstSeen": "2026-12-21T17:59:54.627Z"
+  },
+  {
+   "title": "I've Waited Years For a Proper VR Port of This Game...and Now It's Finally Arrived",
+   "url": "https://www.youtube.com/watch?v=b2Yj7_jWAMs",
+   "date": "2026-12-21T07:36:58.000Z",
+   "source": "YouTube: TheReclusiveGamer",
+   "outlet": "YouTube: TheReclusiveGamer",
+   "summary": "First Deus Ex Human Revolution recieved the VR treatment and now Mankind Divided is finally upon us in glorious full 3D virtual reality,thanks to the incredibly talented modder BerZerker96...who has quite the growing list of VR mods on his resume I must say...I'm also having a blast playing his Yakuza Like a Dragon VR mod(and MGS4)...another incredible looking game in VR with amazing looking cutsc",
+   "image": "https://i3.ytimg.com/vi/b2Yj7_jWAMs/hqdefault.jpg",
+   "text": "I've Waited Years For a Proper VR Port of This Game...and Now It's Finally Arrived First Deus Ex Human Revolution recieved the VR treatment and now Mankind Divided is finally upon us in glorious full 3D virtual reality,thanks to the incredibly talented modder BerZerker96...who has quite the growing list of VR mods on his resume I must say...I'm also having a blast playing his Yakuza Like a Dragon VR mod(and MGS4)...another incredible looking game in VR with amazing looking cutscenes also in full 3D...anyways,back to Deus Ex Mankind Divided...if you're a huge Cyberpunk fan,then you gotta give this title a shot...the visuals look simply amazing and the voice acting isn't half bad either...the mod originally only worked with the GOG version of the game(which I ended up also buying,but for only 7 bucks so pick it up on GOG while the sales last) but not too long after BerZerker96 made a version of his mod that's compatible with the Steam version of the game so shoutout to him for that,he didn't have to do that but he did anyways so special thanks and much appreciation for his effort...anyways,the mod is easy to install,just click and drag the winmm.dll,DXMDVR.asi and the dxmdvr_config.txt into the retail folder where the game's exe file is located...and once in game,hold L3 and R3 for a few seconds and the VR menu will showup....easy peasy,anyways enjoy the gameplay video and be sure to like and sub etc you know the drill. #DeusEx #DeusExMankindDivided #VR #VirtualReality #BerZerk",
+   "repos": [],
+   "firstSeen": "2026-12-21T17:59:54.627Z"
+  },
+  {
+   "title": "Bring Pictures to Life in Viewfinder VR Mod - Native Stereo, Head-Tracking, and VR Motion Controls",
+   "url": "https://www.youtube.com/watch?v=RhiwyS4dfPw",
+   "date": "2026-12-21T06:44:47.000Z",
+   "source": "YouTube: FastLawyer",
+   "outlet": "YouTube: FastLawyer",
+   "summary": "I bought this game! Viewfinder is a mind-bending puzzle adventure game. Viewfinder can now be played in virtual reality thanks to the the VR Mod from farmerarmor / fubar on discord. Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/1382070/Viewfinder/ FREE VR Mod here: https://github.com/farmerarmor/ViewfinderVR",
+   "image": "https://i3.ytimg.com/vi/RhiwyS4dfPw/hqdefault.jpg",
+   "text": "Bring Pictures to Life in Viewfinder VR Mod - Native Stereo, Head-Tracking, and VR Motion Controls I bought this game! Viewfinder is a mind-bending puzzle adventure game. Viewfinder can now be played in virtual reality thanks to the the VR Mod from farmerarmor / fubar on discord. Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/1382070/Viewfinder/ FREE VR Mod here: https://github.com/farmerarmor/ViewfinderVR Version 0.1.0 played (pre-release). Please join my Steam Curator Group \"Can I VR It?\" here: https://steamcommunity.com/groups/CIVRI",
+   "repos": [
+    "github:farmerarmor/ViewfinderVR"
+   ],
+   "firstSeen": "2026-12-21T17:59:54.627Z"
+  },
+  {
    "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
    "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
    "date": "2026-12-21T01:05:14.000Z",
@@ -1848,6 +1980,18 @@
     "github:King-EJ/Muri-Wildwoods-VR"
    ],
    "firstSeen": "2026-12-14T03:52:41.179Z"
+  },
+  {
+   "title": "Crackdown Recompiled v1.0: Unofficial Windows PC Port Adds Untested Online Co-op",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRGdMbW95YkF0VGpOX2xKSV9fbFIxenhNekdWdDJTU1lwM0ZVMXFNWUVoSnc4ZWVCUWw0enEzSFZZX2h1NTQ2YXpST2VUSkl6dDJocThNb1pfeE5xdVk0VTV1MkRDT1NUZXZSTDlRS3MzdWtqYnNqcFJ6ZVhVZVRfOVFZSnAyWnRab2ZrZkRzZlphdjhKWTI2OTBNNDJxMWprY1RDV3kzajJwdUlVbEVSZmVXdkVfVDRD?oc=5",
+   "date": "2026-12-13T23:37:21.000Z",
+   "source": "Google News",
+   "outlet": "Windows Forum",
+   "summary": "",
+   "image": null,
+   "text": "Crackdown Recompiled v1.0: Unofficial Windows PC Port Adds Untested Online Co-op - Windows Forum Crackdown Recompiled v1.0: Unofficial Windows PC Port Adds Untested Online Co-op Windows Forum",
+   "repos": [],
+   "firstSeen": "2026-12-21T17:59:54.627Z"
   },
   {
    "title": "Is This the Best CPS3 FPGA Core? The Developers Certainly Thinks So!",
