@@ -31498,7 +31498,7 @@
   ]
  },
  "quiver": {
-  "updatedAt": "2026-12-20T20:11:38.524Z",
+  "updatedAt": "2026-12-20T23:43:00.666Z",
   "projects": [
    {
     "id": "thefixinhixon/splosionmanrecomp",
@@ -59825,7 +59825,7 @@
       "url": "https://quiverlauncher.com/apps/donpachi-donpachi-arcade-port"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/b3564338ab206300ac57c471505d65d1.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/2f371912577149f5cacc-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -65535,7 +65535,7 @@
       "url": "https://quiverlauncher.com/apps/esp-ra-de-esprade-recomp"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/ec89bbf732df3729d3f7d7130b0327f4.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/ecd5db6ce78964731408-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -76417,7 +76417,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "Pre-release-GR2port-2026-12-20-6f3de89e2cd929e2c80e5335d4bc8369f3b62c29",
+    "catalogVersion": "v1.24",
     "links": [
      {
       "label": "Quiver",
@@ -130093,10 +130093,8 @@
     },
     "description": "Revelations 2 Android is a native Android port of Resident Evil Revelations 2 for Xbox 360 that includes all episodes and DLCs with a customizable touch HUD.",
     "developer": "73suave",
-    "targets": [
-     "Android"
-    ],
-    "catalogVersion": "1.0",
+    "targets": [],
+    "catalogVersion": "beta1",
     "links": [
      {
       "label": "Quiver",
@@ -134900,7 +134898,7 @@
       "url": "https://quiverlauncher.com/apps/dodonpachi-saidaioujou-sdoj-recomp"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/70dd64544b4ea7668408e6034d8a2558.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/32af04e32338f6fc900c-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -135025,7 +135023,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.5.14.6-platform-preview.16",
+    "catalogVersion": "v0.5.14.6-platform-preview.17",
     "links": [
      {
       "label": "Quiver",
@@ -153309,10 +153307,8 @@
     },
     "description": "The Darkness XEX Recomp is a native PC port of The Darkness for Xbox 360 with keyboard and mouse controls and extended graphics options.",
     "developer": "vini1264",
-    "targets": [
-     "Windows"
-    ],
-    "catalogVersion": "TheDarkness-XEXRecomp-V1",
+    "targets": [],
+    "catalogVersion": "",
     "links": [
      {
       "label": "Quiver",

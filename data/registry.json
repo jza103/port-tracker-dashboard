@@ -1899,6 +1899,7 @@
   "gage-marshall/lp-engine": "2026-11-24T02:57:44.937Z",
   "galarianpikachu2021-hue/racing-8-dx-recomp": "2026-11-07T14:57:40.219Z",
   "galladite27/onscripter-en": "2026-11-09T18:56:51.851Z",
+  "galolonca/trackmania-turbo-full-vr-mod": "2026-12-20T23:43:00.666Z",
   "gamboozino/ng2recomp": "2026-11-06T21:38:46.246Z",
   "gamboozino/ngbrecomp": "2026-10-23T22:46:33.769Z",
   "gameblabla/bdmemu": "2026-12-19T23:12:49.467Z",
@@ -10889,6 +10890,35 @@
     "date": "2026-10-23T22:46:33.769Z"
    },
    "autoFollow": false
+  },
+  "galolonca/trackmania-turbo-full-vr-mod": {
+   "id": "galolonca/trackmania-turbo-full-vr-mod",
+   "name": "Track Mania turbo full vr mod",
+   "game": "Track Mania turbo full vr mod",
+   "categories": [
+    "Other",
+    "VR Ports"
+   ],
+   "type": "port",
+   "tags": [
+    "VR"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "galolonca/TrackMania-turbo-full-vr-mod"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "Trackmania Turbo VR Performance / New VR Mod with Motion Control Steering / Quest 3 + RTX 4080 S",
+    "url": "https://www.youtube.com/watch?v=8_R5Y7fpVU4",
+    "source": "YouTube: NotAGameAddict",
+    "date": "2026-12-20T21:01:46.000Z"
+   },
+   "autoFollow": true
   },
   "gamboozino/ngbrecomp": {
    "id": "gamboozino/ngbrecomp",
