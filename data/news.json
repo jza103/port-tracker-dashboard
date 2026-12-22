@@ -1,6 +1,84 @@
 {
  "articles": [
   {
+   "title": "GameCube on MiSTer FPGA?! TWO Different Projects | Bandmo & DreamSTer Developer",
+   "url": "https://www.youtube.com/watch?v=sjKTeWVOuE4",
+   "date": "2026-12-21T23:41:17.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.c",
+   "image": "https://i4.ytimg.com/vi/sjKTeWVOuE4/hqdefault.jpg",
+   "text": "GameCube on MiSTer FPGA?! TWO Different Projects | Bandmo & DreamSTer Developer Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Ways to Support the Channel (some affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa GameCube on MiSTer FPGA?! We're looking at TWO separate projects exploring ways to bring Nintendo's 128-bit console to MiSTer. First up is Bandmo's Dolphin Native project, which runs Dolphin directly on the MiSTer's ARM processor while using a custom FPGA graphics core called GCDraw to handle 3D rendering. The v0.2 proof of concept demonstrates games such as Animal Crossing and Luigi's Mansion running, although performance is still well below full speed. We're also looking at another GameCube project from the developer behind DreamSTer, exploring a different approach to bringing GameCube gaming to MiSTer FPGA. Two ambitious experiments, two different approaches and an interesting glimpse at what might be pos",
+   "repos": [
+    "github:Bandmo/dolphin-mister-native"
+   ],
+   "firstSeen": "2026-12-22T02:14:00.846Z"
+  },
+  {
+   "title": "Wade: Fly Fishing VR - Live Gameplay (No Commentary) on the Meta Quest 3 (PCVR)",
+   "url": "https://www.youtube.com/watch?v=KItuT4nqQwU",
+   "date": "2026-12-21T23:21:25.000Z",
+   "source": "YouTube: FastLawyer",
+   "outlet": "YouTube: FastLawyer",
+   "summary": "Thank you to the developer for providing me a FREE Steam key through the Steam Curator Connect Program! Playing on the Meta Quest 3 using Virtual Desktop on my RTX 5090. Per the developer: \"Step into a Quebec river and fly fish in VR. Hand-crafted rod and line physics, living currents, and fish fights that demand real focus, hook it, fight it, and try not to lose it.\" You can purchase game on Stea",
+   "image": "https://i4.ytimg.com/vi/KItuT4nqQwU/hqdefault.jpg",
+   "text": "Wade: Fly Fishing VR - Live Gameplay (No Commentary) on the Meta Quest 3 (PCVR) Thank you to the developer for providing me a FREE Steam key through the Steam Curator Connect Program! Playing on the Meta Quest 3 using Virtual Desktop on my RTX 5090. Per the developer: \"Step into a Quebec river and fly fish in VR. Hand-crafted rod and line physics, living currents, and fish fights that demand real focus, hook it, fight it, and try not to lose it.\" You can purchase game on Steam here: https://store.steampowered.com/app/3886430/Wade_Fly_Fishing/ Please join my Steam Curator Group here: https://steamcommunity.com/groups/Oculus_WMR",
+   "repos": [],
+   "firstSeen": "2026-12-22T02:14:00.846Z"
+  },
+  {
+   "title": "The BEST PS3 Recomp Yet! Killzone 2 Recomp Out NOW! 200+ FPS",
+   "url": "https://www.youtube.com/watch?v=HikJ2pMMSoQ",
+   "date": "2026-12-21T22:00:10.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica A new Killzone 2 recomp is out now! and its the best PS3 recomp of 2026! It does some magic that not even PS3 emulation with RPCS3 can handle...which shows that some games can even beat PS3 emulators! AnyPS5 has PS5 \"recomps\" covered...and we have a LOT of PS4 PC ports, but PS3 PC ports / PS3 recomps are just getting started! Check it",
+   "image": "https://i1.ytimg.com/vi/HikJ2pMMSoQ/hqdefault.jpg",
+   "text": "The BEST PS3 Recomp Yet! Killzone 2 Recomp Out NOW! 200+ FPS SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica A new Killzone 2 recomp is out now! and its the best PS3 recomp of 2026! It does some magic that not even PS3 emulation with RPCS3 can handle...which shows that some games can even beat PS3 emulators! AnyPS5 has PS5 \"recomps\" covered...and we have a LOT of PS4 PC ports, but PS3 PC ports / PS3 recomps are just getting started! Check it out here: https://github.com/dodoflump/K2XPC or you can find it on Quiver Launcher, Recomp Launcher or Decomp Buddy! Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica You can follow us at IG : ChicagoGameCollector , or join our Discord Server : https://discord.gg/qhsbXgK4M2",
+   "repos": [
+    "github:dodoflump/K2XPC"
+   ],
+   "firstSeen": "2026-12-22T02:14:00.846Z"
+  },
+  {
+   "title": "Why We’re Barely Using Our Steam Frames",
+   "url": "https://www.youtube.com/watch?v=ahVJ0qj9Dqg",
+   "date": "2026-12-21T20:00:35.000Z",
+   "source": "YouTube: Gamertag VR",
+   "outlet": "YouTube: Gamertag VR",
+   "summary": "Gamertag & Bradley VR Podcast — Episode 15 (2026 Finale) Why are our Steam Frames sitting on the desk more than we’d expect? On the final episode of 2026, Bradley and I dig into what’s actually pulling our attention elsewhere—from standalone VR mods and shifting habits to why we’re skeptical about reading too much into the Steam Hardware Survey numbers (including Bradley’s double-count theory). We",
+   "image": "https://i2.ytimg.com/vi/ahVJ0qj9Dqg/hqdefault.jpg",
+   "text": "Why We’re Barely Using Our Steam Frames Gamertag & Bradley VR Podcast — Episode 15 (2026 Finale) Why are our Steam Frames sitting on the desk more than we’d expect? On the final episode of 2026, Bradley and I dig into what’s actually pulling our attention elsewhere—from standalone VR mods and shifting habits to why we’re skeptical about reading too much into the Steam Hardware Survey numbers (including Bradley’s double-count theory). We also break down Bloomberg’s report on Apple scaling back Vision Pro availability across US stores, what that means for the platform’s future, and why Pico Space Pro—plus its 9,000-nit display claims and Evil Dead: Welcome Home timed exclusive—is suddenly one of the most interesting headsets to watch. Along the way, we get into VR glasses vs. hands-free input, Somnium Connect and Dreamport, age verification debates, and Bradley’s latest 3D-printing and mixed-reality hacks. ⭐️How To Support The Channel and my Content: ⭐️Become a YouTube channel member with exclusive benefits: https://www.youtube.com/channel/UCnrAvt4i_2WV3yEKWyEUMlg/join ⭐️Sign up as a Patron with exclusive benefits: https://www.patreon.com/c/GamertagVR ⭐️Save 10% on all Meta Quest Games by using code ‘GTVR’ at the checkout ⭐️Grab some prescription lenses for your VR headsets Vr Rock and save 10% using code 'GTVR' https://www.vr-rock.com/?ref=gamertagvr ⭐️GFuel Energy and using my code 'GTVR' to save 20% on all your purchases at checkout👉 https://gfuel.com #VR #SteamFrame #VRPod",
+   "repos": [],
+   "firstSeen": "2026-12-22T02:14:00.846Z"
+  },
+  {
+   "title": "100% FPGA Dreamcast, 4 x RodimusFVC Cores MiSTer Capcom ZN-2, Monster Maulers Analogue Pocket - 429",
+   "url": "https://www.youtube.com/watch?v=TnfwgJU7Kec",
+   "date": "2026-12-21T19:50:37.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Buy a Octopus TR Fightstick - currently $349 https://www.trfightstick.com/ USE CODE \"PixelCherryNinja\" for 10% OFF Site wide https://fightboxarcade.com/ EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Za",
+   "image": "https://i1.ytimg.com/vi/TnfwgJU7Kec/hqdefault.jpg",
+   "text": "100% FPGA Dreamcast, 4 x RodimusFVC Cores MiSTer Capcom ZN-2, Monster Maulers Analogue Pocket - 429 Buy a Octopus TR Fightstick - currently $349 https://www.trfightstick.com/ USE CODE \"PixelCherryNinja\" for 10% OFF Site wide https://fightboxarcade.com/ EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" (affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa Find all the sources here https://pixelcherryninja.blogspot.com/ Special thanks to channel Patreon's Silver Ninja's - John Gillotte, Matt Rogers, Meathax, RGM, SmoMo, VimDiesel Bronze Ninja's - Adrian Mackerill, Alessandro Gulli, Alexander Facchini, Anime0t4ku, Bjamiork, craigpow, Curt Dittmer, Ernie D, Fizzun Dirtnap, Juan Alvarez, Keith F. Kelly, Mando5, ncc1701p, Nicholas Robertson-Muir, Peter Davis, phillai, Rap, Rap, Scott Dowdle, Tamariel, theypsilon, ZXFace A special Thanks to all Channel Members I Really Really Like PCN! - RGM - Random Gaming Moments https://www.youtube.com/channel/UCIm6dft7oV92-zMCn4A6g2Q I Really Like PCN! - Aleem Tayyab, Alphanu1, Anime0t4ku, ArinoSeb, Bjamiork, CryptoCSguy, Giuliano Pedersoli, Iñaki Etxebarria, Michael O’Hara, RaudoKun, Silent253, Ter",
+   "repos": [],
+   "firstSeen": "2026-12-22T02:14:00.846Z"
+  },
+  {
+   "title": "LoRA Module? How about NoRA — MeshCore on the LibreSDR",
+   "url": "https://hackaday.com/2026/12/21/lora-module-how-about-nora-meshcore-on-the-libresdr/",
+   "date": "2026-12-21T19:30:26.000Z",
+   "source": "Hackaday",
+   "outlet": "Hackaday",
+   "summary": "Mesh networks are great, and LoRA is a great vehicle for them. Usually that means adding a dedicated LoRa radio to your project, but [KD2NFC] had other ideas, he's using …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/MeshCoreSDR-feat.png",
+   "text": "LoRA Module? How about NoRA — MeshCore on the LibreSDR Mesh networks are great, and LoRA is a great vehicle for them. Usually that means adding a dedicated LoRa radio to your project, but [KD2NFC] had other ideas, he's using LibreSDR hardware as a standard MeshCore node , no LoRA hardware in sight. The LibreSDR — which consists of a Zynq-7020 system-on-a-chip plus an AD9361 radio chip — is perhaps overkill for this application, in that the Zynq's FPGA cores don't seem to be needed. MeshCore's basic repeater software is running on the ARM cores as a module for the Tezuka SDR firmware by [F5OEO] . That firmware provides an easy way to control the MeshCore repeater, but [KD2NFC]'s fork of Tezuka has also been modified to replace its GSM-based frequency calibration with LTE, since GSM is a vanished dream in the USA where [KD2NFC] hangs his hat. Sure, for deploying at scale, you'd just grab a bag of LoRA modules. They're cheap as chips, after all. But this is Hackaday, and we love to see things done the hard way. [KD2NFC] and his buddy Claude put the whole thing up on GitHub for you to try out if you have a compatible software-defined radio. If you don't, the L2021 LoRA chip is an SDR , so you can totally go the other way.",
+   "repos": [
+    "github:F5OEO/tezuka_fw"
+   ],
+   "firstSeen": "2026-12-22T02:14:00.846Z"
+  },
+  {
    "title": "A New Unity VR Injector is here! (Uni2VR)",
    "url": "https://www.youtube.com/watch?v=1jkgDpOooIg",
    "date": "2026-12-21T16:04:40.000Z",
@@ -20176,20 +20254,6 @@
    "text": "Trapped On Xbox For Almost Two Decades, Mistwalker's 'Blue Dragon' Is Getting An Unofficial PC Port This Week - Time Extension Trapped On Xbox For Almost Two Decades, Mistwalker's 'Blue Dragon' Is Getting An Unofficial PC Port This Week Time Extension",
    "repos": [],
    "firstSeen": "2026-10-23T22:51:25.299Z"
-  },
-  {
-   "title": "Getting Colder: AC in VR Episode 3 - Valhalla",
-   "url": "https://www.youtube.com/watch?v=IQPP-Cy7arI",
-   "date": "2026-08-23T18:14:15.000Z",
-   "source": "YouTube: Under The VRadar",
-   "outlet": "YouTube: Under The VRadar",
-   "summary": "Link to Github: https://github.com/mutars/anvilengine2vr/releases/tag/v2.0.0.Public",
-   "image": "https://i2.ytimg.com/vi/IQPP-Cy7arI/hqdefault.jpg",
-   "text": "Getting Colder: AC in VR Episode 3 - Valhalla Link to Github: https://github.com/mutars/anvilengine2vr/releases/tag/v2.0.0.Public",
-   "repos": [
-    "github:mutars/anvilengine2vr"
-   ],
-   "firstSeen": "2026-10-25T15:36:27.479Z"
   }
  ]
 }
