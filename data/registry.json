@@ -98,6 +98,7 @@
   "adolini1715/concrete-jungle-pc": "2026-12-11T05:59:23.175Z",
   "adore11s/beyond-two-souls-vr-mod": "2026-10-25T15:36:27.479Z",
   "adore11s/fahrenheit-vr-mod": "2026-12-18T15:08:19.430Z",
+  "adore11s/god-of-war-ragnarok-vr-mod": "2026-12-22T11:50:53.078Z",
   "adore11s/god-of-war-vr-mod": "2026-10-25T15:36:27.479Z",
   "adore11s/heavy-rain-vr-mod": "2026-11-21T01:36:40.961Z",
   "adoregabriel2005/vib-ribbon-recomp": "2026-11-19T01:55:00.306Z",
@@ -3598,6 +3599,9 @@
   "mister-devel/arcade-timepilot84_mister": "2026-10-25T15:56:57.670Z",
   "mister-devel/arcade-timepilot_mister": "2026-10-25T15:56:57.670Z",
   "mister-devel/arcade-tnkiii_mister": "2026-10-25T15:56:57.670Z",
+  "mister-devel/arcade-toaplan1_mister": "2026-12-22T11:50:53.078Z",
+  "mister-devel/arcade-toaplan2_mister": "2026-12-22T11:50:53.078Z",
+  "mister-devel/arcade-toaplanv25_mister": "2026-12-22T11:50:53.078Z",
   "mister-devel/arcade-toobin_mister": "2026-10-25T15:56:57.670Z",
   "mister-devel/arcade-traverseusa_mister": "2026-10-25T15:56:57.670Z",
   "mister-devel/arcade-triothepunch_mister": "2026-10-25T15:56:57.670Z",
@@ -6621,6 +6625,35 @@
     "url": "https://www.youtube.com/watch?v=U1KlBs1n7IU",
     "source": "YouTube: NotAGameAddict",
     "date": "2026-12-18T13:00:29.000Z"
+   },
+   "autoFollow": true
+  },
+  "adore11s/god-of-war-ragnarok-vr-mod": {
+   "id": "adore11s/god-of-war-ragnarok-vr-mod",
+   "name": "God of War Ragnarok VR Mod",
+   "game": "God of War Ragnarok VR Mod",
+   "categories": [
+    "Other",
+    "VR Ports"
+   ],
+   "type": "port",
+   "tags": [
+    "VR"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "adore11s/God-of-War-Ragnarok-VR-Mod"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "God of War Ragnarök VR Performance / New VR Mod with 6DOF Motion Controls / Quest 3 + RTX 4080 Super",
+    "url": "https://www.youtube.com/watch?v=DEiZMYvUj5I",
+    "source": "YouTube: NotAGameAddict",
+    "date": "2026-12-22T11:00:39.000Z"
    },
    "autoFollow": true
   },
@@ -16465,7 +16498,7 @@
     "Other",
     "VR Ports"
    ],
-   "type": "port",
+   "type": "tool",
    "tags": [
     "VR"
    ],
@@ -16484,7 +16517,7 @@
     "source": "YouTube: NotAGameAddict",
     "date": "2026-12-02T20:38:29.000Z"
    },
-   "autoFollow": true
+   "autoFollow": false
   },
   "nebriv/vtolvr-tacviewlogger": {
    "id": "nebriv/vtolvr-tacviewlogger",
