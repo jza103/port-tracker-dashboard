@@ -31498,7 +31498,7 @@
   ]
  },
  "quiver": {
-  "updatedAt": "2026-12-22T11:50:53.078Z",
+  "updatedAt": "2026-12-22T19:28:47.348Z",
   "projects": [
    {
     "id": "thefixinhixon/splosionmanrecomp",
@@ -31573,7 +31573,7 @@
      "quiver:007-agent-under-fire-xbe-recomp"
     ],
     "name": "007: Agent Under Fire - XBE Recomp",
-    "game": "007: Agent Under Fire",
+    "game": "James Bond 007: Agent Under Fire",
     "categories": [
      "Xbox"
     ],
@@ -31637,7 +31637,7 @@
      "quiver:007-from-russia-with-love-007-from-russia-with-love-android"
     ],
     "name": "007: From Russia with Love (Android)",
-    "game": "007: From Russia with Love",
+    "game": "James Bond 007: From Russia with Love",
     "categories": [
      "Xbox"
     ],
@@ -31669,7 +31669,7 @@
      "quiver:007-from-russia-with-love-007frwl-xberecomp"
     ],
     "name": "007: From Russia with Love - XBE Recomp",
-    "game": "007: From Russia with Love",
+    "game": "James Bond 007: From Russia with Love",
     "categories": [
      "Xbox"
     ],
@@ -31701,7 +31701,7 @@
      "quiver:007-nightfire-007-nightfire-xbe-recomp"
     ],
     "name": "007: NightFire - XBE Recomp",
-    "game": "007: NightFire",
+    "game": "James Bond 007: Nightfire",
     "categories": [
      "Xbox"
     ],
@@ -31733,7 +31733,7 @@
      "quiver:007-nightfire-007nightfire-xberecomp"
     ],
     "name": "007: Nightfire - XBE Recomp",
-    "game": "007: NightFire",
+    "game": "James Bond 007: Nightfire",
     "categories": [
      "Xbox"
     ],
@@ -32049,7 +32049,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "RC6-testing",
+    "catalogVersion": "v1.11.9",
     "links": [
      {
       "label": "Quiver",
@@ -32843,7 +32843,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.27.0",
+    "catalogVersion": "v1.28.0",
     "links": [
      {
       "label": "Quiver",
@@ -33071,7 +33071,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.4.0-alpha",
+    "catalogVersion": "v0.5.0-alpha",
     "links": [
      {
       "label": "Quiver",
@@ -33114,6 +33114,38 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/604d1c13055fd1c64cc4-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "fredwurd/nightmareonelmstreetrecomp",
+    "aliases": [
+     "quiver:a-nightmare-on-elm-street-a-nightmare-on-elm-street-recompiled"
+    ],
+    "name": "A Nightmare on Elm Street Recompiled",
+    "game": "A Nightmare on Elm Street",
+    "categories": [
+     "NES"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "fredwurd/NightmareOnElmStreetRecomp"
+    },
+    "description": "A Nightmare on Elm Street Recompiled is a native PC port of A Nightmare on Elm Street for the NES with up to 4K resolution, 60 FPS, and a cheats menu.",
+    "developer": "fredwurd",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v1.0.2",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/a-nightmare-on-elm-street-a-nightmare-on-elm-street-recompiled"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/eee62b0e8fc5f46139ad-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -33338,7 +33370,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.2",
+    "catalogVersion": "v1.3",
     "links": [
      {
       "label": "Quiver",
@@ -34439,7 +34471,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.4.0",
+    "catalogVersion": "v0.4.2",
     "links": [
      {
       "label": "Quiver",
@@ -34623,7 +34655,7 @@
      "quiver:007-agent-under-fire-agent-under-fire-xbe-recomp"
     ],
     "name": "Agent Under Fire - XBE Recomp",
-    "game": "007: Agent Under Fire",
+    "game": "James Bond 007: Agent Under Fire",
     "categories": [
      "Xbox"
     ],
@@ -34670,7 +34702,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.5.23-alpha",
+    "catalogVersion": "v0.6.0-alpha",
     "links": [
      {
       "label": "Quiver",
@@ -35980,7 +36012,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.01",
+    "catalogVersion": "v1.02",
     "links": [
      {
       "label": "Quiver",
@@ -36447,7 +36479,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v3.5.4",
+    "catalogVersion": "v3.5.5",
     "links": [
      {
       "label": "Quiver",
@@ -36676,7 +36708,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "4.2.6-348-gf4f059147",
+    "catalogVersion": "4.2.6-364-gdf767401d",
     "links": [
      {
       "label": "Quiver",
@@ -39542,7 +39574,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.5.3",
+    "catalogVersion": "v1.5.3.1",
     "links": [
      {
       "label": "Quiver",
@@ -40888,7 +40920,7 @@
      "macOS",
      "Android"
     ],
-    "catalogVersion": "v2.0.1-port.16",
+    "catalogVersion": "v2.0.1-port.17",
     "links": [
      {
       "label": "Quiver",
@@ -41753,12 +41785,12 @@
     "categories": [
      "Other"
     ],
-    "type": "recompilation",
+    "type": "port",
     "repo": {
      "host": "github",
      "path": "SomeoneIsWorking/benefactor"
     },
-    "description": "Benefactor is a native PC and Android port of the 1994 Commodore Amiga game Benefactor.",
+    "description": "Play the 1994 Amiga puzzle platformer Benefactor on PC and Android with widescreen, save states and rewind. Bring your own disk images.",
     "developer": "SomeoneIsWorking",
     "targets": [
      "Android",
@@ -41766,7 +41798,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.5.3",
+    "catalogVersion": "v0.6.6",
     "links": [
      {
       "label": "Quiver",
@@ -43436,7 +43468,7 @@
      "Android",
      "Windows"
     ],
-    "catalogVersion": "android-2.4.2-diag253",
+    "catalogVersion": "android-2.5.1",
     "links": [
      {
       "label": "Quiver",
@@ -43858,7 +43890,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.9.7-14",
+    "catalogVersion": "v0.9.7-15",
     "links": [
      {
       "label": "Quiver",
@@ -44780,7 +44812,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.8.2-beta",
+    "catalogVersion": "v0.9.0-beta",
     "links": [
      {
       "label": "Quiver",
@@ -48257,7 +48289,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "cdda-experimental-2026-12-22-0755",
+    "catalogVersion": "cdda-experimental-2026-12-22-1738",
     "links": [
      {
       "label": "Quiver",
@@ -52073,7 +52105,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "test-2026-12-19-windows",
+    "catalogVersion": "test-2026-12-22-windows",
     "links": [
      {
       "label": "Quiver",
@@ -52394,17 +52426,17 @@
     "aliases": [
      "quiver:crash-bash-crash-bash-psxport"
     ],
-    "name": "Crash Bash (psxport)",
+    "name": "Crash Bash Revamped",
     "game": "Crash Bash",
     "categories": [
      "PlayStation"
     ],
-    "type": "recompilation",
+    "type": "port",
     "repo": {
      "host": "github",
      "path": "SomeoneIsWorking/psx-crash-bash"
     },
-    "description": "Crash Bash (psxport) is a native/interpreter hybrid port of Crash Bash for Windows, macOS, and Linux that supports higher resolutions and frame rates.",
+    "description": "Play Crash Bash on PC with widescreen, higher resolution and 60 fps. Bring your own PlayStation disc.",
     "developer": "SomeoneIsWorking",
     "targets": [
      "Windows",
@@ -52676,40 +52708,6 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/d95e61b7d6a044353ff7-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
-    "id": "someoneisworking/psx-crash-team-racing",
-    "aliases": [
-     "quiver:crash-team-racing-crash-team-racing-revamped"
-    ],
-    "name": "Crash Team Racing Revamped",
-    "game": "Crash Team Racing",
-    "categories": [
-     "PlayStation"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "SomeoneIsWorking/psx-crash-team-racing"
-    },
-    "description": "Crash Team Racing Revamped is a native PC port of Crash Team Racing for Windows, macOS, and Linux with native rendering and widescreen support.",
-    "developer": "SomeoneIsWorking",
-    "targets": [
-     "Windows",
-     "Linux",
-     "macOS"
-    ],
-    "catalogVersion": "v0.2.1",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/crash-team-racing-crash-team-racing-revamped"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/4dfa8414062fe177a601-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -54188,6 +54186,40 @@
     ]
    },
    {
+    "id": "someoneisworking/psx-crash-team-racing",
+    "aliases": [
+     "quiver:crash-team-racing-crash-team-racing-revamped"
+    ],
+    "name": "CTR: Crash Team Racing Revamped",
+    "game": "Crash Team Racing",
+    "categories": [
+     "PlayStation"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "SomeoneIsWorking/psx-crash-team-racing"
+    },
+    "description": "Play CTR: Crash Team Racing on PC with widescreen, higher resolution and 60 fps. Work in progress. Bring your own PlayStation disc.",
+    "developer": "SomeoneIsWorking",
+    "targets": [
+     "Windows",
+     "Linux",
+     "macOS"
+    ],
+    "catalogVersion": "v0.2.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/crash-team-racing-crash-team-racing-revamped"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/4dfa8414062fe177a601-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "official-kryo-to/ctw-native",
     "aliases": [
      "quiver:grand-theft-auto-chinatown-wars-ctw-native"
@@ -54704,7 +54736,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.13.0",
+    "catalogVersion": "v1.14.0",
     "links": [
      {
       "label": "Quiver",
@@ -56188,6 +56220,38 @@
     ]
    },
    {
+    "id": "devbummer/deadblockrecomp",
+    "aliases": [
+     "quiver:dead-block-dead-block-recompiled"
+    ],
+    "name": "Dead Block Recompiled",
+    "game": "Dead Block",
+    "categories": [
+     "Xbox 360"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "DevBummer/DeadBlockRecomp"
+    },
+    "description": "Dead Block Recompiled is a native Windows PC port of Dead Block created via static recompilation with 60 FPS support and built-in online co-op.",
+    "developer": "DevBummer",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v1.0.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/dead-block-dead-block-recompiled"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/04da2408c5d623777f9c-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "overkilllabs3/dc-ps5",
     "aliases": [
      "quiver:dead-cells-dead-cells-ps5-native"
@@ -57030,7 +57094,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.49.1",
+    "catalogVersion": "v0.49.2",
     "links": [
      {
       "label": "Quiver",
@@ -58306,7 +58370,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.2.9",
+    "catalogVersion": "v0.2.10",
     "links": [
      {
       "label": "Quiver",
@@ -58837,6 +58901,39 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/df544a7fb6c872fef941-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "retro-gaming-tools/dwn-rust",
+    "aliases": [
+     "quiver:discworld-noir-discworld-noir-rust-port"
+    ],
+    "name": "Discworld Noir - Rust Port",
+    "game": "Discworld Noir",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "retro-gaming-tools/dwn-rust"
+    },
+    "description": "Discworld Noir - Rust Port is a native Windows and Linux port of Discworld Noir that offers controller support and an easy installation process.",
+    "developer": "retro-gaming-tools",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.5-beta",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/discworld-noir-discworld-noir-rust-port"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/deb4e52c1593ff69f8a9-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -59556,7 +59653,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.7.6",
+    "catalogVersion": "v0.8.0",
     "links": [
      {
       "label": "Quiver",
@@ -62206,7 +62303,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.1.101",
+    "catalogVersion": "v0.1.103",
     "links": [
      {
       "label": "Quiver",
@@ -62555,7 +62652,7 @@
     "aliases": [
      "quiver:race-driver-grid-drig-race-driver"
     ],
-    "name": "drig-race-driver",
+    "name": "DRIG — Race Driver: GRID",
     "game": "Race Driver: GRID",
     "categories": [
      "PC"
@@ -62801,7 +62898,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.4",
+    "catalogVersion": "v0.5",
     "links": [
      {
       "label": "Quiver",
@@ -63165,7 +63262,7 @@
      "Linux",
      "Android"
     ],
-    "catalogVersion": "staging-0a48cd8dc3f3bedb8f53abe40d3f23a0d6a876ea-cf621f9b22e5",
+    "catalogVersion": "staging-f6c208dfb5e5c15f7201497d12dc43039a12cf5e-e1e1a45c2542",
     "links": [
      {
       "label": "Quiver",
@@ -63233,7 +63330,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "bleeding-edge-b39fd538a",
+    "catalogVersion": "bleeding-edge-e35102471",
     "links": [
      {
       "label": "Quiver",
@@ -63568,6 +63665,38 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/9b391d05429a91ab1960-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "rentedrubbery/dw1godot",
+    "aliases": [
+     "quiver:discworld-dw1godot"
+    ],
+    "name": "DW1Godot",
+    "game": "Discworld",
+    "categories": [
+     "PC"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "RentedRubbery/DW1Godot"
+    },
+    "description": "DW1Godot is a re-implementation of the Discworld point-and-click adventure game in the Godot engine with an autosave feature.",
+    "developer": "RentedRubbery",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v1.1.5-linux",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/discworld-dw1godot"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/83d39d939f988dd527b5-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -64590,7 +64719,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.14.7",
+    "catalogVersion": "v0.16.15",
     "links": [
      {
       "label": "Quiver",
@@ -65361,7 +65490,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.1.0-rc4",
+    "catalogVersion": "v0.1.0-rc5",
     "links": [
      {
       "label": "Quiver",
@@ -66384,7 +66513,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.3.6",
+    "catalogVersion": "v0.3.7",
     "links": [
      {
       "label": "Quiver",
@@ -67138,7 +67267,7 @@
      "Android",
      "Windows"
     ],
-    "catalogVersion": "snapshot-v1.13.1.20261221",
+    "catalogVersion": "snapshot-v1.13.1.20261222",
     "links": [
      {
       "label": "Quiver",
@@ -68667,7 +68796,7 @@
     "targets": [
      "Linux"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -69022,7 +69151,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v2.0.71",
+    "catalogVersion": "v2.0.72",
     "links": [
      {
       "label": "Quiver",
@@ -70929,7 +71058,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.15.1",
+    "catalogVersion": "v0.15.2",
     "links": [
      {
       "label": "Quiver",
@@ -71091,7 +71220,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.4",
+    "catalogVersion": "v0.5",
     "links": [
      {
       "label": "Quiver",
@@ -73346,7 +73475,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "V1.0.2",
+    "catalogVersion": "V1.0.3",
     "links": [
      {
       "label": "Quiver",
@@ -73508,7 +73637,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.0.1-beta",
+    "catalogVersion": "v1.1.0-beta",
     "links": [
      {
       "label": "Quiver",
@@ -75997,6 +76126,39 @@
     ]
    },
    {
+    "id": "almost-drowned-rat/god-of-war-recompiled",
+    "aliases": [
+     "quiver:god-of-war-god-of-war-recompiled"
+    ],
+    "name": "God of War Recompiled",
+    "game": "God of War",
+    "categories": [
+     "PlayStation 2"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "almost-drowned-rat/God-of-War-Recompiled"
+    },
+    "description": "God of War Recompiled is a native PC port of God of War for PlayStation 2 with higher resolutions, widescreen support, and a 120 Hz mode.",
+    "developer": "almost-drowned-rat",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.4.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/god-of-war-god-of-war-recompiled"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/b13aa1e25c1b06307e45-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "otavix010/gow-betrayal-pc",
     "aliases": [
      "quiver:god-of-war-betrayal-god-of-war-betrayal-pc-port"
@@ -77298,7 +77460,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6",
+    "catalogVersion": "v1.24",
     "links": [
      {
       "label": "Quiver",
@@ -77527,7 +77689,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.9.8-beta",
+    "catalogVersion": "v0.9.9-beta",
     "links": [
      {
       "label": "Quiver",
@@ -78577,7 +78739,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "test-build-43",
+    "catalogVersion": "test-build-47",
     "links": [
      {
       "label": "Quiver",
@@ -79770,7 +79932,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.0-rc13",
+    "catalogVersion": "v1.0.0-rc13.1",
     "links": [
      {
       "label": "Quiver",
@@ -80488,7 +80650,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.13.0",
+    "catalogVersion": "v0.14.0",
     "links": [
      {
       "label": "Quiver",
@@ -81245,7 +81407,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.9.82",
+    "catalogVersion": "v0.9.83",
     "links": [
      {
       "label": "Quiver",
@@ -82162,7 +82324,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.1.14",
+    "catalogVersion": "v1.1.15",
     "links": [
      {
       "label": "Quiver",
@@ -82226,7 +82388,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.25",
+    "catalogVersion": "v1.0.26",
     "links": [
      {
       "label": "Quiver",
@@ -82292,7 +82454,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.3.41",
+    "catalogVersion": "v1.3.42",
     "links": [
      {
       "label": "Quiver",
@@ -83516,7 +83678,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.14.5",
+    "catalogVersion": "v0.14.6",
     "links": [
      {
       "label": "Quiver",
@@ -83583,7 +83745,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "experimental-xp-support-2",
+    "catalogVersion": "experimental-xp-support-3",
     "links": [
      {
       "label": "Quiver",
@@ -84171,7 +84333,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.10.2",
+    "catalogVersion": "v0.11.0",
     "links": [
      {
       "label": "Quiver",
@@ -84235,7 +84397,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.3.8.2",
+    "catalogVersion": "v0.3.8.3",
     "links": [
      {
       "label": "Quiver",
@@ -87002,6 +87164,38 @@
     ]
    },
    {
+    "id": "dodoflump/k2xpc",
+    "aliases": [
+     "quiver:killzone-2-k2xpc"
+    ],
+    "name": "K2XPC",
+    "game": "Killzone 2",
+    "categories": [
+     "PlayStation 3"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "dodoflump/K2XPC"
+    },
+    "description": "K2XPC is a native Windows port of Killzone 2 that runs the game's original code on PC with a Vulkan renderer and supports both European and US versions.",
+    "developer": "Se Deorca Fæder",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v1.0.6",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/killzone-2-k2xpc"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/b2dc95a9e40861ca7ed5-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "zalgon-entertainment/kairos",
     "aliases": [
      "quiver:the-legend-of-zelda-ocarina-of-time-kairos"
@@ -87053,7 +87247,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.4.0",
+    "catalogVersion": "v0.6.0",
     "links": [
      {
       "label": "Quiver",
@@ -87608,7 +87802,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "android-0.1.5-beta15",
+    "catalogVersion": "android-0.1.5-beta16",
     "links": [
      {
       "label": "Quiver",
@@ -90049,7 +90243,7 @@
       "url": "https://quiverlauncher.com/apps/littlebigplanet-3-lbppc"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/3e470b2f51840a3fb35e0e2da4b797a1.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/b499b8dbcbfed879a452-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -90727,7 +90921,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.4.6",
+    "catalogVersion": "v0.4.7",
     "links": [
      {
       "label": "Quiver",
@@ -90735,40 +90929,6 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/d97c4cf9a4eb985e14bb-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
-    "id": "someoneisworking/lf2-port",
-    "aliases": [
-     "quiver:little-fighter-2-lf2-port"
-    ],
-    "name": "LF2 Port",
-    "game": "Little Fighter 2",
-    "categories": [
-     "PC"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "SomeoneIsWorking/lf2-port"
-    },
-    "description": "lf2-port is a native port of Little Fighter 2 to Linux, macOS, and Android with widescreen support and high-resolution rendering.",
-    "developer": "SomeoneIsWorking",
-    "targets": [
-     "Linux",
-     "Android",
-     "macOS"
-    ],
-    "catalogVersion": "v0.2.1",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/little-fighter-2-lf2-port"
-     }
-    ],
-    "image": "https://cdn2.steamgriddb.com/grid/299c1ce5827da0ec92685656f2ab0f83.png",
     "sources": [
      "quiver"
     ]
@@ -91287,7 +91447,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.2",
+    "catalogVersion": "v0.1.3",
     "links": [
      {
       "label": "Quiver",
@@ -91660,6 +91820,73 @@
     ]
    },
    {
+    "id": "someoneisworking/lf2-port",
+    "aliases": [
+     "quiver:little-fighter-2-lf2-port"
+    ],
+    "name": "Little Fighter 2",
+    "game": "Little Fighter 2",
+    "categories": [
+     "PC"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "SomeoneIsWorking/lf2-port"
+    },
+    "description": "Play Little Fighter 2 v2.0a on Linux, macOS and Android with widescreen, controllers, touch controls, lighting and online play. Bring your own game files.",
+    "developer": "SomeoneIsWorking",
+    "targets": [
+     "Linux",
+     "Android",
+     "macOS"
+    ],
+    "catalogVersion": "v0.4.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/little-fighter-2-lf2-port"
+     }
+    ],
+    "image": "https://cdn2.steamgriddb.com/grid/299c1ce5827da0ec92685656f2ab0f83.png",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "mrpinguimbr/littlebigplanethub",
+    "aliases": [
+     "quiver:littlebigplanet-littlebigplanethub"
+    ],
+    "name": "LittleBigPlanetHub",
+    "game": "LittleBigPlanet",
+    "categories": [
+     "PlayStation 3"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "MrPinguimBr/LittleBigPlanetHub"
+    },
+    "description": "LittleBigPlanetHub is a native PC port of LittleBigPlanet 1 for Windows and Linux that allows playing community levels from archive.org.",
+    "developer": "MrPinguimBr",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.2.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/littlebigplanet-littlebigplanethub"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/1c1b87540dee6a44d564-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "meandmydawgcoco-collab/littlebigrecomp",
     "aliases": [
      "quiver:littlebigplanet-littlebigrecomp"
@@ -91686,7 +91913,7 @@
       "url": "https://quiverlauncher.com/apps/littlebigplanet-littlebigrecomp"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/bf2c9d24d8af645358d4849e79ddd0c3.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/1c1b87540dee6a44d564-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -92045,6 +92272,39 @@
      }
     ],
     "image": "https://cdn2.steamgriddb.com/grid/87ea68f0c4ace817f2c415c79b397131.png",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "akaboshi2234/london-seirei-tanteidan-recompiled",
+    "aliases": [
+     "quiver:london-seirei-tanteidan-london-seirei-tanteidan-recompiled"
+    ],
+    "name": "London Seirei Tanteidan Recompiled",
+    "game": "London Seirei Tanteidan",
+    "categories": [
+     "PlayStation"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "akaboshi2234/London-Seirei-Tanteidan-Recompiled"
+    },
+    "description": "London Seirei Tanteidan Recompiled is a native PC port of the PlayStation game London Seirei Tanteidan with rewind and fast-forward features.",
+    "developer": "akaboshi2234",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.5",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/london-seirei-tanteidan-london-seirei-tanteidan-recompiled"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/0aa371b7f9be0ac370f8-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -94550,7 +94810,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.9.12",
+    "catalogVersion": "v0.9.13",
     "links": [
      {
       "label": "Quiver",
@@ -94682,7 +94942,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.123",
+    "catalogVersion": "v0.2.124",
     "links": [
      {
       "label": "Quiver",
@@ -94749,7 +95009,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.105",
+    "catalogVersion": "v0.2.106",
     "links": [
      {
       "label": "Quiver",
@@ -94847,7 +95107,7 @@
     "targets": [
      "Linux"
     ],
-    "catalogVersion": "v0.4.1",
+    "catalogVersion": "v0.4.2",
     "links": [
      {
       "label": "Quiver",
@@ -97093,17 +97353,17 @@
     "aliases": [
      "quiver:mega-man-x4-mega-man-x4-a-pc-native-enhancement-port"
     ],
-    "name": "Mega Man X4 — a PC-native enhancement port",
+    "name": "Mega Man X4 Revamped",
     "game": "Mega Man X4",
     "categories": [
      "PlayStation"
     ],
-    "type": "reimplementation",
+    "type": "port",
     "repo": {
      "host": "github",
      "path": "SomeoneIsWorking/psx-mega-man-x4"
     },
-    "description": "Mega Man X4 is a PC-native enhancement port of Mega Man X4 for Windows, macOS, and Linux that offers widescreen support and drop-in co-op.",
+    "description": "Play Mega Man X4 on PC with widescreen, drop-in two-player co-op, autosave and skippable dialogue. Bring your own PlayStation disc.",
     "developer": "SomeoneIsWorking",
     "targets": [
      "Windows",
@@ -97507,7 +97767,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.44.1",
+    "catalogVersion": "v0.45.0",
     "links": [
      {
       "label": "Quiver",
@@ -97603,7 +97863,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.1.5",
+    "catalogVersion": "v1.1.7",
     "links": [
      {
       "label": "Quiver",
@@ -99110,7 +99370,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v1.0.139",
+    "catalogVersion": "v1.0.140",
     "links": [
      {
       "label": "Quiver",
@@ -99340,7 +99600,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v3.5.0",
+    "catalogVersion": "v3.6.0",
     "links": [
      {
       "label": "Quiver",
@@ -100030,7 +100290,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "launcher-v0.30.2",
+    "catalogVersion": "launcher-v0.31.0",
     "links": [
      {
       "label": "Quiver",
@@ -100200,6 +100460,40 @@
      }
     ],
     "image": "https://cdn2.steamgriddb.com/grid/c22ad3828656e72b71489a0e3b20df58.png",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "cameronstorer/mkdsrust",
+    "aliases": [
+     "quiver:mario-kart-ds-mkdsrust"
+    ],
+    "name": "MKDSrust",
+    "game": "Mario Kart DS",
+    "categories": [
+     "Nintendo DS"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "CameronStorer/MKDSrust"
+    },
+    "description": "MKDSrust is a native PC port of Mario Kart DS for Windows and Linux that supports widescreen and online play.",
+    "developer": "Cameron Storer",
+    "targets": [
+     "Linux",
+     "Windows",
+     "macOS"
+    ],
+    "catalogVersion": "v2.6.10",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/mario-kart-ds-mkdsrust"
+     }
+    ],
+    "image": "https://cdn2.steamgriddb.com/grid/ddedf026e60186eeaf0f364adeef16ed.png",
     "sources": [
      "quiver"
     ]
@@ -100713,7 +101007,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.2.0",
+    "catalogVersion": "v0.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -101540,7 +101834,7 @@
       "url": "https://quiverlauncher.com/apps/need-for-speed-most-wanted-mostwanted-android"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/eb5635c2c741048e40b0c7888d30f487.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/fb9d96da73661efdfd73-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -101572,7 +101866,7 @@
       "url": "https://quiverlauncher.com/apps/need-for-speed-most-wanted-mostwanted-android-2"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/eb5635c2c741048e40b0c7888d30f487.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/fb9d96da73661efdfd73-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -104286,7 +104580,7 @@
       "url": "https://quiverlauncher.com/apps/need-for-speed-most-wanted-need-for-speed-most-wanted-mac"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/eb5635c2c741048e40b0c7888d30f487.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/fb9d96da73661efdfd73-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -105325,7 +105619,7 @@
       "url": "https://quiverlauncher.com/apps/need-for-speed-most-wanted-nfs-most-wanted-for-apple-silicon"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/eb5635c2c741048e40b0c7888d30f487.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/fb9d96da73661efdfd73-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -105651,6 +105945,38 @@
     ]
    },
    {
+    "id": "buyukcaglar/nfs4",
+    "aliases": [
+     "quiver:need-for-speed-high-stakes-nfs4-need-for-speed-high-stakes-native-port"
+    ],
+    "name": "NFS4: Need for Speed: High Stakes native port",
+    "game": "Need for Speed: High Stakes",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "Buyukcaglar/nfs4"
+    },
+    "description": "NFS4: Need for Speed: High Stakes native port is a PC port of Need for Speed: High Stakes for Windows, PlayStation 3 and PS Vita with native screen sizes and controller support.",
+    "developer": "Onur BUYUKCAGLAR",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v1.0.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/need-for-speed-high-stakes-nfs4-need-for-speed-high-stakes-native-port"
+     }
+    ],
+    "image": "https://cdn2.steamgriddb.com/grid/8deb7b8b64783451a39b7517ea12dc5c.png",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "trishatiqui1224-ai/nfsc_ios",
     "aliases": [
      "quiver:need-for-speed-carbon-nfsc-ios"
@@ -105707,6 +106033,38 @@
      {
       "label": "Quiver",
       "url": "https://quiverlauncher.com/apps/need-for-speed-hot-pursuit-2-nfshp2-macos"
+     }
+    ],
+    "image": "https://cdn2.steamgriddb.com/grid/cd1e3c396557670d10f21d21ac3b4628.png",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "buyukcaglar/nfshp",
+    "aliases": [
+     "quiver:need-for-speed-hot-pursuit-2-nfshp2-native-port"
+    ],
+    "name": "NFSHP2 native port",
+    "game": "Need for Speed: Hot Pursuit 2",
+    "categories": [
+     "PlayStation 2"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "Buyukcaglar/nfshp"
+    },
+    "description": "NFSHP2 native port is a PC port of Need for Speed: Hot Pursuit 2 that supports network play between PCs and PS3s.",
+    "developer": "Onur BUYUKCAGLAR",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v1.0.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/need-for-speed-hot-pursuit-2-nfshp2-native-port"
      }
     ],
     "image": "https://cdn2.steamgriddb.com/grid/cd1e3c396557670d10f21d21ac3b4628.png",
@@ -105872,7 +106230,7 @@
       "url": "https://quiverlauncher.com/apps/need-for-speed-most-wanted-nfsmw-android-evolved"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/eb5635c2c741048e40b0c7888d30f487.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/fb9d96da73661efdfd73-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -105904,7 +106262,7 @@
       "url": "https://quiverlauncher.com/apps/need-for-speed-most-wanted-nfsmw-recompiled"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/eb5635c2c741048e40b0c7888d30f487.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/fb9d96da73661efdfd73-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -105936,7 +106294,7 @@
       "url": "https://quiverlauncher.com/apps/need-for-speed-most-wanted-black-edition-nfsmw-linux"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/eb5635c2c741048e40b0c7888d30f487.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/fb9d96da73661efdfd73-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -105970,6 +106328,38 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/972765ee247a39188fcb-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "buyukcaglar/nfspu",
+    "aliases": [
+     "quiver:need-for-speed-porsche-unleashed-nfspu"
+    ],
+    "name": "NFSPU",
+    "game": "Need for Speed: Porsche Unleashed",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "Buyukcaglar/nfspu"
+    },
+    "description": "NFSPU is a native port of Need for Speed: Porsche Unleashed for Windows, PlayStation 3 and PS Vita with widescreen support and network play.",
+    "developer": "Buyukcaglar",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v1.0.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/need-for-speed-porsche-unleashed-nfspu"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/cf81a31f9fb7c6d44f2b-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -106561,7 +106951,7 @@
      "quiver:james-bond-007-nightfire-nightfire-open"
     ],
     "name": "Nightfire Open",
-    "game": "007: NightFire",
+    "game": "James Bond 007: Nightfire",
     "categories": [
      "PC"
     ],
@@ -106594,7 +106984,7 @@
      "quiver:007-nightfire-nightfire-rust"
     ],
     "name": "Nightfire Rust",
-    "game": "007: NightFire",
+    "game": "James Bond 007: Nightfire",
     "categories": [
      "PlayStation 2"
     ],
@@ -106626,7 +107016,7 @@
      "quiver:007-nightfire-nightfire-native-pc-port"
     ],
     "name": "Nightfire — native PC port",
-    "game": "007: NightFire",
+    "game": "James Bond 007: Nightfire",
     "categories": [
      "PlayStation 2"
     ],
@@ -106903,7 +107293,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.9.13",
+    "catalogVersion": "v0.9.14",
     "links": [
      {
       "label": "Quiver",
@@ -107068,7 +107458,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.0",
+    "catalogVersion": "v0.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -107076,6 +107466,42 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/47b62d4b66b1016a93fb-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "somefosterkid/nitro-native",
+    "aliases": [
+     "quiver:pokemon-ds-nitro-native"
+    ],
+    "name": "Nitro-Native",
+    "game": "Pokemon Black",
+    "categories": [
+     "Nintendo DS"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "somefosterkid/Nitro-Native"
+    },
+    "description": "Nitro-Native is a decompilation and native port of Pokémon Black, White, Black 2, White 2, Platinum, HeartGold, SoulSilver, Diamond, and Pearl for Windows, Linux, macOS, iOS, and Android.",
+    "developer": "somefosterkid",
+    "targets": [
+     "Android",
+     "iOS",
+     "Linux",
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "v0.2.9",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/pokemon-ds-nitro-native"
+     }
+    ],
+    "image": "https://cdn2.steamgriddb.com/grid/ffc17abc10cc11876b62b2f161d83306.png",
     "sources": [
      "quiver"
     ]
@@ -108785,11 +109211,7 @@
     },
     "description": "OMF-2097-Remastered is a port of One Must Fall 2097 for Windows, macOS, and Linux, featuring HD graphics and modding tools.",
     "developer": "Jared-woodruff",
-    "targets": [
-     "Linux",
-     "macOS",
-     "Windows"
-    ],
+    "targets": [],
     "catalogVersion": "v0.4.8",
     "links": [
      {
@@ -109218,7 +109640,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.9.8",
+    "catalogVersion": "v0.9.9",
     "links": [
      {
       "label": "Quiver",
@@ -109288,7 +109710,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.1.1",
+    "catalogVersion": "v1.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -109977,7 +110399,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.3",
+    "catalogVersion": "v0.1.4",
     "links": [
      {
       "label": "Quiver",
@@ -110077,7 +110499,7 @@
      "Android",
      "iOS"
     ],
-    "catalogVersion": "v1.2.5",
+    "catalogVersion": "v1.2.6",
     "links": [
      {
       "label": "Quiver",
@@ -110611,7 +111033,7 @@
      "Linux",
      "Android"
     ],
-    "catalogVersion": "build-642",
+    "catalogVersion": "build-644",
     "links": [
      {
       "label": "Quiver",
@@ -110947,7 +111369,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.0.7",
+    "catalogVersion": "v0.0.8-test1",
     "links": [
      {
       "label": "Quiver",
@@ -112289,7 +112711,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.9.11",
+    "catalogVersion": "v0.9.14",
     "links": [
      {
       "label": "Quiver",
@@ -112322,7 +112744,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.2.6",
+    "catalogVersion": "media",
     "links": [
      {
       "label": "Quiver",
@@ -112355,7 +112777,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.1.3",
+    "catalogVersion": "v1.1.4",
     "links": [
      {
       "label": "Quiver",
@@ -112488,7 +112910,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.0-preview.2",
+    "catalogVersion": "v0.1.0-preview.3",
     "links": [
      {
       "label": "Quiver",
@@ -113665,7 +114087,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.9.25",
+    "catalogVersion": "v0.9.26",
     "links": [
      {
       "label": "Quiver",
@@ -113797,7 +114219,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "test-os-opt.1",
+    "catalogVersion": "test-os-opt.2",
     "links": [
      {
       "label": "Quiver",
@@ -114635,7 +115057,7 @@
     "targets": [
      "Linux"
     ],
-    "catalogVersion": "v0.84.0",
+    "catalogVersion": "v0.84.1",
     "links": [
      {
       "label": "Quiver",
@@ -114735,7 +115157,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.4.58",
+    "catalogVersion": "v0.4.59",
     "links": [
      {
       "label": "Quiver",
@@ -115497,7 +115919,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.14.0",
+    "catalogVersion": "v0.15.0",
     "links": [
      {
       "label": "Quiver",
@@ -115924,7 +116346,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.9.0-beta",
+    "catalogVersion": "v0.9.2-beta",
     "links": [
      {
       "label": "Quiver",
@@ -117528,7 +117950,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v2.9.254",
+    "catalogVersion": "v2.9.258",
     "links": [
      {
       "label": "Quiver",
@@ -117632,7 +118054,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.4.0",
+    "catalogVersion": "v0.4.2",
     "links": [
      {
       "label": "Quiver",
@@ -119235,7 +119657,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.1.6",
+    "catalogVersion": "v1.1.7",
     "links": [
      {
       "label": "Quiver",
@@ -120355,7 +120777,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.9.9-beta.3",
+    "catalogVersion": "v0.9.9-beta.4",
     "links": [
      {
       "label": "Quiver",
@@ -121748,7 +122170,7 @@
      "Android",
      "Windows"
     ],
-    "catalogVersion": "v0.2.1",
+    "catalogVersion": "v0.2.8",
     "links": [
      {
       "label": "Quiver",
@@ -121848,7 +122270,7 @@
      "iOS",
      "Windows"
     ],
-    "catalogVersion": "v2.0.1",
+    "catalogVersion": "v2.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -123710,7 +124132,7 @@
      "Linux",
      "Android"
     ],
-    "catalogVersion": "v0.9.6",
+    "catalogVersion": "v1.0.0",
     "links": [
      {
       "label": "Quiver",
@@ -124266,7 +124688,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "0.4.1",
+    "catalogVersion": "0.4.2",
     "links": [
      {
       "label": "Quiver",
@@ -124496,7 +124918,7 @@
     "targets": [
      "iOS"
     ],
-    "catalogVersion": "0.1.3",
+    "catalogVersion": "0.1.5",
     "links": [
      {
       "label": "Quiver",
@@ -124866,40 +125288,6 @@
      }
     ],
     "image": "https://cdn2.steamgriddb.com/grid/2444e94c5ec2ca7d7653afc9d7fd21e4.png",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
-    "id": "someoneisworking/psx-vagrant-story",
-    "aliases": [
-     "quiver:vagrant-story-psx-vagrant-story"
-    ],
-    "name": "psx-vagrant-story",
-    "game": "Vagrant Story",
-    "categories": [
-     "PlayStation"
-    ],
-    "type": "reimplementation",
-    "repo": {
-     "host": "github",
-     "path": "SomeoneIsWorking/psx-vagrant-story"
-    },
-    "description": "psx-vagrant-story is a native/interpreter hybrid port of Vagrant Story for PlayStation that supports widescreen.",
-    "developer": "SomeoneIsWorking",
-    "targets": [
-     "Windows",
-     "Linux",
-     "macOS"
-    ],
-    "catalogVersion": "v0.2.1",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/vagrant-story-psx-vagrant-story"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/1d5f764aad0132c2af43-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -125688,7 +126076,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.4",
+    "catalogVersion": "v0.1.5",
     "links": [
      {
       "label": "Quiver",
@@ -125918,7 +126306,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.1.0",
+    "catalogVersion": "v1.1.1",
     "links": [
      {
       "label": "Quiver",
@@ -125951,7 +126339,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.1.0",
+    "catalogVersion": "v1.1.1",
     "links": [
      {
       "label": "Quiver",
@@ -126117,7 +126505,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v0.1.16",
+    "catalogVersion": "v0.1.17",
     "links": [
      {
       "label": "Quiver",
@@ -127629,6 +128017,38 @@
     ]
    },
    {
+    "id": "giannigr/raytogether-launcher",
+    "aliases": [
+     "quiver:rayman-2-raytogether-launcher"
+    ],
+    "name": "RayTogether Launcher",
+    "game": "Rayman 2: The Great Escape",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "GianniGr/RayTogether-Launcher"
+    },
+    "description": "RayTogether Launcher is a Windows launcher for Rayman 2 co-op using GOG game data.",
+    "developer": "GianniGr",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v0.1.5",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/rayman-2-raytogether-launcher"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/ef1dc46fbf71847f8944-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "indicozy/razdor",
     "aliases": [
      "quiver:discord-times-razdor"
@@ -127652,7 +128072,7 @@
      "iOS",
      "Linux"
     ],
-    "catalogVersion": "v1.7.4",
+    "catalogVersion": "v1.7.5",
     "links": [
      {
       "label": "Quiver",
@@ -128235,7 +128655,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.3.3",
+    "catalogVersion": "v0.3.4",
     "links": [
      {
       "label": "Quiver",
@@ -128299,7 +128719,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2-rc3",
     "links": [
      {
       "label": "Quiver",
@@ -128886,7 +129306,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.1.0",
+    "catalogVersion": "v1.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -128985,7 +129405,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.2.10",
+    "catalogVersion": "test-pr270-a4dc2d87037b",
     "links": [
      {
       "label": "Quiver",
@@ -130247,7 +130667,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.9.0",
+    "catalogVersion": "v0.10.0",
     "links": [
      {
       "label": "Quiver",
@@ -130675,7 +131095,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.1-experimental.1",
+    "catalogVersion": "v0.1.2",
     "links": [
      {
       "label": "Quiver",
@@ -132032,7 +132452,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.2.20",
+    "catalogVersion": "v0.2.21",
     "links": [
      {
       "label": "Quiver",
@@ -132655,7 +133075,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.33.16",
+    "catalogVersion": "v0.33.17",
     "links": [
      {
       "label": "Quiver",
@@ -132919,7 +133339,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.3.4",
+    "catalogVersion": "v1.3.5",
     "links": [
      {
       "label": "Quiver",
@@ -133384,7 +133804,7 @@
       "url": "https://quiverlauncher.com/apps/need-for-speed-most-wanted-2005-rockport-native"
      }
     ],
-    "image": "https://cdn2.steamgriddb.com/grid/eb5635c2c741048e40b0c7888d30f487.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/fb9d96da73661efdfd73-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -135776,7 +136196,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "V1.2.2",
+    "catalogVersion": "V1.3",
     "links": [
      {
       "label": "Quiver",
@@ -137219,7 +137639,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.10.2",
+    "catalogVersion": "v0.11.0",
     "links": [
      {
       "label": "Quiver",
@@ -137253,7 +137673,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v0.1.17",
+    "catalogVersion": "v0.1.20",
     "links": [
      {
       "label": "Quiver",
@@ -138436,6 +138856,40 @@
      }
     ],
     "image": "https://cdn2.steamgriddb.com/grid/c85bd019483ea2c17032bf940015d8c6.png",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "genissonemilio/shadowofthecolossuspc",
+    "aliases": [
+     "quiver:shadow-of-the-colossus-shadowofthecolossuspc"
+    ],
+    "name": "ShadowOfTheColossusPC",
+    "game": "Shadow of the Colossus (PS2)",
+    "categories": [
+     "PlayStation 2"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "GenissonEmilio/ShadowOfTheColossusPC"
+    },
+    "description": "ShadowOfTheColossusPC is a PC port of Shadow of the Colossus for Windows, Linux, and Android with adaptive fullscreen on mobile.",
+    "developer": "GenissonEmilio",
+    "targets": [
+     "Android",
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v1.2.43",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/shadow-of-the-colossus-shadowofthecolossuspc"
+     }
+    ],
+    "image": "https://cdn2.steamgriddb.com/grid/acaca856b38c00847ecc1ca2c02ae4b4.png",
     "sources": [
      "quiver"
     ]
@@ -141250,7 +141704,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.5.0",
+    "catalogVersion": "v1.5.1",
     "links": [
      {
       "label": "Quiver",
@@ -141516,7 +141970,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.8.0-beta.4",
+    "catalogVersion": "v0.8.0-beta.5",
     "links": [
      {
       "label": "Quiver",
@@ -142443,36 +142897,6 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/3a7559a55e5492f97822-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
-    "id": "mpolizel/smg2wiirecomp",
-    "aliases": [
-     "quiver:super-mario-galaxy-2-smg2wiirecomp"
-    ],
-    "name": "SMG2WiiRecomp",
-    "game": "Super Mario Galaxy 2",
-    "categories": [
-     "Wii"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "mpolizel/SMG2WiiRecomp"
-    },
-    "description": "SMG2WiiRecomp is a native PC port of Super Mario Galaxy 2 for Windows, translating its PowerPC code to C++ without an emulator.",
-    "developer": "mpolizel",
-    "targets": [],
-    "catalogVersion": "",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/super-mario-galaxy-2-smg2wiirecomp"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/7d8401e4053eab7b4027-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -144826,7 +145250,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "build-20261221-114547-e018d50d2c67",
+    "catalogVersion": "build-20261222-110123-f4eb381156a1",
     "links": [
      {
       "label": "Quiver",
@@ -145703,17 +146127,17 @@
     "aliases": [
      "quiver:spider-man-spider-man-psx"
     ],
-    "name": "Spider-Man PSX",
-    "game": "Spider-Man",
+    "name": "Spider-Man Revamped Collection",
+    "game": "Spider-Man 2: Enter: Electro",
     "categories": [
      "PlayStation"
     ],
-    "type": "recompilation",
+    "type": "port",
     "repo": {
      "host": "github",
      "path": "SomeoneIsWorking/psx-spider-man"
     },
-    "description": "Spider-Man PSX is a native PC port of Spider-Man and Spider-Man 2: Enter Electro that runs on Windows, Linux, and macOS.",
+    "description": "Play Spider-Man (2000) and Spider-Man 2: Enter Electro on PC with widescreen, higher resolution and autosave, and 60 fps in the first game. Bring your own PlayStation discs.",
     "developer": "SomeoneIsWorking",
     "targets": [
      "Windows",
@@ -145727,7 +146151,7 @@
       "url": "https://quiverlauncher.com/apps/spider-man-spider-man-psx"
      }
     ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/6dd3eeb2173b53ab18c9-artwork.webp",
+    "image": "https://cdn.quiverlauncher.com/art/v1/86146268119b711c51c3-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -146289,6 +146713,40 @@
     ]
    },
    {
+    "id": "someoneisworking/psx-spyro",
+    "aliases": [
+     "quiver:spyro-the-dragon-spyroengine"
+    ],
+    "name": "Spyro Revamped Collection",
+    "game": "Spyro the Dragon",
+    "categories": [
+     "PlayStation"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "SomeoneIsWorking/psx-spyro"
+    },
+    "description": "Play Spyro the Dragon, Spyro 2: Ripto's Rage! and Spyro: Year of the Dragon on PC with widescreen, 60 fps and a right-stick camera. Bring your own PlayStation discs.",
+    "developer": "SomeoneIsWorking",
+    "targets": [
+     "Windows",
+     "Linux",
+     "macOS"
+    ],
+    "catalogVersion": "v0.2.2",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/spyro-the-dragon-spyroengine"
+     }
+    ],
+    "image": "https://cdn2.steamgriddb.com/grid/a60b1e15776ef0fb0eaa79bd8aca7731.jpg",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "razielravena/spyro-eternal-night-pc",
     "aliases": [
      "quiver:the-legend-of-spyro-the-eternal-night-spyro-eternal-night-pc"
@@ -146348,40 +146806,6 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/f2248b3ff55ee1ab8434-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
-    "id": "someoneisworking/psx-spyro",
-    "aliases": [
-     "quiver:spyro-the-dragon-spyroengine"
-    ],
-    "name": "SpyroEngine",
-    "game": "Spyro the Dragon",
-    "categories": [
-     "PlayStation"
-    ],
-    "type": "reimplementation",
-    "repo": {
-     "host": "github",
-     "path": "SomeoneIsWorking/psx-spyro"
-    },
-    "description": "SpyroEngine is a native PC port of the Spyro trilogy for Windows, macOS, and Linux that adds widescreen, 60 fps, and skips for logos and transitions.",
-    "developer": "SomeoneIsWorking",
-    "targets": [
-     "Windows",
-     "Linux",
-     "macOS"
-    ],
-    "catalogVersion": "v0.2.2",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/spyro-the-dragon-spyroengine"
-     }
-    ],
-    "image": "https://cdn2.steamgriddb.com/grid/a60b1e15776ef0fb0eaa79bd8aca7731.jpg",
     "sources": [
      "quiver"
     ]
@@ -147196,7 +147620,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.1.174",
+    "catalogVersion": "v0.1.176",
     "links": [
      {
       "label": "Quiver",
@@ -147924,7 +148348,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.30",
+    "catalogVersion": "v0.2.32",
     "links": [
      {
       "label": "Quiver",
@@ -150724,7 +151148,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.1.1",
+    "catalogVersion": "v1.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -151788,7 +152212,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.7.0",
+    "catalogVersion": "v0.7.1",
     "links": [
      {
       "label": "Quiver",
@@ -152163,6 +152587,38 @@
     ]
    },
    {
+    "id": "artem03r/berserk-recomp",
+    "aliases": [
+     "quiver:sword-of-the-berserk-guts-rage-sword-of-the-berserk-guts-rage-recompiled"
+    ],
+    "name": "Sword of the Berserk: Guts' Rage: Recompiled",
+    "game": "Sword of the Berserk: Guts' Rage",
+    "categories": [
+     "Dreamcast"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "artem03r/berserk-recomp"
+    },
+    "description": "Sword of the Berserk: Guts' Rage: Recompiled is a Windows PC port of Sword of the Berserk: Guts' Rage featuring a Vulkan renderer and modern camera controls.",
+    "developer": "artem03r",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v0.1.2",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/sword-of-the-berserk-guts-rage-sword-of-the-berserk-guts-rage-recompiled"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/d77baa7f240566653772-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "rcerrejon/swordandpoker2recomp",
     "aliases": [
      "quiver:sword-poker-2-swordandpoker2recomp"
@@ -152247,7 +152703,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.2.22",
+    "catalogVersion": "v0.2.25",
     "links": [
      {
       "label": "Quiver",
@@ -153939,40 +154395,6 @@
     ]
    },
    {
-    "id": "someoneisworking/psx-tekken-3",
-    "aliases": [
-     "quiver:tekken-3-tekken-3-psxport"
-    ],
-    "name": "Tekken 3 (psxport)",
-    "game": "Tekken 3",
-    "categories": [
-     "PlayStation"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "SomeoneIsWorking/psx-tekken-3"
-    },
-    "description": "Tekken 3 (psxport) is a native PC port of Tekken 3 for Windows, Linux, and macOS that supports true widescreen and 60 fps gameplay.",
-    "developer": "SomeoneIsWorking",
-    "targets": [
-     "Windows",
-     "Linux",
-     "macOS"
-    ],
-    "catalogVersion": "v0.2.1",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/tekken-3-tekken-3-psxport"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/3735e9aa886f45706e7b-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
     "id": "littlehelpervr/tekken3-native-port",
     "aliases": [
      "quiver:tekken-3-tekken-3-windows"
@@ -154061,6 +154483,40 @@
      {
       "label": "Quiver",
       "url": "https://quiverlauncher.com/apps/tekken-3-tekken-3-recompiled"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/3735e9aa886f45706e7b-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "someoneisworking/psx-tekken-3",
+    "aliases": [
+     "quiver:tekken-3-tekken-3-psxport"
+    ],
+    "name": "Tekken 3 Revamped",
+    "game": "Tekken 3",
+    "categories": [
+     "PlayStation"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "SomeoneIsWorking/psx-tekken-3"
+    },
+    "description": "Play Tekken 3 on PC with true widescreen and higher resolution, at the original 60 fps. Bring your own PlayStation disc.",
+    "developer": "SomeoneIsWorking",
+    "targets": [
+     "Windows",
+     "Linux",
+     "macOS"
+    ],
+    "catalogVersion": "v0.2.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/tekken-3-tekken-3-psxport"
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/3735e9aa886f45706e7b-capsule.webp",
@@ -155188,7 +155644,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.2",
+    "catalogVersion": "v0.1.3",
     "links": [
      {
       "label": "Quiver",
@@ -155416,7 +155872,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.9.29",
+    "catalogVersion": "v0.9.30",
     "links": [
      {
       "label": "Quiver",
@@ -158761,7 +159217,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.12.0",
+    "catalogVersion": "v0.12.1",
     "links": [
      {
       "label": "Quiver",
@@ -159159,7 +159615,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v1.0.16",
+    "catalogVersion": "v1.0.17",
     "links": [
      {
       "label": "Quiver",
@@ -159193,7 +159649,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v1.0.19",
+    "catalogVersion": "v1.0.22",
     "links": [
      {
       "label": "Quiver",
@@ -159275,7 +159731,7 @@
     "aliases": [
      "quiver:tokyo-xtreme-racer-3-tokyo-xtreme-racer-3"
     ],
-    "name": "tokyo-xtreme-racer-3",
+    "name": "Tokyo Xtreme Racer 3 Recomp",
     "game": "Tokyo Xtreme Racer 3",
     "categories": [
      "PlayStation 2"
@@ -159292,7 +159748,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.1.17",
+    "catalogVersion": "v0.1.19",
     "links": [
      {
       "label": "Quiver",
@@ -159305,45 +159761,11 @@
     ]
    },
    {
-    "id": "pipeknight/tokyo-xtreme-racer-drift",
-    "aliases": [
-     "quiver:tokyo-xtreme-racer-drift-tokyo-xtreme-racer-drift"
-    ],
-    "name": "tokyo-xtreme-racer-drift",
-    "game": "Tokyo Xtreme Racer Drift",
-    "categories": [
-     "PlayStation 2"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "PipeKnight/tokyo-xtreme-racer-drift"
-    },
-    "description": "Tokyo Xtreme Racer Drift for Windows is a native PC port of the PlayStation 2 game that allows for wider resolutions and custom controller layouts.",
-    "developer": "PipeKnight",
-    "targets": [
-     "Windows",
-     "Linux",
-     "macOS"
-    ],
-    "catalogVersion": "v0.1.14",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/tokyo-xtreme-racer-drift-tokyo-xtreme-racer-drift"
-     }
-    ],
-    "image": "https://cdn2.steamgriddb.com/grid/2499d098359a698678422e57387b9200.png",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
     "id": "pipeknight/tokyo-xtreme-racer-drift-2",
     "aliases": [
      "quiver:tokyo-xtreme-racer-drift-2-tokyo-xtreme-racer-drift-2"
     ],
-    "name": "tokyo-xtreme-racer-drift-2",
+    "name": "Tokyo Xtreme Racer Drift 2 Recomp",
     "game": "Tokyo Xtreme Racer Drift 2",
     "categories": [
      "PlayStation 2"
@@ -159360,7 +159782,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.1.16",
+    "catalogVersion": "v0.1.18",
     "links": [
      {
       "label": "Quiver",
@@ -159373,11 +159795,45 @@
     ]
    },
    {
+    "id": "pipeknight/tokyo-xtreme-racer-drift",
+    "aliases": [
+     "quiver:tokyo-xtreme-racer-drift-tokyo-xtreme-racer-drift"
+    ],
+    "name": "Tokyo Xtreme Racer Drift Recomp",
+    "game": "Tokyo Xtreme Racer Drift",
+    "categories": [
+     "PlayStation 2"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "PipeKnight/tokyo-xtreme-racer-drift"
+    },
+    "description": "Tokyo Xtreme Racer Drift for Windows is a native PC port of the PlayStation 2 game that allows for wider resolutions and custom controller layouts.",
+    "developer": "PipeKnight",
+    "targets": [
+     "Windows",
+     "Linux",
+     "macOS"
+    ],
+    "catalogVersion": "v0.1.15",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/tokyo-xtreme-racer-drift-tokyo-xtreme-racer-drift"
+     }
+    ],
+    "image": "https://cdn2.steamgriddb.com/grid/2499d098359a698678422e57387b9200.png",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "pipeknight/tokyo-xtreme-racer-zero",
     "aliases": [
      "quiver:tokyo-xtreme-racer-zero-tokyo-xtreme-racer-zero"
     ],
-    "name": "tokyo-xtreme-racer-zero",
+    "name": "Tokyo Xtreme Racer Zero Recomp",
     "game": "Tokyo Xtreme Racer Zero",
     "categories": [
      "PlayStation 2"
@@ -159394,7 +159850,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.1.15",
+    "catalogVersion": "v0.1.16",
     "links": [
      {
       "label": "Quiver",
@@ -159491,7 +159947,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.5",
+    "catalogVersion": "v1.6",
     "links": [
      {
       "label": "Quiver",
@@ -160561,17 +161017,17 @@
     "aliases": [
      "quiver:toy-story-2-buzz-lightyear-to-the-rescue-toy-story-2-native-interpreter-port"
     ],
-    "name": "Toy Story 2 native/interpreter port",
+    "name": "Toy Story 2 Revamped",
     "game": "Toy Story 2: Buzz Lightyear to the Rescue!",
     "categories": [
      "PlayStation"
     ],
-    "type": "recompilation",
+    "type": "port",
     "repo": {
      "host": "github",
      "path": "SomeoneIsWorking/psx-toy-story-2"
     },
-    "description": "Toy Story 2 native/interpreter port is a port of Toy Story 2: Buzz Lightyear to the Rescue! for Windows, macOS, and Linux.",
+    "description": "Play Toy Story 2: Buzz Lightyear to the Rescue! on PC with widescreen, 60 fps, a right-stick camera and autosave. Bring your own PlayStation disc.",
     "developer": "SomeoneIsWorking",
     "targets": [
      "Windows",
@@ -160712,7 +161168,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.4-preview",
+    "catalogVersion": "v0.1.5-preview",
     "links": [
      {
       "label": "Quiver",
@@ -161403,7 +161859,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.42.0",
+    "catalogVersion": "v0.43.0",
     "links": [
      {
       "label": "Quiver",
@@ -161898,7 +162354,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.18",
+    "catalogVersion": "v0.2.20",
     "links": [
      {
       "label": "Quiver",
@@ -162525,7 +162981,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.86.092",
+    "catalogVersion": "v0.86.093",
     "links": [
      {
       "label": "Quiver",
@@ -163090,6 +163546,36 @@
      }
     ],
     "image": "https://cdn2.steamgriddb.com/grid/1487de6966c8ae7a079dbde0078ad6f6.jpg",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "littlebitua/ultimatefixdp",
+    "aliases": [
+     "quiver:ultimatefixdp"
+    ],
+    "name": "UltimateFIXDP",
+    "game": "Deadly Premonition: The Director's Cut",
+    "categories": [
+     "PC"
+    ],
+    "type": "tool",
+    "repo": {
+     "host": "github",
+     "path": "LittleBitUA/UltimateFIXDP"
+    },
+    "description": "UltimateFIXDP is a tool for Deadly Premonition The Director's Cut that fixes stability issues and adds graphical enhancements.",
+    "developer": "LittleBitUA",
+    "targets": [],
+    "catalogVersion": "v0.8.34",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/ultimatefixdp"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/762d3eff38278e906d41-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -164288,7 +164774,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.3",
+    "catalogVersion": "v1.0.4",
     "links": [
      {
       "label": "Quiver",
@@ -164983,6 +165469,40 @@
      {
       "label": "Quiver",
       "url": "https://quiverlauncher.com/apps/vagrant-story-vagrant-story-recompiled"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/1d5f764aad0132c2af43-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "someoneisworking/psx-vagrant-story",
+    "aliases": [
+     "quiver:vagrant-story-psx-vagrant-story"
+    ],
+    "name": "Vagrant Story Revamped",
+    "game": "Vagrant Story",
+    "categories": [
+     "PlayStation"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "SomeoneIsWorking/psx-vagrant-story"
+    },
+    "description": "Play Vagrant Story on PC with widescreen, higher resolution, smoother motion and a right-stick camera. Work in progress. Bring your own PlayStation disc.",
+    "developer": "SomeoneIsWorking",
+    "targets": [
+     "Windows",
+     "Linux",
+     "macOS"
+    ],
+    "catalogVersion": "v0.2.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/vagrant-story-psx-vagrant-story"
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/1d5f764aad0132c2af43-capsule.webp",
@@ -166855,7 +167375,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.1.8",
+    "catalogVersion": "v0.1.9",
     "links": [
      {
       "label": "Quiver",
@@ -167286,7 +167806,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.10.2",
+    "catalogVersion": "v0.11.0",
     "links": [
      {
       "label": "Quiver",
@@ -168262,7 +168782,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.0-rc5",
+    "catalogVersion": "v1.0.0-rc6",
     "links": [
      {
       "label": "Quiver",
@@ -168687,7 +169207,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v2.6.13",
+    "catalogVersion": "v2.6.15",
     "links": [
      {
       "label": "Quiver",
@@ -169771,7 +170291,7 @@
      "macOS",
      "Android"
     ],
-    "catalogVersion": "v0.8.1-alpha",
+    "catalogVersion": "v0.8.2-alpha",
     "links": [
      {
       "label": "Quiver",
@@ -169804,7 +170324,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.1.6-alpha.1",
+    "catalogVersion": "v0.1.6-alpha.3",
     "links": [
      {
       "label": "Quiver",
@@ -170298,7 +170818,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v0.2.22",
+    "catalogVersion": "v0.2.23",
     "links": [
      {
       "label": "Quiver",
@@ -171428,7 +171948,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.5.0",
+    "catalogVersion": "v0.5.1",
     "links": [
      {
       "label": "Quiver",
@@ -171724,7 +172244,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "20261221.3",
+    "catalogVersion": "20261222.1",
     "links": [
      {
       "label": "Quiver",
@@ -173900,14 +174420,14 @@
      "host": "github",
      "path": "SomeoneIsWorking/zelda3d-revamped"
     },
-    "description": "Zelda 3D: Revamped is an emulator for The Legend of Zelda: Ocarina of Time 3D and Majora's Mask 3D that runs both games at 60 fps with PC controls.",
+    "description": "Play Ocarina of Time 3D and Majora's Mask 3D on PC at 60 fps on one screen, with cutscene skip and real 3D stairs. Built on the Azahar emulator. Bring your own game dumps.",
     "developer": "SomeoneIsWorking",
     "targets": [
      "macOS",
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.8.6",
+    "catalogVersion": "v0.9.0",
     "links": [
      {
       "label": "Quiver",
@@ -174817,7 +175337,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.8.0",
+    "catalogVersion": "v0.9.0",
     "links": [
      {
       "label": "Quiver",
@@ -190792,7 +191312,7 @@
   ]
  },
  "pocket": {
-  "updatedAt": "2026-12-22T11:50:53.078Z",
+  "updatedAt": "2026-12-22T19:28:47.348Z",
   "projects": [
    {
     "id": "emdavfpga-code/openfpga-alpha96v#ar-alpha96v",
@@ -195144,7 +195664,7 @@
     "catalogDate": "2026-12-20",
     "download": {
      "label": "Pocket 0.4.0",
-     "url": "https://github.com/RndMnkIII/Analogizer-Amiga/releases/download/v0.4.0-pre3/Mazamars312.Amiga_Analogizer.zip"
+     "url": "https://github.com/RndMnkIII/Analogizer-Amiga/releases/download/v0.4.0-pre5/Mazamars312.Amiga_Analogizer.zip"
     },
     "links": [
      {
@@ -195647,11 +196167,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.1.1",
-    "catalogDate": "2026-12-17",
+    "catalogVersion": "0.1.2",
+    "catalogDate": "2026-12-22",
     "download": {
-     "label": "Pocket 0.1.1",
-     "url": "https://github.com/OngoGablogian/openfpga-PGMCave/releases/download/v0.1.1/PGMCave-0.1.1.zip"
+     "label": "Pocket 0.1.2",
+     "url": "https://github.com/OngoGablogian/openfpga-PGMCave/releases/download/v0.1.2/PGMCave-0.1.2.zip"
     },
     "links": [
      {
@@ -202745,7 +203265,7 @@
     "catalogDate": "2026-12-01",
     "download": {
      "label": "Pocket 0.1.11",
-     "url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.12-t4/defgenx.Saturn.zip"
+     "url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.12-t6/defgenx.Saturn.zip"
     },
     "links": [
      {
@@ -204028,11 +204548,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.0.1",
-    "catalogDate": "2026-12-15",
+    "catalogVersion": "1.1.0",
+    "catalogDate": "2026-12-22",
     "download": {
-     "label": "Pocket 1.0.1",
-     "url": "https://github.com/Frazilpop/World-Rally-Pocket/releases/download/v1.0.1/World-Rally-Pocket-1.0.1.zip"
+     "label": "Pocket 1.1.0",
+     "url": "https://github.com/Frazilpop/World-Rally-Pocket/releases/download/v1.1.0/World-Rally-Pocket-1.1.0.zip"
     },
     "links": [
      {
