@@ -617,7 +617,7 @@
  },
  "github:ajgowans/alt-cores": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:ajncsystem/shadowofthecolossus-pc": {
   "discord": null,
@@ -771,6 +771,10 @@
   "discord": null,
   "checked": "2026-12-22"
  },
+ "github:albeoris/memoria.ff8": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:albertoha94/rust.recomp.re4": {
   "discord": null,
   "checked": "2026-12-08"
@@ -778,6 +782,10 @@
  "github:albertoha94/rust.recomp.red": {
   "discord": null,
   "checked": "2026-12-21"
+ },
+ "github:albertoha94/rust.recomp.rem3d": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:albertoha94/rust.recomp.revs": {
   "discord": null,
@@ -961,7 +969,7 @@
  },
  "github:alextreumer/balatrovrmod": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:alfatreze/spectrumdeck": {
   "discord": null,
@@ -1115,6 +1123,10 @@
   "discord": null,
   "checked": "2026-12-22"
  },
+ "github:alyx-ml/f.e.a.r-macos": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:alyx-ml/pillarsofeternity-macos-metal": {
   "discord": null,
   "checked": "2026-12-22"
@@ -1245,7 +1257,7 @@
  },
  "github:andreystashev/hitman-contracts-vr-showcase": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:andreystashev/kane-lynch2-vr-showcase": {
   "discord": null,
@@ -1599,6 +1611,10 @@
   "discord": null,
   "checked": "2026-12-22"
  },
+ "github:artem03r/seaman-recomp": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:artem03r/spawn-demon-recomp": {
   "discord": null,
   "checked": "2026-12-20"
@@ -1771,6 +1787,10 @@
   "discord": null,
   "checked": "2026-12-18"
  },
+ "github:asukaneo/swordstoagunfight2": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:asukaneo/titanium-legion": {
   "discord": null,
   "checked": "2026-12-08"
@@ -1921,7 +1941,7 @@
  },
  "github:augustinwinter/openfpga-tron": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:aulcreen/tenchuz-xbox-recomp": {
   "discord": null,
@@ -2226,6 +2246,10 @@
  "github:behonart/ebaouendan_musiclives": {
   "discord": "https://discord.gg/XGPhewDEtn",
   "checked": "2026-12-12"
+ },
+ "github:beigeanimal/project-sunburst": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:beipdev/csbwin": {
   "discord": null,
@@ -2619,6 +2643,10 @@
   "discord": null,
   "checked": "2026-12-16"
  },
+ "github:bluecode10/nba2k20-pc-port": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:bluetufiebugado/botw-native-plus": {
   "discord": null,
   "checked": "2026-12-14"
@@ -2777,7 +2805,7 @@
  },
  "github:braxusx/dddavr": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:braxusx/farcry2vr": {
   "discord": null,
@@ -2923,6 +2951,10 @@
   "discord": null,
   "checked": "2026-12-17"
  },
+ "github:burnermanx/vibe-sms": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:burrrrr1s/atv-offroad-fury-2-recomp": {
   "discord": null,
   "checked": "2026-12-22"
@@ -3013,7 +3045,7 @@
  },
  "github:bytedecompiler/zelda-wand-of-gamelon-pc": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:bytesnrust/spirited-drive": {
   "discord": null,
@@ -3311,6 +3343,14 @@
   "discord": null,
   "checked": "2026-12-13"
  },
+ "github:cenzo239/fe10dc-port": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
+ "github:cenzo239/fe9-port": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:ceoxander/castawayrecomp-macos": {
   "discord": null,
   "checked": "2026-12-22"
@@ -3453,7 +3493,7 @@
  },
  "github:chortdev/deadspace2vr": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:chortdev/deadspacequeststandalone": {
   "discord": null,
@@ -3741,7 +3781,7 @@
  },
  "github:coin-opcollection/distribution-misterfpga": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:coin-opcollection/distribution-openfpga": {
   "discord": null,
@@ -3917,7 +3957,7 @@
  },
  "github:crazyriddler/xbased": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:crementif/botw-bettervr": {
   "discord": "https://discord.com/invite/flat2vr",
@@ -4222,6 +4262,10 @@
  "github:danimanx/projectdural": {
   "discord": null,
   "checked": "2026-12-09"
+ },
+ "github:danimanx/projectgauntlet": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:danimanx/projectreddoor": {
   "discord": null,
@@ -5119,6 +5163,14 @@
   "discord": null,
   "checked": "2026-12-22"
  },
+ "github:digitalpigskin/punch-evening-part-3": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
+ "github:digows/cosmo": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:dima353/heroes_lore_decomp": {
   "discord": null,
   "checked": "2026-12-15"
@@ -5290,6 +5342,10 @@
  "github:dodoflump/k2xpc": {
   "discord": null,
   "checked": "2026-12-22"
+ },
+ "github:dodontommy/rose-garden": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:dogexh/ace6-recomp-linux-binaries": {
   "discord": null,
@@ -6177,7 +6233,7 @@
  },
  "github:endynamoo/tsushimavr": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:enfstudios/mister-companion-macos": {
   "discord": null,
@@ -6202,6 +6258,10 @@
  "github:enryutddxd/tenkaichi3decomp-trimui-r36s": {
   "discord": null,
   "checked": "2026-12-19"
+ },
+ "github:eq-p99-tools/eq-client": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:eray1605/re2ds": {
   "discord": null,
@@ -6410,6 +6470,10 @@
  "github:exxistancedc/fm4ever": {
   "discord": null,
   "checked": "2026-12-08"
+ },
+ "github:ezdahmad/fifastreet_2": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:f1nal-b0ss/18-wheeler-decomp": {
   "discord": null,
@@ -6631,6 +6695,10 @@
   "discord": "https://discord.gg/8EGVd9v",
   "checked": "2026-12-23"
  },
+ "github:finalfade1/battles-of-prince-of-persia-android": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:finner/openfpga-rallybike": {
   "discord": null,
   "checked": "2026-12-05"
@@ -6711,6 +6779,10 @@
   "discord": null,
   "checked": "2026-12-17"
  },
+ "github:fluffy-mods/modmanager": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:fluffyquack/jediknight2": {
   "discord": null,
   "checked": "2026-12-19"
@@ -6786,6 +6858,10 @@
  "github:fragglet/sdl-sopwith": {
   "discord": "https://discord.gg/S2P5wUUzNU",
   "checked": "2026-12-18"
+ },
+ "github:framerateuk/hioctane-recomp": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:framerateuk/screamer-recomp": {
   "discord": null,
@@ -6883,6 +6959,10 @@
   "discord": null,
   "checked": "2026-12-06"
  },
+ "github:freeze-man-1/sf3-recomp": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:fridinator1/safehouse": {
   "discord": "https://discord.com/invite/SfvzvMg7Mk",
   "checked": "2026-12-16"
@@ -6902,6 +6982,10 @@
  "github:frogacuda/openminotaur": {
   "discord": null,
   "checked": "2026-12-22"
+ },
+ "github:fromsoftserve/acfa-recomp": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:frozensand/ioq3-for-urbanterror-4": {
   "discord": null,
@@ -6946,6 +7030,10 @@
  "github:fulldivegames/sm64coopdx-vr-standalone-physics-based": {
   "discord": null,
   "checked": "2026-12-10"
+ },
+ "github:fungalspores/silent-hill-downpour-android": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:funkincrew/funkin": {
   "discord": null,
@@ -7045,7 +7133,7 @@
  },
  "github:gabrielofavero/z0mb1es-rec0mp1led": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:gage-marshall/lp-engine": {
   "discord": null,
@@ -7130,6 +7218,10 @@
  "github:gameordie007/star-wars-episode-i-racer-pcvr": {
   "discord": null,
   "checked": "2026-11-29"
+ },
+ "github:gameordie007/toejam-and-earl-vr": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:gameordie007/tron-2.0-vr": {
   "discord": null,
@@ -7609,7 +7701,7 @@
  },
  "github:gpzi994/chiskit": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:grabisoft/unrealchampionshippc": {
   "discord": null,
@@ -7729,7 +7821,7 @@
  },
  "github:gtteancum/xml1-recomp": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:guandor/balatro-lite": {
   "discord": null,
@@ -7797,7 +7889,7 @@
  },
  "github:gx400-friends/gx400-bin": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:gymzatan/smt-nine-recomp": {
   "discord": null,
@@ -8533,11 +8625,11 @@
  },
  "github:ilariodeangelis77/zigguratrecomp": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:ilfforever/yw4recomp": {
   "discord": "https://discord.gg/95fKpSVup2",
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:illustricious/gta-lcs-pc": {
   "discord": null,
@@ -8755,6 +8847,14 @@
   "discord": null,
   "checked": "2026-12-20"
  },
+ "github:isothetwink/fncrebornonline": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
+ "github:isothetwink/mk-a-online": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:isothetwink/online-blitz-theleague-ii-recomp": {
   "discord": null,
   "checked": "2026-12-21"
@@ -8777,7 +8877,7 @@
  },
  "github:itsbybanshee/wwe12-pc": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:itsbybanshee/wwe2k14-pc": {
   "discord": null,
@@ -9353,7 +9453,7 @@
  },
  "github:jmars125/xc3-recomp": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:jmars125/xcx-recomp": {
   "discord": null,
@@ -9371,6 +9471,10 @@
   "discord": null,
   "checked": "2026-12-15"
  },
+ "github:jnoundu89/irem-arcade-collection-recomp": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:jnoundu89/rtype-collection-recomp": {
   "discord": null,
   "checked": "2026-12-19"
@@ -9386,6 +9490,10 @@
  "github:joao-rab/tales-of-hearts-r-recomp": {
   "discord": null,
   "checked": "2026-12-16"
+ },
+ "github:joao-rab/tales-of-innocence-r-recomp": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:jodusnodus/rerbr": {
   "discord": null,
@@ -9613,7 +9721,7 @@
  },
  "github:jotego/jtcores": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:jplakon/blackopsvr": {
   "discord": null,
@@ -9837,7 +9945,7 @@
  },
  "github:jval1972/xgreed": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:jwvhewitt/gearhead-caramel": {
   "discord": null,
@@ -9906,6 +10014,10 @@
  "github:kaimeng114514/psv-p5d-asia-recomp-port-pc": {
   "discord": null,
   "checked": "2026-12-05"
+ },
+ "github:kaito-shirakumo/project-lumen-etherion": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:kaiwolft/fragile-dreams-launcher": {
   "discord": null,
@@ -10191,6 +10303,10 @@
   "discord": null,
   "checked": "2026-12-17"
  },
+ "github:kikweeisw2012/ssb64online": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:killerbunny12/sonic-advance-2-redux": {
   "discord": null,
   "checked": "2026-12-16"
@@ -10213,7 +10329,7 @@
  },
  "github:king-ej/among-the-sleep-vr": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:king-ej/apple-crumble-vr": {
   "discord": null,
@@ -10225,7 +10341,7 @@
  },
  "github:king-ej/blood-west-vr": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:king-ej/cop-bastard-vr": {
   "discord": null,
@@ -10547,6 +10663,10 @@
   "discord": null,
   "checked": "2026-12-18"
  },
+ "github:koaque/metropolismania-pc": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:kobayashi90/beach_recomp": {
   "discord": null,
   "checked": "2026-12-19"
@@ -10653,7 +10773,7 @@
  },
  "github:kurtsley/xp-minesweeper-classic": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:kushagrasingh78/motorstormaeps2recomp": {
   "discord": null,
@@ -10739,6 +10859,10 @@
   "discord": null,
   "checked": "2026-12-15"
  },
+ "github:laffer/vampiresurvivorsvr": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:lainejones/prismrtg": {
   "discord": null,
   "checked": "2026-12-22"
@@ -10770,6 +10894,10 @@
  "github:lancommander/tonywasaproskater": {
   "discord": null,
   "checked": "2026-12-18"
+ },
+ "github:landmine111/airxonix-recompiled": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:larpcity/larp": {
   "discord": null,
@@ -11259,6 +11387,10 @@
   "discord": "https://discord.com/invite/htu5pdxPQz",
   "checked": "2026-12-23"
  },
+ "github:luhaouyu/silenthill2-port": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:luisdevgaming/mansion2recomp": {
   "discord": null,
   "checked": "2026-12-08"
@@ -11697,7 +11829,7 @@
  },
  "github:matskarlsson/wreckfest2vr": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:matt-code-d/saw2recomp": {
   "discord": null,
@@ -12189,7 +12321,7 @@
  },
  "github:mikes11/yc_builds-mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mikesemicolond/roguesquadron64recomp": {
   "discord": null,
@@ -12281,7 +12413,7 @@
  },
  "github:mister-devel/adctest_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/adventurevision_mister": {
   "discord": null,
@@ -12491,6 +12623,10 @@
   "discord": null,
   "checked": "2026-12-20"
  },
+ "github:mister-devel/arcade-cinematronicscolor_mister": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:mister-devel/arcade-cityconnection_mister": {
   "discord": null,
   "checked": "2026-12-20"
@@ -12505,7 +12641,7 @@
  },
  "github:mister-devel/arcade-cosmic_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-cosmicguerilla_mister": {
   "discord": null,
@@ -12585,7 +12721,7 @@
  },
  "github:mister-devel/arcade-druaga_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-escape_mister": {
   "discord": null,
@@ -12737,7 +12873,7 @@
  },
  "github:mister-devel/arcade-killerinstinct_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-klax_mister": {
   "discord": null,
@@ -12837,7 +12973,7 @@
  },
  "github:mister-devel/arcade-nmk16_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-offthewall_mister": {
   "discord": null,
@@ -13013,11 +13149,11 @@
  },
  "github:mister-devel/arcade-slapfight_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-snk6502_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-snk68_mister": {
   "discord": null,
@@ -13025,15 +13161,15 @@
  },
  "github:mister-devel/arcade-snk_triplez80_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-solomonskey_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-sonson_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-spaceduel_mister": {
   "discord": null,
@@ -13041,47 +13177,47 @@
  },
  "github:mister-devel/arcade-spacefirebird_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-spaceinvaders_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-spacerace_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-sprint1_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-sprint2_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-starcastle_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-starforce_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-starwars_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-subs_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-superbreakout_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-suprloco_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-taitoasuka_mister": {
   "discord": null,
@@ -13089,19 +13225,19 @@
  },
  "github:mister-devel/arcade-taitof2_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-taitosystemsj_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-tank_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-tankbattalion_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-tattooassassins_mister": {
   "discord": null,
@@ -13109,11 +13245,11 @@
  },
  "github:mister-devel/arcade-tecmo_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-tempest_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-terracresta_mister": {
   "discord": null,
@@ -13121,19 +13257,19 @@
  },
  "github:mister-devel/arcade-tiamc1_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-timepilot84_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-timepilot_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-tnkiii_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-toaplan1_mister": {
   "discord": null,
@@ -13149,75 +13285,75 @@
  },
  "github:mister-devel/arcade-toobin_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-traverseusa_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-triothepunch_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-tropicalangel_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-turkeyshoot_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-tutankham_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-ultratank_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-uplframebuffer_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-vastar_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-vball_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-victory_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-vindicators_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-xevious_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-xsleena_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-xybots_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-zaxxon_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade-zigzag_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcade_skysmasher_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/arcadia_mister": {
   "discord": null,
@@ -13453,7 +13589,7 @@
  },
  "github:mister-devel/inputtest_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/interact_mister": {
   "discord": null,
@@ -13545,7 +13681,7 @@
  },
  "github:mister-devel/memtest_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/menu_mister": {
   "discord": null,
@@ -13557,7 +13693,7 @@
  },
  "github:mister-devel/misterlaggy_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/mkdocs_mister": {
   "discord": null,
@@ -13641,7 +13777,7 @@
  },
  "github:mister-devel/pc-6001_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/pc-8001_mister": {
   "discord": null,
@@ -13649,7 +13785,7 @@
  },
  "github:mister-devel/pc-fx_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/pc88_mister": {
   "discord": null,
@@ -13757,7 +13893,7 @@
  },
  "github:mister-devel/sonysmc777_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:mister-devel/sordm5_mister": {
   "discord": null,
@@ -13913,7 +14049,7 @@
  },
  "github:mister-llapi/llapi_folder_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:misterarch/pkgbuilds": {
   "discord": null,
@@ -14515,6 +14651,10 @@
   "discord": null,
   "checked": "2026-12-18"
  },
+ "github:muhammadraihansbq-sty/automobilista-native": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:mungrin/neo-geo-mvs-multi-slot": {
   "discord": null,
   "checked": "2026-12-09"
@@ -14574,6 +14714,10 @@
  "github:mzzvxm/larecomp": {
   "discord": null,
   "checked": "2026-12-18"
+ },
+ "github:n0madic/koprulusector": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:n0madic/soulcalibur2hd-recomp": {
   "discord": null,
@@ -14754,6 +14898,10 @@
  "github:nautaro/dbz-bt4-tag-team-decomp": {
   "discord": "https://discord.gg/EBhh5ef3T6",
   "checked": "2026-12-19"
+ },
+ "github:nautilusbits/mdk-godot": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:nautilusbits/mdk-sdl": {
   "discord": null,
@@ -15007,6 +15155,10 @@
   "discord": null,
   "checked": "2026-12-14"
  },
+ "github:nicholasgower/lovelock": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:nico-d-eu/re-amped2": {
   "discord": "https://discord.gg/e2SfPrMK",
   "checked": "2026-12-16"
@@ -15186,6 +15338,10 @@
  "github:noedgelordcringe-png/bttsnesrecomp": {
   "discord": null,
   "checked": "2026-12-20"
+ },
+ "github:noedgelordcringe-png/msr2ds-with-rumble-support-": {
+  "discord": "https://discord.gg/u5SzfU66ZJ",
+  "checked": "2026-12-23"
  },
  "github:noelo-lab/kuna": {
   "discord": "https://discord.gg/vAQ8BKUPXv",
@@ -16093,7 +16249,7 @@
  },
  "github:opokxeno/xenogears-recomp": {
   "discord": "https://discord.gg/kQvTKu93kx",
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:orazioedoardo/lifish": {
   "discord": null,
@@ -16138,6 +16294,10 @@
  "github:osslugaru/lugaru": {
   "discord": null,
   "checked": "2026-12-14"
+ },
+ "github:ostoich/caesar4-mac": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:otavix010/gow-betrayal-pc": {
   "discord": null,
@@ -16193,7 +16353,7 @@
  },
  "github:oxenar7/portal2-vr-enriched": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:ozordi/sanrecomp": {
   "discord": null,
@@ -16294,6 +16454,10 @@
  "github:patheticaesthetic94/water-storm": {
   "discord": null,
   "checked": "2026-12-22"
+ },
+ "github:patrickksmdev/echorecomp": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:patrickksmdev/eowrecomp": {
   "discord": null,
@@ -17339,6 +17503,10 @@
   "discord": null,
   "checked": "2026-12-20"
  },
+ "github:quietclubgames/resho64-2": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:quinaaa/dmc4se-android": {
   "discord": null,
   "checked": "2026-12-11"
@@ -17430,6 +17598,10 @@
  "github:raceintospace/raceintospace": {
   "discord": null,
   "checked": "2026-12-15"
+ },
+ "github:raddspencer/bionick": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:raddspencer/bionick2": {
   "discord": null,
@@ -18119,6 +18291,10 @@
   "discord": null,
   "checked": "2026-12-19"
  },
+ "github:rinkarious/unicorn_overlord_ps4-eu-pc": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:rinkside15/rinkside": {
   "discord": null,
   "checked": "2026-12-20"
@@ -18389,11 +18565,15 @@
  },
  "github:rototrobot/tomb-raider-legend-vr-port": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:roz1077/true-crime-new-york-city-recomp": {
   "discord": null,
   "checked": "2026-12-18"
+ },
+ "github:rrutter/heavenly-sword-recomp": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:rsantos722/imsa-wcr-m2-recomp": {
   "discord": null,
@@ -18902,6 +19082,10 @@
  "github:sdiraimondo/ketsuirecomp": {
   "discord": null,
   "checked": "2026-12-18"
+ },
+ "github:sdiraimondo/tgma-recomp": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:sdlpal/sdlpal": {
   "discord": null,
@@ -19551,6 +19735,10 @@
   "discord": null,
   "checked": "2026-12-22"
  },
+ "github:sirl0ll0/zool_2_amiga_recomp": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:sirl0ll0/zool_amiga_recomp": {
   "discord": null,
   "checked": "2026-12-12"
@@ -19870,6 +20058,10 @@
  "github:sostenesfreitas/ocarina-recomp": {
   "discord": null,
   "checked": "2026-12-14"
+ },
+ "github:soulphraser/deception-iv-nightmareprincess-recomp": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:source2spy/area51-pc": {
   "discord": "https://discord.gg/7gGhFSjxsq",
@@ -20409,7 +20601,7 @@
  },
  "github:sqofer/wreackfest-vr": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:squaresweets/vrtrakill_fraud": {
   "discord": "https://discord.gg/9uxHn2yg3q",
@@ -20595,6 +20787,10 @@
   "discord": null,
   "checked": "2026-12-09"
  },
+ "github:strife47-stack/airgiz-recomp": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:strikezonevr-hub/angerfootvr": {
   "discord": null,
   "checked": "2026-12-08"
@@ -20721,7 +20917,7 @@
  },
  "github:svveepa/supermario3dworld-vr": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:swaymun/ac-recomp": {
   "discord": null,
@@ -21239,6 +21435,10 @@
   "discord": "https://discord.gg/8dAn4ZSsap",
   "checked": "2026-12-06"
  },
+ "github:tgp482/callofduty3-xexrecomp": {
+  "discord": "https://discord.gg/8dAn4ZSsap",
+  "checked": "2026-12-23"
+ },
  "github:tgp482/fcip-xexrecomp": {
   "discord": "https://discord.com/invite/8dAn4ZSsap",
   "checked": "2026-12-19"
@@ -21306,6 +21506,10 @@
  "github:theati1/metal-gear-solid-touch-patriots": {
   "discord": null,
   "checked": "2026-12-14"
+ },
+ "github:thebabyhippo303/beyblade-vforce-gamecube-recomp": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:thebardockgames/precursor": {
   "discord": null,
@@ -21445,7 +21649,7 @@
  },
  "github:thejesusfish/dual-ram-console-cores": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:thekoalakoa/paprium-pocket": {
   "discord": null,
@@ -21555,6 +21759,10 @@
   "discord": null,
   "checked": "2026-12-11"
  },
+ "github:thespieler11/primalprey-recomp": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:thesuperhackers/generalsgamecode": {
   "discord": null,
   "checked": "2026-12-20"
@@ -21601,7 +21809,7 @@
  },
  "github:theypsilon/retroachievementsdb_mister": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:theypsilon/update_all_mister": {
   "discord": null,
@@ -21983,6 +22191,10 @@
   "discord": null,
   "checked": "2026-12-06"
  },
+ "github:trejomonster/shsmre": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:trev82usa/dorito-s-crash-course-decomp": {
   "discord": null,
   "checked": "2026-12-14"
@@ -22158,6 +22370,10 @@
  "github:twilitrealm/dusklight": {
   "discord": "https://discord.gg/6NpMhefCK9",
   "checked": "2026-12-06"
+ },
+ "github:twisted89/thiefreshadowed": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:twitchplayskh/industrygiantrecomp": {
   "discord": null,
@@ -22338,6 +22554,14 @@
  "github:unknuwprojects/black-continue": {
   "discord": null,
   "checked": "2026-12-19"
+ },
+ "github:unknuwprojects/speedkings-port-android": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
+ "github:unreaadable/jojo-eoh-pc-port": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:unvanquished/unvanquished": {
   "discord": "https://discord.gg/usuDT9Pyna",
@@ -22554,6 +22778,10 @@
  "github:victor-takai/rogue-galaxy-recomp": {
   "discord": null,
   "checked": "2026-12-07"
+ },
+ "github:victormarcinschi/syberia-remastered-native-macos": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:vidanox/banjotooierecompiled": {
   "discord": null,
@@ -22921,7 +23149,7 @@
  },
  "github:waterdish/zelda3-android": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:wauthethird/marble-marcher-community-edition": {
   "discord": "https://discord.gg/r3XrJxH",
@@ -23086,6 +23314,10 @@
  "github:wnbdev/alter-echo-recomp": {
   "discord": null,
   "checked": "2026-12-17"
+ },
+ "github:wndwsqrrl/powerpro95-recomp": {
+  "discord": null,
+  "checked": "2026-12-23"
  },
  "github:wndwsqrrl/tigerwoods05-recomp": {
   "discord": null,
@@ -23489,7 +23721,7 @@
  },
  "github:yquake2/yquake2remaster": {
   "discord": null,
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:ysrdevs/goldeneye-metal": {
   "discord": "https://discord.gg/2AKEFgR7",
@@ -23783,6 +24015,10 @@
   "discord": "https://discord.gg/HtNpZzJgSq",
   "checked": "2026-12-18"
  },
+ "github:zexyen/layered": {
+  "discord": null,
+  "checked": "2026-12-23"
+ },
  "github:zexyen/moon-river": {
   "discord": "https://discord.gg/HtNpZzJgSq",
   "checked": "2026-12-19"
@@ -23901,7 +24137,7 @@
  },
  "github:zquestclassic/zquestclassic": {
   "discord": "https://discord.gg/uStAnHJhPM",
-  "checked": "2026-12-04"
+  "checked": "2026-12-23"
  },
  "github:zschwendi/117-vision": {
   "discord": null,
