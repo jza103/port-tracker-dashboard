@@ -1,6 +1,84 @@
 {
  "articles": [
   {
+   "title": "I gave ChatGPT, Claude, and Gemini a Japan-only game to translate, and only one made it playable",
+   "url": "https://www.xda-developers.com/i-gave-chatgpt-claude-and-gemini-a-japan-only-game-to-translate-and-only-one-made-it-playable/",
+   "date": "2026-12-24T11:01:22.000Z",
+   "source": "XDA",
+   "outlet": "XDA",
+   "summary": "No more video games will be lost in translation",
+   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/a-gba-game-running-on-a-windows-11-pc-via-vba.jpeg",
+   "text": "I gave ChatGPT, Claude, and Gemini a Japan-only game to translate, and only one made it playable Video game preservation is in an odd place. I once referred to emulator developers and those active in the recomp/decomp scene \"custodians of games that would otherwise be abandonware\", but even they face a key challenge. The emulation and recomp/decomp scene has shown us that console-exclusive games can come to the PC with features the originals never had , but could the text in those games be translated as well?",
+   "repos": [],
+   "firstSeen": "2026-12-24T11:45:00.396Z"
+  },
+  {
+   "title": "The Long Dark VR Performance / New VR Mod with 6DOF Motion Controls / Quest 3 + RTX 4080 Super",
+   "url": "https://www.youtube.com/watch?v=ZKnRLRKo0e8",
+   "date": "2026-12-24T09:50:03.000Z",
+   "source": "YouTube: NotAGameAddict",
+   "outlet": "YouTube: NotAGameAddict",
+   "summary": "00:00 - VR settings 01:13 - VR gameplay 12:08 - VR gameplay with FPS overlay TLDVR: Unofficial VR Mod for The Long Dark was made by Devmaxson - https://github.com/devmaxson/TLDVR The Long Dark - https://store.steampowered.com/app/305620/The_Long_Dark/",
+   "image": "https://i3.ytimg.com/vi/ZKnRLRKo0e8/hqdefault.jpg",
+   "text": "The Long Dark VR Performance / New VR Mod with 6DOF Motion Controls / Quest 3 + RTX 4080 Super 00:00 - VR settings 01:13 - VR gameplay 12:08 - VR gameplay with FPS overlay TLDVR: Unofficial VR Mod for The Long Dark was made by Devmaxson - https://github.com/devmaxson/TLDVR The Long Dark - https://store.steampowered.com/app/305620/The_Long_Dark/",
+   "repos": [
+    "github:devmaxson/TLDVR"
+   ],
+   "firstSeen": "2026-12-24T11:45:00.396Z"
+  },
+  {
+   "title": "Goku Arrives in GTA 6 as Take-Two’s DMCA Fails to Stop Unofficial PC Port",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2FvY25HeGdUSjJ2TjlDaFItTzV6UUVFd3VaM1lZRmdDR3R3Z3NVY3pyYUwwR0VjeXQ1YlBNTzhsR2R1elA3SWJfczE3aG50bkV6NHRES0Z2UFFVMHNFajhkcXl5VmxYaUkxdVFwcVRqbHlVU2RfWEpmOTlRNWFZT2NxcGNtMXF2U0tfTUlxcWJSd2ZPLTZV0gGcAUFVX3lxTE9ycVd1bHJWaUVMUWJsblpMYjJjeHBDYlpacUM2dmg4a21tbWpVbFJVUlVvbmR0eFdRVVhXcU5wbUdVY2Jna3o1Z3NGdlRSVThmT25kSnVOVjdpRzRmcTJGcWwxU0Z1OGpHb3gwMVc3U1Y5N1llNjg2YnlhUXJZRUFuc2JkdjQtdkpuWjZldlFGQ19uSGJQYW5LZkd6SQ?oc=5",
+   "date": "2026-12-24T08:28:31.000Z",
+   "source": "Google News",
+   "outlet": "Beebom",
+   "summary": "",
+   "image": null,
+   "text": "Goku Arrives in GTA 6 as Take-Two’s DMCA Fails to Stop Unofficial PC Port - Beebom Goku Arrives in GTA 6 as Take-Two’s DMCA Fails to Stop Unofficial PC Port Beebom",
+   "repos": [],
+   "firstSeen": "2026-12-24T11:45:00.396Z"
+  },
+  {
+   "title": "Fear the Spotlight VR Mod - 1st or 3rd POV, Native Stereo, Head-Tracking, 6DOF Hands",
+   "url": "https://www.youtube.com/watch?v=inhKb-sZJTo",
+   "date": "2026-12-24T07:40:17.000Z",
+   "source": "YouTube: FastLawyer",
+   "outlet": "YouTube: FastLawyer",
+   "summary": "I bought this game! Fear the Spotlight is a narrative driven horror puzzle adventure stealth game. Fear the Spotlight can now be played in Virtual Reality thanks to the FREE VR Mod from King EJ! Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/1959390/Fear_the_Spotlight/ FREE VR mod from King EJ here: https://g",
+   "image": "https://i2.ytimg.com/vi/inhKb-sZJTo/hqdefault.jpg",
+   "text": "Fear the Spotlight VR Mod - 1st or 3rd POV, Native Stereo, Head-Tracking, 6DOF Hands I bought this game! Fear the Spotlight is a narrative driven horror puzzle adventure stealth game. Fear the Spotlight can now be played in Virtual Reality thanks to the FREE VR Mod from King EJ! Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/1959390/Fear_the_Spotlight/ FREE VR mod from King EJ here: https://github.com/King-EJ/Fear-the-Spotlight-VR Please support King EJ @K1ngGamer24 by joining his YouTube channel here: https://www.youtube.com/@UCrZzZmyrX6kD41umpn4xd6w Join my Steam Curator Group, Can I VR It? Here: https://steamcommunity.com/groups/CIVRI",
+   "repos": [
+    "github:King-EJ/Fear-the-Spotlight-VR"
+   ],
+   "firstSeen": "2026-12-24T11:45:00.396Z"
+  },
+  {
+   "title": "Tiny Winterville VR Mod - Uni2VR Mod - Live Gameplay With Commentary on the Meta Quest 3 (PCVR)",
+   "url": "https://www.youtube.com/watch?v=NKcVyzH96Ic",
+   "date": "2026-12-24T02:27:37.000Z",
+   "source": "YouTube: FastLawyer",
+   "outlet": "YouTube: FastLawyer",
+   "summary": "Thank you to the developer for providing me a FREE Steam key through the Steam Curator Connect Program! Playing on the Meta Quest 3 using Virtual Desktop on my RTX 5090. Per the developer: \"Create your own little winter world in a cozy sandbox. Shape the snow, build with ice and wood, and decorate with trees, lanterns, and more. Bring your village to life with animals and fish, and enjoy watching ",
+   "image": "https://i3.ytimg.com/vi/NKcVyzH96Ic/hqdefault.jpg",
+   "text": "Tiny Winterville VR Mod - Uni2VR Mod - Live Gameplay With Commentary on the Meta Quest 3 (PCVR) Thank you to the developer for providing me a FREE Steam key through the Steam Curator Connect Program! Playing on the Meta Quest 3 using Virtual Desktop on my RTX 5090. Per the developer: \"Create your own little winter world in a cozy sandbox. Shape the snow, build with ice and wood, and decorate with trees, lanterns, and more. Bring your village to life with animals and fish, and enjoy watching your creation come together.\" You can purchase game on Steam here: https://store.steampowered.com/app/5646260/Tiny_Winterville/ Please join my Steam Curator Group here: https://steamcommunity.com/groups/Oculus_WMR",
+   "repos": [],
+   "firstSeen": "2026-12-24T11:45:00.396Z"
+  },
+  {
+   "title": "Kitsune Emulator Gets a BIG Update! Tons More Rare Arcade Games Emulate",
+   "url": "https://www.youtube.com/watch?v=dkwCsrlQrf4",
+   "date": "2026-12-24T02:00:30.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica We all love retro gaming emulation and we all love some of the rarest retro games around...so there is a new emulator out now called Kitsune emulator which runs a ton of hard to emulate games! Teknoparrot added some of these recently too but for people that don't want to subscribe to Teknoparrot and still want rare game emulation...ch",
+   "image": "https://i1.ytimg.com/vi/dkwCsrlQrf4/hqdefault.jpg",
+   "text": "Kitsune Emulator Gets a BIG Update! Tons More Rare Arcade Games Emulate SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica We all love retro gaming emulation and we all love some of the rarest retro games around...so there is a new emulator out now called Kitsune emulator which runs a ton of hard to emulate games! Teknoparrot added some of these recently too but for people that don't want to subscribe to Teknoparrot and still want rare game emulation...check it out! Now with a TON of new games that emulate well! Konami Cobra, Taito Type X...and more! and its NOT a recomp or decomp haha Grab it here: https://github.com/tsukina123/kitsune-releases Sub to spacerock! https://www.youtube.com/channel/UCGSpgYdRSbvTDvqYjeBs4Yw Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica You can follow us at IG : ChicagoGameCollector , or join our Discord Server : https://discord.gg/ufTAfzqZYS VGE",
+   "repos": [
+    "github:tsukina123/kitsune-releases"
+   ],
+   "firstSeen": "2026-12-24T11:45:00.396Z"
+  },
+  {
    "title": "Analogue Super Nt+ First Impressions LIVE! The Ultimate SNES FPGA Console?",
    "url": "https://www.youtube.com/watch?v=MWRW1dW8od4",
    "date": "2026-12-23T22:04:26.000Z",
