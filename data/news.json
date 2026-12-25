@@ -1,6 +1,86 @@
 {
  "articles": [
   {
+   "title": "Warhammer 40,000: Rogue Trader VR Performance / New VR Mod with First Person Mode / PCVR",
+   "url": "https://www.youtube.com/watch?v=57uoaKz2lxQ",
+   "date": "2026-12-25T11:00:13.000Z",
+   "source": "YouTube: NotAGameAddict",
+   "outlet": "YouTube: NotAGameAddict",
+   "summary": "00:00 - VR gameplay 02:26 - Radial menu 04:08 - Fight mode 08:53 - First person mode 13:11 - VR gameplay with FPS overlay 17:12 - VR settings Warhammer 40K: Rogue Trader VR mod was made by Beren5556 - https://github.com/Beren5556/W40KRT_VR-Downloads Warhammer 40,000: Rogue Trader - https://store.steampowered.com/app/2186680/Warhammer_40000_Rogue_Trader/",
+   "image": "https://i2.ytimg.com/vi/57uoaKz2lxQ/hqdefault.jpg",
+   "text": "Warhammer 40,000: Rogue Trader VR Performance / New VR Mod with First Person Mode / PCVR 00:00 - VR gameplay 02:26 - Radial menu 04:08 - Fight mode 08:53 - First person mode 13:11 - VR gameplay with FPS overlay 17:12 - VR settings Warhammer 40K: Rogue Trader VR mod was made by Beren5556 - https://github.com/Beren5556/W40KRT_VR-Downloads Warhammer 40,000: Rogue Trader - https://store.steampowered.com/app/2186680/Warhammer_40000_Rogue_Trader/",
+   "repos": [
+    "github:Beren5556/W40KRT_VR-Downloads"
+   ],
+   "firstSeen": "2026-12-25T11:40:23.234Z"
+  },
+  {
+   "title": "Clamshell iBook G3 Gets Display Upgrade",
+   "url": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
+   "date": "2026-12-25T06:00:03.000Z",
+   "source": "Hackaday",
+   "outlet": "Hackaday",
+   "summary": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we're currently in, the 90s …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png",
+   "text": "Clamshell iBook G3 Gets Display Upgrade Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we're currently in, the 90s and early 2000s had a lot more color and flair than we're used to from phones to laptops to gaming systems. The classic example would be the Game Boy Color or Nintendo 64 and their clear, tinted plastic cases but also the iBooks and iMacs from the era which also had a wide range of color as well as distinctive and unique case shapes. [David] is a fan of the “clamshell” iBook from this era but wanted a more modern display instead of the 800×600 screen it shipped with . There's a lot of hardware shuffling going on in this build. [David] notes that versions of the G3 iBook with Firewire have been able to do this upgrade before now, but his lacks Firewire. On the flip side, these can accept a processor upgrade while the Firewire versions can't. Knowing that there are at least some versions of this laptop that allow for a display upgrade was the key to getting this to work, though. He was able to reverse engineer the ROM from working iBooks and figure out which parts control the graphics card, and then build a new ROM for his laptop that allow for the XGA upgrade. Of course the build wasn't that straightforward. It took him a number of years and a few false starts, including damaging some delicate wiring and going down some trails that didn't pay off immediate",
+   "repos": [],
+   "firstSeen": "2026-12-25T11:40:23.234Z"
+  },
+  {
+   "title": "Grand Theft Auto IV VR Performance / New Meta Quest Standalone VR Mod with 6DOF Motion Controls",
+   "url": "https://www.youtube.com/watch?v=ON6y1nEdI7c",
+   "date": "2026-12-25T05:47:12.000Z",
+   "source": "YouTube: NotAGameAddict",
+   "outlet": "YouTube: NotAGameAddict",
+   "summary": "00:00 - VR settings 02:38 - Manual steering 04:31 - Weapons usage 07:09 - VR gameplay with FPS overlay Note - This is a first public release of the mod. So expect bugs. Grand Theft Auto IV VR for Quest mod was made by dubrovskiy-yevhen-stakelogic - https://github.com/dubrovskiy-yevhen-stakelogic/gta4-quest Grand Theft Auto IV: The Complete Edition - https://store.steampowered.com/app/12210/Grand_T",
+   "image": "https://i4.ytimg.com/vi/ON6y1nEdI7c/hqdefault.jpg",
+   "text": "Grand Theft Auto IV VR Performance / New Meta Quest Standalone VR Mod with 6DOF Motion Controls 00:00 - VR settings 02:38 - Manual steering 04:31 - Weapons usage 07:09 - VR gameplay with FPS overlay Note - This is a first public release of the mod. So expect bugs. Grand Theft Auto IV VR for Quest mod was made by dubrovskiy-yevhen-stakelogic - https://github.com/dubrovskiy-yevhen-stakelogic/gta4-quest Grand Theft Auto IV: The Complete Edition - https://store.steampowered.com/app/12210/Grand_Theft_Auto_IV_The_Complete_Edition/",
+   "repos": [
+    "github:dubrovskiy-yevhen-stakelogic/gta4-quest"
+   ],
+   "firstSeen": "2026-12-25T11:40:23.234Z"
+  },
+  {
+   "title": "Sea of Stars: Sunset Edition VR Mod - 1st or 3rd Person POV, Native Stereo, Motion Controls",
+   "url": "https://www.youtube.com/watch?v=eH50rIHnZx4",
+   "date": "2026-12-25T03:17:19.000Z",
+   "source": "YouTube: FastLawyer",
+   "outlet": "YouTube: FastLawyer",
+   "summary": "I bought this game (it's currently FREE on Epic until tomorrow)! Sea of Stars is a turn-based RPG with beautiful pixel art. Sea of Stars can now be played in Virtual Reality thanks to the FREE VR Unity Flat2VR Mod Injector from King EJ! Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/1244090/Sea_of_Stars_Sunse",
+   "image": "https://i2.ytimg.com/vi/eH50rIHnZx4/hqdefault.jpg",
+   "text": "Sea of Stars: Sunset Edition VR Mod - 1st or 3rd Person POV, Native Stereo, Motion Controls I bought this game (it's currently FREE on Epic until tomorrow)! Sea of Stars is a turn-based RPG with beautiful pixel art. Sea of Stars can now be played in Virtual Reality thanks to the FREE VR Unity Flat2VR Mod Injector from King EJ! Played on the Meta Quest 3 using Virtual Desktop on my RTX 5090. You can purchase game on Steam here: https://store.steampowered.com/app/1244090/Sea_of_Stars_Sunset_Edition/ FREE King EJ Unity Flat2VR Mod Universal Injector from King EJ here: https://github.com/King-EJ/King-EJ-Unity-Flat2VR Please support King EJ @K1ngGamer24 by joining his YouTube channel here: https://www.youtube.com/@UCrZzZmyrX6kD41umpn4xd6w Join my Steam Curator Group, Can I VR It? Here: https://steamcommunity.com/groups/CIVRI",
+   "repos": [
+    "github:King-EJ/King-EJ-Unity-Flat2VR"
+   ],
+   "firstSeen": "2026-12-25T11:40:23.234Z"
+  },
+  {
+   "title": "Triforge’s Native PC Port of A Link to the Past Launches with Widescreen Mods",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkZwbHdmdTJSTXk3NHhfUUtqX3JJb2NvNThrRGJINDZCRXBhLUVwaUZoLTFhd2hLWTMwMGx4a1AzTjdGSTdJSm9aY25rMFRheWM5a1pnYjZ2cWFwU0ZQaElDOGxaelFydVhTMFBwWEpjWXB0VmQtYnVnZXVraU1mRA?oc=5",
+   "date": "2026-12-25T01:14:43.000Z",
+   "source": "Google News",
+   "outlet": "TechEBlog -",
+   "summary": "",
+   "image": null,
+   "text": "Triforge’s Native PC Port of A Link to the Past Launches with Widescreen Mods - TechEBlog - Triforge’s Native PC Port of A Link to the Past Launches with Widescreen Mods TechEBlog -",
+   "repos": [],
+   "firstSeen": "2026-12-25T11:40:23.234Z"
+  },
+  {
+   "title": "Area 51 VR performance / New VR Mod with 6DOF Motion Controls / Quest 3 + RTX 4080 Super",
+   "url": "https://www.youtube.com/watch?v=82VYlIJPZIg",
+   "date": "2026-12-25T01:14:32.000Z",
+   "source": "YouTube: NotAGameAddict",
+   "outlet": "YouTube: NotAGameAddict",
+   "summary": "00:00 - VR settings 00:50 - VR gameplay 09:47 - VR gameplay with FPS overlay Area 51 PCVR Mod was made by ExTraVR - https://github.com/ExTraVR/Area51-VR-Mod",
+   "image": "https://i1.ytimg.com/vi/82VYlIJPZIg/hqdefault.jpg",
+   "text": "Area 51 VR performance / New VR Mod with 6DOF Motion Controls / Quest 3 + RTX 4080 Super 00:00 - VR settings 00:50 - VR gameplay 09:47 - VR gameplay with FPS overlay Area 51 PCVR Mod was made by ExTraVR - https://github.com/ExTraVR/Area51-VR-Mod",
+   "repos": [
+    "github:ExTraVR/Area51-VR-Mod"
+   ],
+   "firstSeen": "2026-12-25T11:40:23.234Z"
+  },
+  {
    "title": "ATOMISWAVE MiSTer HUGE Update! 100% FPGA Core!",
    "url": "https://www.youtube.com/watch?v=vGHtdIWxAZk",
    "date": "2026-12-24T23:50:19.000Z",
@@ -21094,18 +21174,6 @@
    "text": "An unofficial PC port of Blue Dragon, a JRPG from the creators of Final Fantasy and Dragon Ball, is now available - Video Games Chronicle An unofficial PC port of Blue Dragon, a JRPG from the creators of Final Fantasy and Dragon Ball, is now available Video Games Chronicle",
    "repos": [],
    "firstSeen": "2026-10-31T14:36:47.862Z"
-  },
-  {
-   "title": "Trapped On Xbox For Almost Two Decades, Mistwalker's 'Blue Dragon' Is Getting An Unofficial PC Port This Week",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSFNTeGo1aG1YMFdqbVEwdDMxSmtoNkE3UVl4TlJLOVBucGVYSndVLUR4VE1kX2ZEZnZzdnRQdWkzcVZJaGhhbzdqM3ZWMF9JeGJxWEUtWGxpUHQwVVJzUWJyeFBSdGVNLTNiMmZDRjJRLXJpZ0pMWmRwbk1OYlpVZDdtRERodFNpZXJUMVJIQ0NIOW9oQmlLZFhOamlKc0hmd0Iyb09UYkhmZlFPdWRvZFNlWVVlWTRTT2M3V1hVT2JYdXlVUzU1Y05IdWlrWWJTQjZobGpvckcxTy1DREJJckNB?oc=5",
-   "date": "2026-08-27T07:00:00.000Z",
-   "source": "Google News",
-   "outlet": "Time Extension",
-   "summary": "",
-   "image": null,
-   "text": "Trapped On Xbox For Almost Two Decades, Mistwalker's 'Blue Dragon' Is Getting An Unofficial PC Port This Week - Time Extension Trapped On Xbox For Almost Two Decades, Mistwalker's 'Blue Dragon' Is Getting An Unofficial PC Port This Week Time Extension",
-   "repos": [],
-   "firstSeen": "2026-10-23T22:51:25.299Z"
   }
  ]
 }
