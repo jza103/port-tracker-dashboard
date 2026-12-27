@@ -1,7 +1,7 @@
 {
  "meta": {
   "seededAt": "2026-10-25T14:56:57.670Z",
-  "lastSearchAt": "2026-12-26T20:13:27.289Z"
+  "lastSearchAt": "2026-12-27T20:48:49.709Z"
  },
  "firstSeen": {
   "00-evan/shattered-pixel-dungeon": "2026-11-18T07:43:56.086Z",
@@ -3620,6 +3620,7 @@
   "meteo-dream/mf-community-edition": "2026-10-25T15:36:27.479Z",
   "metrist38/fefw-recomp": "2026-11-27T00:41:04.388Z",
   "mewheninamemyself/amazingspiderman2-quest-vr": "2026-12-20T14:40:49.733Z",
+  "mewheninamemyself/spiderman-webofshadows-quest-vr": "2026-12-27T20:48:49.709Z",
   "mezeporta/erupe": "2026-11-21T01:36:40.961Z",
   "mflr0/arkeyan-launcher": "2026-12-19T14:23:39.425Z",
   "mg1937/asc": "2026-10-23T22:46:33.769Z",
@@ -5460,6 +5461,7 @@
   "rndmnkiii/openfpga-nes-analogizer": "2026-10-25T15:56:57.670Z",
   "rndmnkiii/openfpga-pcengine-cd_analogizer": "2026-10-25T15:56:57.670Z",
   "rndmnkiii/openfpga-snes-analogizer": "2026-10-25T15:56:57.670Z",
+  "rndmnkiii/openfpga-system32": "2026-12-27T20:48:49.709Z",
   "rndmnkiii/pocketalphamission": "2026-10-25T15:56:57.670Z",
   "rndmnkiii/spacefish": "2026-12-20T14:40:49.733Z",
   "rndmnkiii/world-rally-2-pocket": "2026-12-20T14:40:49.733Z",
@@ -16751,6 +16753,35 @@
     "date": "2026-12-20T20:11:38.524Z"
    },
    "autoFollow": false
+  },
+  "mewheninamemyself/spiderman-webofshadows-quest-vr": {
+   "id": "mewheninamemyself/spiderman-webofshadows-quest-vr",
+   "name": "Spider Man Web Of Shadows Quest VR",
+   "game": "Spider Man Web Of Shadows Quest VR",
+   "categories": [
+    "Xbox 360",
+    "VR Ports"
+   ],
+   "type": "port",
+   "tags": [
+    "VR"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "MeWhenINameMyself/SpiderMan-WebOfShadows-Quest-VR"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "Spider-Man: Web of Shadows VR Performance / New VR Mod (Test Version) - 6DOF Motion Controls / PCVR",
+    "url": "https://www.youtube.com/watch?v=oFMVUugb7-k",
+    "source": "YouTube: NotAGameAddict",
+    "date": "2026-12-27T15:36:22.000Z"
+   },
+   "autoFollow": true
   },
   "mg1937/asc": {
    "id": "mg1937/asc",
