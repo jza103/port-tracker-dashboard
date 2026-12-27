@@ -1,6 +1,44 @@
 {
  "articles": [
   {
+   "title": "SEGA NAOMI MiSTer UPDATE! More Games Work!!",
+   "url": "https://www.youtube.com/watch?v=UImzGpR2l-Q",
+   "date": "2026-12-26T23:15:27.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.c",
+   "image": "https://i2.ytimg.com/vi/UImzGpR2l-Q/hqdefault.jpg",
+   "text": "SEGA NAOMI MiSTer UPDATE! More Games Work!! Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Ways to Support the Channel (some affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa Another update for Decoryah's SEGA NAOMI FPGA core on MiSTer! Build 20261224 brings 10 additional netboot games, performance improvements and a range of fixes. The latest additions include: - Chaos Field - Guilty Gear XX Slash - Psyvariar 2 - Rhythm Tengoku - SEGA Strike Fighter - Sports Jam - Tetris Kiwamemichi - Trigger Heart Exelica - Trizeal - Virtua Athletics There are also plenty of improvements to existing games and the core itself. **What's improved?** - MPEG/Sofdec videos now display correctly, although playback remains choppy. - Performance improvements of up to 10% in demanding 3D scenes. - Giga Wing 2 bullet graphics fixed. - Dolphin Blue's continue screen now displays correctly in 240p. - Trizeal's warning screen and title text ar",
+   "repos": [
+    "github:decoryah/Arcade-Naomi_MiSTer"
+   ],
+   "firstSeen": "2026-12-26T23:48:42.001Z"
+  },
+  {
+   "title": "This Bizarrely Unique Game is Absolutely Surreal in Virtual Reality...",
+   "url": "https://www.youtube.com/watch?v=yCknh9rG27o",
+   "date": "2026-12-26T22:47:32.000Z",
+   "source": "YouTube: TheReclusiveGamer",
+   "outlet": "YouTube: TheReclusiveGamer",
+   "summary": "One of the best looking games I've played in awhile whether flat or in virtual reality...too bad I'm too stupid to know how to play it correctly though lol I'm having a difficult time understanding the inventory...I'm probably going to have to play the game flat for awhile until I get a grasp of the game's mechanics...shoutout to the developer for this title,he did a great job...a link to his game",
+   "image": "https://i2.ytimg.com/vi/yCknh9rG27o/hqdefault.jpg",
+   "text": "This Bizarrely Unique Game is Absolutely Surreal in Virtual Reality... One of the best looking games I've played in awhile whether flat or in virtual reality...too bad I'm too stupid to know how to play it correctly though lol I'm having a difficult time understanding the inventory...I'm probably going to have to play the game flat for awhile until I get a grasp of the game's mechanics...shoutout to the developer for this title,he did a great job...a link to his game is down below. #Chordosis #VR #HorrorGames #VirtualReality #MetaQuest3 #PCVR #UEVR #Praydog Chordosis : https://adamdubigames.itch.io/chordosis",
+   "repos": [],
+   "firstSeen": "2026-12-26T23:48:42.001Z"
+  },
+  {
+   "title": "Did Recomps and Decomps Make Emulation Obsolete? You Asked!",
+   "url": "https://www.youtube.com/watch?v=mQp1gK9IJtk",
+   "date": "2026-12-26T22:00:35.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica! 2026 was an absolutely epic year in retro gaming AND modern gaming and while recomps, decomps and PC source ports stole the show a bit...emulation in 2026 was still a thing! But you keep asking me....is emulation obsolete? Did recomps kill emulation? Well...lets discuss! Because Recomp Launcher, Quiver Launcher and Decomp Buddy DID h",
+   "image": "https://i2.ytimg.com/vi/mQp1gK9IJtk/hqdefault.jpg",
+   "text": "Did Recomps and Decomps Make Emulation Obsolete? You Asked! SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica! 2026 was an absolutely epic year in retro gaming AND modern gaming and while recomps, decomps and PC source ports stole the show a bit...emulation in 2026 was still a thing! But you keep asking me....is emulation obsolete? Did recomps kill emulation? Well...lets discuss! Because Recomp Launcher, Quiver Launcher and Decomp Buddy DID have a stacked line up of recomps and decomp ports this year after all! Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica VGE",
+   "repos": [],
+   "firstSeen": "2026-12-26T23:48:42.001Z"
+  },
+  {
    "title": "You Are The Grinch in The Grinch: Christmas Adventures VR Mod - Uni2VR Mod - Meta Quest 3 (PCVR)",
    "url": "https://www.youtube.com/watch?v=aoxRpWUDBd8",
    "date": "2026-12-26T20:10:00.000Z",
