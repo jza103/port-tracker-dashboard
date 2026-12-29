@@ -1,6 +1,70 @@
 {
  "articles": [
   {
+   "title": "Paper Mario: The Thousand Year Door Decomp Ported to PS Vita",
+   "url": "https://www.youtube.com/watch?v=lwo7MO9UKqc",
+   "date": "2026-12-29T02:00:36.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica A Paper Mario: The Thousand Year Door PC port / Paper Mario: The Thousand Year Door Recomp is out now! More Nintendo PC ports! yay...and now its on the PlayStation Vita! Enough about the Twilight Princess PC port Dusklight and Courage Reborn (ok both are epic and I will talk more about Zelda PC port fun soon)...it's time for a Super P",
+   "image": "https://i1.ytimg.com/vi/lwo7MO9UKqc/hqdefault.jpg",
+   "text": "Paper Mario: The Thousand Year Door Decomp Ported to PS Vita SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica A Paper Mario: The Thousand Year Door PC port / Paper Mario: The Thousand Year Door Recomp is out now! More Nintendo PC ports! yay...and now its on the PlayStation Vita! Enough about the Twilight Princess PC port Dusklight and Courage Reborn (ok both are epic and I will talk more about Zelda PC port fun soon)...it's time for a Super Paper Mario recomp! Because as far as new Mario games go Nintendo has given us NO info...so let's have another Nintendo PC port instead! Check it out here: youll have to find it yourself - Love VGE and maybe try my Discord Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica VGE https://discord.gg/kGAAtVywE",
+   "repos": [],
+   "firstSeen": "2026-12-29T03:04:20.422Z"
+  },
+  {
+   "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
+   "url": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+   "date": "2026-12-29T00:00:01.000Z",
+   "source": "Hackaday",
+   "outlet": "Hackaday",
+   "summary": "The 40th Chaos Communication Congress (40c3) is on, and interesting talks are starting to roll in. On day one, [Daniel von Kirschten] and [maxdos] dropped their work on the closed-source …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/40c3-2680-eng-deu-fra-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3-hd-mp4-shot0004.jpg",
+   "text": "40c3: Liberating Distance Measurement on the ESP32-C3 The 40th Chaos Communication Congress (40c3) is on, and interesting talks are starting to roll in. On day one, [Daniel von Kirschten] and [maxdos] dropped their work on the closed-source internals of the ESP32-C3’s WiFi stack that enables direct access to the Fine Timing Measurement (FTM) data in WiFi packets . An FTM measurement starts when one unit sends out an FTM packet with a timestamp, the other unit receives it and acknowledges with its own timestamp. The FTM firmware then works out the distance between them and returns an estimated distance. For simple applications, and unauthenticated point-to-point measurements, that might be enough. But you could do a lot more if you had access to the underlying timestamps, and that’s what this work gets you. The FTM data is timestamped to nano-second resolution, which should allow you to figure out distances by time-of-flight down to about 30 cm (1 ft) resolution. More interesting than point-to-point, you could listen in promiscuous mode and use many receivers with known locations and the time difference of arrival at each one to implement indoor localization. The demo in the talk takes advantage of being able to timestamp arbitrary payloads, and implements an Apple-watchesque secure proximity-based unlock system. All of this is open-source, and ready for you to play around with so have at it. They are working on reverse engineering the internals of other chips’ FTM implementat",
+   "repos": [
+    "github:tum-itsec/timestamps-unchained"
+   ],
+   "firstSeen": "2026-12-29T03:04:20.422Z"
+  },
+  {
+   "title": "Someone AI-SLOPPED Street Fighter II Champion Edition... And I Kinda LOVE IT!",
+   "url": "https://www.youtube.com/watch?v=igew5XzisGg",
+   "date": "2026-12-28T22:41:20.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.c",
+   "image": "https://i2.ytimg.com/vi/igew5XzisGg/hqdefault.jpg",
+   "text": "Someone AI-SLOPPED Street Fighter II Champion Edition... And I Kinda LOVE IT! Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Ways to Support the Channel (some affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa Someone AI-SLOPPED Street Fighter II Champion Edition... and I'm kinda loving it! Let's be clear: the original Street Fighter II Champion Edition can never be replaced. Its classic pixel graphics, character designs and arcade presentation are absolutely brilliant, and that's exactly what makes the original game so special. But it's certainly interesting seeing what happens when you give this legendary fighting game a modern visual makeover using AI-assisted graphics. This project takes the familiar Street Fighter II Champion Edition experience and gives it an impressive HD visual upgrade, with redesigned character sprites, enhanced backgrounds, dynamic lighting and new visual details. What's particularly inter",
+   "repos": [],
+   "firstSeen": "2026-12-29T03:04:20.422Z"
+  },
+  {
+   "title": "A Preservation WIN! Play EVERY Recomp and Decomp! Decomp Buddy Preserves LOST Recomps",
+   "url": "https://www.youtube.com/watch?v=JlrQsTx3fSw",
+   "date": "2026-12-28T22:00:30.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica We have so many N64 recomps and N64 PC ports along with Xbox 360 recompilations and many recomps and PC ports in the works along with Twilight Princess Duslkight and many others...but finding all the files and setting it all up can be a chore! So here comes Decomp Buddy to go along with Quiver Launcher and Recomp Launcher to the rescu",
+   "image": "https://i3.ytimg.com/vi/JlrQsTx3fSw/hqdefault.jpg",
+   "text": "A Preservation WIN! Play EVERY Recomp and Decomp! Decomp Buddy Preserves LOST Recomps SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica We have so many N64 recomps and N64 PC ports along with Xbox 360 recompilations and many recomps and PC ports in the works along with Twilight Princess Duslkight and many others...but finding all the files and setting it all up can be a chore! So here comes Decomp Buddy to go along with Quiver Launcher and Recomp Launcher to the rescue in place and don't let its name fool you...it supports more than just decomps! and with its preservation angle...all the lost and DMCA recomps are back! NOTE: this is JUST a launcher! You have to use your legally owned games as no launcher ever supplies them! Here you go: https://github.com/TanookiStudios/decomp-buddy Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica You can follow us at IG : ChicagoGameCollector , or join our Discord Server : https://discord.gg/DjcrGc9 VGE",
+   "repos": [
+    "github:TanookiStudios/decomp-buddy"
+   ],
+   "firstSeen": "2026-12-29T03:04:20.422Z"
+  },
+  {
+   "title": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding weeks-long waits for traditional logistics supply chains",
+   "url": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains",
+   "date": "2026-12-28T20:30:49.000Z",
+   "source": "Tom's Hardware",
+   "outlet": "Tom's Hardware",
+   "summary": "The high seas aren't the first place you might expect to find a 3D printer, but the US Navy is highlighting how it's deploying the technology to cut down wait times for key parts from weeks to hours.",
+   "image": "https://cdn.mos.cms.futurecdn.net/6B9atSPUgJTnryVjt52B8S-1920-80.jpg",
+   "text": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding weeks-long waits for traditional logistics supply chains Anybody who has tried 3D printing is aware of the tech's sensitivity to bumps, jostles, and vibrations, so a warship isn't the first place you'd expect to find a printer. But a new report released by the U.S. Navy highlights how the workshop on board the USS Makin Island makes vital parts available far more quickly than traditional land-based supply chains would allow. According to the Navy, the workshop on the Wasp-class assault ship allows engineering teams to create replacement parts in a matter of hours, rather than waiting weeks for a supplier order. The report calls that capability especially useful for fixing \"niche components that may be difficult to obtain through traditional supply channels.\" The capability to make parts on board would seem to have obvious benefits for getting around supplier issues and avoiding unscheduled port calls that might not be possible during an operation. The Navy says its fabrication specialists first assess the safety and time-savings of using a 3D-printed part, then perform reverse-engineering, CNC-machining, printing, and finishing. \"If we can manufacture that component aboard the ship, we can potentially eliminate weeks of waiting and get equipment operational sooner,\" says Gunnery Sergeant Samuel Mangerini. He goes on to add that the ship's w",
+   "repos": [],
+   "firstSeen": "2026-12-29T03:04:20.422Z"
+  },
+  {
    "title": "Chrono Trigger finally has the unofficial PC port I've always wanted, complete with 60fps and widescreen support",
    "url": "https://www.xda-developers.com/chrono-trigger-finally-has-unofficial-pc-port-ive-always-wanted-60fps-widescreen-support/",
    "date": "2026-12-28T18:32:50.000Z",
