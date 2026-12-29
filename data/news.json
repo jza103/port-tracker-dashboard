@@ -1,6 +1,106 @@
 {
  "articles": [
   {
+   "title": "ARMORED CORE VI FIRES OF RUBICON / New VR Mod with Cockpit View and 6DOF Motion Controls / PCVR",
+   "url": "https://www.youtube.com/watch?v=gmIdDTx6U80",
+   "date": "2026-12-29T12:00:07.000Z",
+   "source": "YouTube: NotAGameAddict",
+   "outlet": "YouTube: NotAGameAddict",
+   "summary": "00:00 - VR gameplay 08:24 - VR gameplay with FPS overlay 14:50 - VR settings 16:53 - Moving arms 17:16 - Launcher overview ARMORED CORE VI VR MOD was made by momotori01 - https://github.com/momotori01/ARMORED-CORE-VI-VR-MOD ARMORED CORE™ VI FIRES OF RUBICON™ - https://store.steampowered.com/app/1888160/ARMORED_CORE_VI_FIRES_OF_RUBICON/",
+   "image": "https://i4.ytimg.com/vi/gmIdDTx6U80/hqdefault.jpg",
+   "text": "ARMORED CORE VI FIRES OF RUBICON / New VR Mod with Cockpit View and 6DOF Motion Controls / PCVR 00:00 - VR gameplay 08:24 - VR gameplay with FPS overlay 14:50 - VR settings 16:53 - Moving arms 17:16 - Launcher overview ARMORED CORE VI VR MOD was made by momotori01 - https://github.com/momotori01/ARMORED-CORE-VI-VR-MOD ARMORED CORE™ VI FIRES OF RUBICON™ - https://store.steampowered.com/app/1888160/ARMORED_CORE_VI_FIRES_OF_RUBICON/",
+   "repos": [
+    "github:momotori01/ARMORED-CORE-VI-VR-MOD"
+   ],
+   "firstSeen": "2026-12-29T12:51:35.623Z"
+  },
+  {
+   "title": "Left 4 Dead 2 VR Performance / New Quest Standalone VR mod with 6DOF Motion Controls / Quest 3",
+   "url": "https://www.youtube.com/watch?v=6pyRMWsBQpI",
+   "date": "2026-12-29T09:55:20.000Z",
+   "source": "YouTube: NotAGameAddict",
+   "outlet": "YouTube: NotAGameAddict",
+   "summary": "00:00 - Game launch 00:25 - VR gameplay 09:31 - VR gameplay with FPS overlay l4d2 vr standalone mod was made by Charliebear31 - https://github.com/Charliebear31/l4d2-vr-standalone Left 4 Dead 2 - https://store.steampowered.com/app/550/Left_4_Dead_2/",
+   "image": "https://i3.ytimg.com/vi/6pyRMWsBQpI/hqdefault.jpg",
+   "text": "Left 4 Dead 2 VR Performance / New Quest Standalone VR mod with 6DOF Motion Controls / Quest 3 00:00 - Game launch 00:25 - VR gameplay 09:31 - VR gameplay with FPS overlay l4d2 vr standalone mod was made by Charliebear31 - https://github.com/Charliebear31/l4d2-vr-standalone Left 4 Dead 2 - https://store.steampowered.com/app/550/Left_4_Dead_2/",
+   "repos": [
+    "github:Charliebear31/l4d2-vr-standalone"
+   ],
+   "firstSeen": "2026-12-29T12:51:35.623Z"
+  },
+  {
+   "title": "SAS 2.5 update speeds up the unofficial PC port of GTA VI on graphics cards. AMD Radeon RX 9000",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkE2Y0lzZi1RTXlsUEVLano1RXFiTVlWbW9qY1oxaFY4NWIwYXZ2REpjTlFMSl9PTFlTU0RBNW43YzlLN0gtRkZnc21oRGVFN2lRR3ZsMTBWZ25PcEc3SU9RSXNmX2UyWXR5eUZHM2hVRlVwTE5RSHFNRHJTMEIxTV85UklYVlpuVHRLdnRtdzRLeFYxTkZqTTRRWGo0aHBZa3Y5azRPcllCLUhSUWVGRWItWEp6YkZGd1BMSEVtT3ZiQQ?oc=5",
+   "date": "2026-12-29T09:49:57.000Z",
+   "source": "Google News",
+   "outlet": "GameGPU",
+   "summary": "",
+   "image": null,
+   "text": "SAS 2.5 update speeds up the unofficial PC port of GTA VI on graphics cards. AMD Radeon RX 9000 - GameGPU SAS 2.5 update speeds up the unofficial PC port of GTA VI on graphics cards. AMD Radeon RX 9000 GameGPU",
+   "repos": [],
+   "firstSeen": "2026-12-29T12:51:35.623Z"
+  },
+  {
+   "title": "PS3-Exclusive Killzone 3 Gets Unofficial PC Port",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVFkyUlBYcC11OG81cFFZQm14RmdCRVNkS0ZBdk1ROXZ4QUJxUkRPemlkQlFucUwwalBvWFVVZHBETnlTdE5pWUZlNUN1OXJ6ZEV5YUhtbzUwU3hjN1pwZnRHSjVGdi01ekYwc0RKZWpUMWJBcFNhNDVLQjl0QlNLZXdYZERabzRLa2VWTA?oc=5",
+   "date": "2026-12-29T09:35:37.000Z",
+   "source": "Google News",
+   "outlet": "DSOGaming",
+   "summary": "",
+   "image": null,
+   "text": "PS3-Exclusive Killzone 3 Gets Unofficial PC Port - DSOGaming PS3-Exclusive Killzone 3 Gets Unofficial PC Port DSOGaming",
+   "repos": [],
+   "firstSeen": "2026-12-29T12:51:35.623Z"
+  },
+  {
+   "title": "Resistance: Fall of Man Gets Native PC Port From Modder Simon3Sarkis, Running at Up to 240 FPS on PC With NVIDIA DLSS, HDR, and Ultrawide Support",
+   "url": "https://wccftech.com/resistance-fall-of-man-native-pc-port-240-fps-dlss/",
+   "date": "2026-12-29T09:30:00.000Z",
+   "source": "Wccftech",
+   "outlet": "Wccftech",
+   "summary": "The first game in Insomniac's Resistance shooter series, 2006's Resistance: Fall of Man, is now playable on PC thanks to a static recompilation and subsequent native PC port uploaded to GitHub by modder Simon3Sarkis. This port is a native PC application running on a Vulkan renderer, so it has nothing to do with emulation, though it does support saves made while playing the game via RPCS3. As usual",
+   "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Resistance-Fall-of-Man-PC-HD-1456x819.jpeg",
+   "text": "Resistance: Fall of Man Gets Native PC Port From Modder Simon3Sarkis, Running at Up to 240 FPS on PC With NVIDIA DLSS, HDR, and Ultrawide Support The first game in Insomniac's Resistance shooter series, 2006's Resistance: Fall of Man, is now playable on PC thanks to a static recompilation and subsequent native PC port uploaded to GitHub by modder Simon3Sarkis. This port is a native PC application running on a Vulkan renderer, so it has nothing to do with emulation, though it does support saves made while playing the game via RPCS3. As usual with these ports, you'll need your own legal copy, and specifically the European edition BCES00001. This Resistance: Fall of Man project is fully featured, offering Steam Deck and Linux support, extensive support [&hellip;] Read full article at https://wccftech.com/resistance-fall-of-man-native-pc-port-240-fps-dlss/",
+   "repos": [],
+   "firstSeen": "2026-12-29T12:51:35.623Z"
+  },
+  {
+   "title": "Resistance: Fall of Man Gets Native PC Port From Modder Simon3Sarkis, Running at Up to 240 FPS on PC With NVIDIA DLSS, HDR, and Ultrawide Support",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6R3FDazUtSDVfa0JqMU1XekJoM1FYRWI0ZWgxaVFNU3VkUkhPaW1oSm50bE5aeDFNRW80V1I1NmVNVWFEVjNkVTl1cmZYSGZFV1N0emI3QlRRR0xCXzZZSmtaNEFPbHhYVWU0a29PT01wMk1jX0dmTGNKMVrSAYIBQVVfeXFMT1BuVnRHZndScU4wcHVJeW5hbXhoOWg0NTZJcktoRWg1UlVYYy1DSHVLZ3UyTDVYRWlCaURUYV9GTHh1b1ozT1BKc1IzRmF1RlBLWEtsalZFZjVRQ3NaVDZlaDloQ0JxZFR0c2UyVDlMeDFBZDJfLUt1Q3dmc21ZdlNFQQ?oc=5",
+   "date": "2026-12-29T09:30:00.000Z",
+   "source": "Google News",
+   "outlet": "Wccftech",
+   "summary": "",
+   "image": null,
+   "text": "Resistance: Fall of Man Gets Native PC Port From Modder Simon3Sarkis, Running at Up to 240 FPS on PC With NVIDIA DLSS, HDR, and Ultrawide Support - Wccftech Resistance: Fall of Man Gets Native PC Port From Modder Simon3Sarkis, Running at Up to 240 FPS on PC With NVIDIA DLSS, HDR, and Ultrawide Support Wccftech",
+   "repos": [],
+   "firstSeen": "2026-12-29T12:51:35.623Z"
+  },
+  {
+   "title": "Unofficial PC port of GTA VI Tequila 0.8.2 received 3x and 4x frame rates for GeForce RTX 20 and 30",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRmMzWko4bWhjMnZNV283LU1UMzBRM0hCcVptUHZ4RHl4SS1vSmFZUTdPTHFTblFKcnRabC11UFBua1JYWVZTb1RvYlUzV3NYeEJVT3piNFp5RWJJNmNRa1U5TXlrcE4wSTNQVlhzU3FPc3RGdzJla3JrNjNfdHdqazZHaVdGNXItNUJleU13M2ZyMTRTaTFJQXR2SmlaTEV6X0ItaUMxdExjMFh3Ulh2cDd5X055TXc2UU1LYUw3aGlfSWNrNHh3SFRTZ2RkN3BseXc?oc=5",
+   "date": "2026-12-29T09:17:20.000Z",
+   "source": "Google News",
+   "outlet": "GameGPU",
+   "summary": "",
+   "image": null,
+   "text": "Unofficial PC port of GTA VI Tequila 0.8.2 received 3x and 4x frame rates for GeForce RTX 20 and 30 - GameGPU Unofficial PC port of GTA VI Tequila 0.8.2 received 3x and 4x frame rates for GeForce RTX 20 and 30 GameGPU",
+   "repos": [],
+   "firstSeen": "2026-12-29T12:51:35.623Z"
+  },
+  {
+   "title": "Ghost of Yotei Gets Unofficial PC Port With DLSS and Ray Tracing Support",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10M2RNMVZDemhTY2REekh2SGVSbUxBUFpkakNVWjJkbzlVSFA0ZTVNSUloQ29TdlY3Y2JwcHVLRjkxeVRUcThNY2hQNXoxY3BpUGt4aW0yV0t6MDJjTVhrc19lel9NMlR6N1E?oc=5",
+   "date": "2026-12-29T06:22:45.000Z",
+   "source": "Google News",
+   "outlet": "Beebom",
+   "summary": "",
+   "image": null,
+   "text": "Ghost of Yotei Gets Unofficial PC Port With DLSS and Ray Tracing Support - Beebom Ghost of Yotei Gets Unofficial PC Port With DLSS and Ray Tracing Support Beebom",
+   "repos": [],
+   "firstSeen": "2026-12-29T12:51:35.623Z"
+  },
+  {
    "title": "Paper Mario: The Thousand Year Door Decomp Ported to PS Vita",
    "url": "https://www.youtube.com/watch?v=lwo7MO9UKqc",
    "date": "2026-12-29T02:00:36.000Z",
@@ -27,6 +127,18 @@
    "firstSeen": "2026-12-29T03:04:20.422Z"
   },
   {
+   "title": "Fan-made PC port of PS5 exclusive Ghost of Yōtei offers DLSS and ray tracing but still has many bugs",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcjlDcEtHZjJXZG5xczhvTXB3aDFzb1Vrb0QtcE9fOFllOER5UFpBOHVSWlBuc1U5d2dKRHBPdGw5UjFiRGJZWVI3V2RwUlhsQ1I0VEVndkh4QW5Eb3loc1dUUkk4MW5GOFZXTFN1ZklGclNicnhBbnRQeUZZREZIcnBKRkk0bHIxSV9aYjcwaWtIbFh0X24wZUdqMWticGlsdW9ocFZrcktvT1dsOE1hVVY3TkZRbm1YZHJqM2l4d0pSOF9fZzMtZWxqcE9mMmJ2U0t3bzhFS0VXZ2gtbFI4?oc=5",
+   "date": "2026-12-28T23:05:00.000Z",
+   "source": "Google News",
+   "outlet": "Notebookcheck",
+   "summary": "",
+   "image": null,
+   "text": "Fan-made PC port of PS5 exclusive Ghost of Yōtei offers DLSS and ray tracing but still has many bugs - Notebookcheck Fan-made PC port of PS5 exclusive Ghost of Yōtei offers DLSS and ray tracing but still has many bugs Notebookcheck",
+   "repos": [],
+   "firstSeen": "2026-12-29T12:51:35.623Z"
+  },
+  {
    "title": "Someone AI-SLOPPED Street Fighter II Champion Edition... And I Kinda LOVE IT!",
    "url": "https://www.youtube.com/watch?v=igew5XzisGg",
    "date": "2026-12-28T22:41:20.000Z",
@@ -37,6 +149,18 @@
    "text": "Someone AI-SLOPPED Street Fighter II Champion Edition... And I Kinda LOVE IT! Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Ways to Support the Channel (some affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa Someone AI-SLOPPED Street Fighter II Champion Edition... and I'm kinda loving it! Let's be clear: the original Street Fighter II Champion Edition can never be replaced. Its classic pixel graphics, character designs and arcade presentation are absolutely brilliant, and that's exactly what makes the original game so special. But it's certainly interesting seeing what happens when you give this legendary fighting game a modern visual makeover using AI-assisted graphics. This project takes the familiar Street Fighter II Champion Edition experience and gives it an impressive HD visual upgrade, with redesigned character sprites, enhanced backgrounds, dynamic lighting and new visual details. What's particularly inter",
    "repos": [],
    "firstSeen": "2026-12-29T03:04:20.422Z"
+  },
+  {
+   "title": "GTA 6 Vodka Continued Expands Unofficial PC Port",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CYmJTa3hOdkx0aFZySUdRSFNueFhlT1ZIWFl3djhmYWZqMGYyNElLWktDQUhSMmdGckZwVFBFT1NDUHVPcFV4QUdCY0RRYVFoUWtxMHFTVTRLbXpTUngyc0NyRQ?oc=5",
+   "date": "2026-12-28T22:31:00.000Z",
+   "source": "Google News",
+   "outlet": "Peradaban.id",
+   "summary": "",
+   "image": null,
+   "text": "GTA 6 Vodka Continued Expands Unofficial PC Port - Peradaban.id GTA 6 Vodka Continued Expands Unofficial PC Port Peradaban.id",
+   "repos": [],
+   "firstSeen": "2026-12-29T12:51:35.623Z"
   },
   {
    "title": "A Preservation WIN! Play EVERY Recomp and Decomp! Decomp Buddy Preserves LOST Recomps",
@@ -63,6 +187,42 @@
    "text": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding weeks-long waits for traditional logistics supply chains Anybody who has tried 3D printing is aware of the tech's sensitivity to bumps, jostles, and vibrations, so a warship isn't the first place you'd expect to find a printer. But a new report released by the U.S. Navy highlights how the workshop on board the USS Makin Island makes vital parts available far more quickly than traditional land-based supply chains would allow. According to the Navy, the workshop on the Wasp-class assault ship allows engineering teams to create replacement parts in a matter of hours, rather than waiting weeks for a supplier order. The report calls that capability especially useful for fixing \"niche components that may be difficult to obtain through traditional supply channels.\" The capability to make parts on board would seem to have obvious benefits for getting around supplier issues and avoiding unscheduled port calls that might not be possible during an operation. The Navy says its fabrication specialists first assess the safety and time-savings of using a 3D-printed part, then perform reverse-engineering, CNC-machining, printing, and finishing. \"If we can manufacture that component aboard the ship, we can potentially eliminate weeks of waiting and get equipment operational sooner,\" says Gunnery Sergeant Samuel Mangerini. He goes on to add that the ship's w",
    "repos": [],
    "firstSeen": "2026-12-29T03:04:20.422Z"
+  },
+  {
+   "title": "The unofficial PC port of Grand Theft Auto VI has received a modification featuring the DoorDash courier job.",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOXlpcFR1MHVCd2FpV29saVIwdXQxakVGck9ZQVhlbVJoM0lEZjdkbVI1TWloMjBTeWZPMmM5R21hVm12d2k2WnlSUmhPdEpSS1MxS09XSjlCUUd2bEMzaEs4a1FyZEZIZFdfeld1QzhXRTR6VTJjX3dxZmJvLWNVWFA1VWxPb3RyRHlCTzA1Uk5hWHd2WFE0S0JtOVYyaDRKcmktOEJqZWJVMnVwM2Vzc2hmdGFZOFpNYzB2c0dzVjI?oc=5",
+   "date": "2026-12-28T20:21:10.000Z",
+   "source": "Google News",
+   "outlet": "GameGPU",
+   "summary": "",
+   "image": null,
+   "text": "The unofficial PC port of Grand Theft Auto VI has received a modification featuring the DoorDash courier job. - GameGPU The unofficial PC port of Grand Theft Auto VI has received a modification featuring the DoorDash courier job. GameGPU",
+   "repos": [],
+   "firstSeen": "2026-12-29T12:51:35.623Z"
+  },
+  {
+   "title": "Ratchet & Clank 3 gets a native PC port with 14000 updated ray-traced textures. Vulkan",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdDQtZ1dpcm1WYW4za3ZzXzlkbVpaNFlGQzB1TWJtVE1pVFlOc25GdWlVTnRxT0ZmeGgzbTQ5TTNxMEdQYUNJYXhwZlJaQkNVTkhsU2ctZWdhSTFUOHZ3b3h2ckdpT1RaLXZUZEFyVS1ObDV6ekNxLTlrTEMtY0NkdjFzUUlSS21vXzc0eVlmQVpoMG1DX1VjQ1c3TmxFTXZpanZsUTE0N0lsY21fTl90R3lCNA?oc=5",
+   "date": "2026-12-28T20:04:12.000Z",
+   "source": "Google News",
+   "outlet": "GameGPU",
+   "summary": "",
+   "image": null,
+   "text": "Ratchet & Clank 3 gets a native PC port with 14000 updated ray-traced textures. Vulkan - GameGPU Ratchet & Clank 3 gets a native PC port with 14000 updated ray-traced textures. Vulkan GameGPU",
+   "repos": [],
+   "firstSeen": "2026-12-29T12:51:35.623Z"
+  },
+  {
+   "title": "Developer Claims GTA VI Code Recompiled to C; Graphics Translation Still Pending",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSG5DSXBHakVqanVvQ290S2NjbG04ZnlpZElPT1BIelRHZUMyRk45U3NKeVhNeWg4UGN6RGFiaXdBUkxtZk01MExNZ0pnVGhyWUUxTXM5RkRSWUhlMUxIOFF5a1dsUmMzRi1RajVseS03M0VpbUw2c1BnV0FBb1loNjBhNHdwcE5wd2xxb3JleEZVdktMTGJ4X2dwSVJBSHdOeXdEclJ5V1EwOVVtNF91VmtlVGdzVUZu?oc=5",
+   "date": "2026-12-28T18:37:09.000Z",
+   "source": "Google News",
+   "outlet": "Windows Forum",
+   "summary": "",
+   "image": null,
+   "text": "Developer Claims GTA VI Code Recompiled to C; Graphics Translation Still Pending - Windows Forum Developer Claims GTA VI Code Recompiled to C; Graphics Translation Still Pending Windows Forum",
+   "repos": [],
+   "firstSeen": "2026-12-29T12:51:35.623Z"
   },
   {
    "title": "Chrono Trigger finally has the unofficial PC port I've always wanted, complete with 60fps and widescreen support",
@@ -180,14 +340,14 @@
    "firstSeen": "2026-12-28T19:15:31.916Z"
   },
   {
-   "title": "Harry Potter VR update (Hogwart's Legacy)",
+   "title": "Harry Potter VR is so fun now! (Hogwart's Legacy)",
    "url": "https://www.youtube.com/watch?v=rXDWm-Ovqxs",
    "date": "2026-12-28T15:55:28.000Z",
    "source": "YouTube: LunchAndVR",
    "outlet": "YouTube: LunchAndVR",
    "summary": "Hogwart's Legacy in VR is so freaking fun! It has voice command, motion controls, and flying in VR. It feels so cool to walk around Hogwarts and seeing every detail up close. Works with Hogwart's Legacy on Steam, Gamepass or Epic The VR mod by Jbusfield: https://github.com/jbusfield/HL_UEVR Played on Quest 3, Virtual Desktop, Ultra 80hz PC: 4090 13900K 64ram Graphics Settings: Medium, DLSS Balance",
    "image": "https://i3.ytimg.com/vi/rXDWm-Ovqxs/hqdefault.jpg",
-   "text": "Harry Potter VR update (Hogwart's Legacy) Hogwart's Legacy in VR is so freaking fun! It has voice command, motion controls, and flying in VR. It feels so cool to walk around Hogwarts and seeing every detail up close. Works with Hogwart's Legacy on Steam, Gamepass or Epic The VR mod by Jbusfield: https://github.com/jbusfield/HL_UEVR Played on Quest 3, Virtual Desktop, Ultra 80hz PC: 4090 13900K 64ram Graphics Settings: Medium, DLSS Balanced 0:00 Intro 0:35 Voice Spells 1:12 Flying 4:10 Hogwarts 7:25 How To Install Music by Luis Humanoide: https://www.youtube.com/watch?v=-erW0o1pXDE _ Thanks for coming! Appreciate you dropping by here, you're a cool person. If you want to stay around, I do all things VR & gaming related. (lunch included) Lunch's Discounts/affiliates here: https://linktr.ee/lunchandvr On this LunchAndVR YouTube Channel you'll always find the latest VR gameplay, PCVR mods, and honest virtual reality hardware reviews across the best headsets like the Meta Quest 3, Meta Quest 3S, Pimax Crystal Super, Steam Frame, and PSVR2. We dive deep into flat-to-VR modding using Praydog's UEVR injector, OpenXR, and custom 6DOF conversions for massive games like Hogwarts Legacy VR (HL_UEVR by Jbusfield), Queen's Domain VR, The Witcher 3 VR, Ghost of Tsushima VR, GTA V VR, Cyberpunk 2077 VR, Titanfall 2 VR, Bodycam VR, DOOM VR, Gunman Contracts, Resident Evil, Mount & Blade II: Bannerlord, Spider-Man Miles Morales VR, Elden Ring VR, and classic retro ports like Mario Kart Wii VR ",
+   "text": "Harry Potter VR is so fun now! (Hogwart's Legacy) Hogwart's Legacy in VR is so freaking fun! It has voice command, motion controls, and flying in VR. It feels so cool to walk around Hogwarts and seeing every detail up close. Works with Hogwart's Legacy on Steam, Gamepass or Epic The VR mod by Jbusfield: https://github.com/jbusfield/HL_UEVR Played on Quest 3, Virtual Desktop, Ultra 80hz PC: 4090 13900K 64ram Graphics Settings: Medium, DLSS Balanced 0:00 Intro 0:35 Voice Spells 1:12 Flying 4:10 Hogwarts 7:25 How To Install Music by Luis Humanoide: https://www.youtube.com/watch?v=-erW0o1pXDE _ Thanks for coming! Appreciate you dropping by here, you're a cool person. If you want to stay around, I do all things VR & gaming related. (lunch included) Lunch's Discounts/affiliates here: https://linktr.ee/lunchandvr On this LunchAndVR YouTube Channel you'll always find the latest VR gameplay, PCVR mods, and honest virtual reality hardware reviews across the best headsets like the Meta Quest 3, Meta Quest 3S, Pimax Crystal Super, Steam Frame, and PSVR2. We dive deep into flat-to-VR modding using Praydog's UEVR injector, OpenXR, and custom 6DOF conversions for massive games like Hogwarts Legacy VR (HL_UEVR by Jbusfield), Queen's Domain VR, The Witcher 3 VR, Ghost of Tsushima VR, GTA V VR, Cyberpunk 2077 VR, Titanfall 2 VR, Bodycam VR, DOOM VR, Gunman Contracts, Resident Evil, Mount & Blade II: Bannerlord, Spider-Man Miles Morales VR, Elden Ring VR, and classic retro ports like Mario Kart",
    "repos": [
     "github:jbusfield/HL_UEVR"
    ],
@@ -22200,18 +22360,6 @@
     "github:NotGodlikeUwU/Silent-Hill-3-VR-Mod"
    ],
    "firstSeen": "2026-10-25T15:36:27.479Z"
-  },
-  {
-   "title": "Play Donkey Kong 64 Like Never Before In This Promising Native PC Port Made Without The Use Of GenAI",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOV9nOWEtOXFqSGJMVmtPWlluV01WLThGUmt2aGZhNzd2ZzdJQUU1Z0hYOGNNZWhRMnllcV94TlN2Q25IVjhNbHkteHB5ekJWMFlBNDRmSkRCN2NGZ3BPeVRxUS1teGtnb2hBajNET0lOS2VNdzkxRWVLTU40eXJjbk9YeHlzRDNRamZ1Z1ctYVJmVXoxMWsxMFlPZWJycXVTSXh2cGI4LXF2VFdwdzFkczlJdjhVUF9jaTRPUFNkSXlMQjNNOWpyc2FRdS12U2tEdVF0X1FVNTdrTms?oc=5",
-   "date": "2026-08-31T07:00:00.000Z",
-   "source": "Google News",
-   "outlet": "Time Extension",
-   "summary": "",
-   "image": null,
-   "text": "Play Donkey Kong 64 Like Never Before In This Promising Native PC Port Made Without The Use Of GenAI - Time Extension Play Donkey Kong 64 Like Never Before In This Promising Native PC Port Made Without The Use Of GenAI Time Extension",
-   "repos": [],
-   "firstSeen": "2026-10-23T22:31:18.891Z"
   }
  ]
 }

@@ -31905,7 +31905,7 @@
   ]
  },
  "quiver": {
-  "updatedAt": "2026-12-29T03:04:20.422Z",
+  "updatedAt": "2026-12-29T12:51:35.623Z",
   "projects": [
    {
     "id": "thefixinhixon/splosionmanrecomp",
@@ -32618,7 +32618,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v5.0.1.ports.12",
+    "catalogVersion": "v5.0.1.ports.13",
     "links": [
      {
       "label": "Quiver",
@@ -33050,7 +33050,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.5.8",
+    "catalogVersion": "v0.5.10",
     "links": [
      {
       "label": "Quiver",
@@ -33707,6 +33707,7 @@
     "developer": "Onepiecefreak-s-Recompilations",
     "targets": [
      "Linux",
+     "macOS",
      "Windows"
     ],
     "catalogVersion": "v1.2.0",
@@ -35319,36 +35320,6 @@
     ]
    },
    {
-    "id": "afterglow/afterglow",
-    "aliases": [
-     "quiver:the-duskbloods-afterglow"
-    ],
-    "name": "Afterglow",
-    "game": "The Duskbloods",
-    "categories": [
-     "Other"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "Afterglow/afterglow"
-    },
-    "description": "Afterglow is a PC port of The Duskbloods that converts the game into a native Linux or Windows program and supports controllers and ultrawide monitors.",
-    "developer": "Duskbluds",
-    "targets": [],
-    "catalogVersion": "v0.0.0-d64333b",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/the-duskbloods-afterglow"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/470f44965e2ab0477d10-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
     "id": "sp00nznet/afterlife-recomp",
     "aliases": [
      "quiver:afterlife-afterlife-static-recompilation"
@@ -35666,7 +35637,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v1.2.0",
+    "catalogVersion": "v1.2.1",
     "links": [
      {
       "label": "Quiver",
@@ -36192,7 +36163,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v1.3.3",
+    "catalogVersion": "v1.3.4",
     "links": [
      {
       "label": "Quiver",
@@ -37800,7 +37771,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.3.0",
+    "catalogVersion": "v0.3.1",
     "links": [
      {
       "label": "Quiver",
@@ -38760,7 +38731,7 @@
     "targets": [
      "macOS"
     ],
-    "catalogVersion": "v0.3.21",
+    "catalogVersion": "v0.3.22-test1",
     "links": [
      {
       "label": "Quiver",
@@ -38825,7 +38796,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.6.1",
+    "catalogVersion": "v0.7.0",
     "links": [
      {
       "label": "Quiver",
@@ -39260,6 +39231,39 @@
     ]
    },
    {
+    "id": "vorvek/ascent-dtu",
+    "aliases": [
+     "quiver:descent-to-undermountain-ascent-dtu"
+    ],
+    "name": "ASCENT-DTU",
+    "game": "Descent to Undermountain",
+    "categories": [
+     "PC"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "vorvek/ASCENT-DTU"
+    },
+    "description": "ASCENT-DTU is a PC port of Descent to Undermountain with bugfixes and improvements like gamepad support and a new renderer.",
+    "developer": "vorvek",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v1.2",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/descent-to-undermountain-ascent-dtu"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/03ae77a12bb0bb79da44-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "sergiomanzur/ashfords-halberd",
     "aliases": [
      "quiver:resident-evil-code-veronica-x-ashford-s-halberd"
@@ -39520,39 +39524,6 @@
     ]
    },
    {
-    "id": "captainj-sparrow/astral-chain-pc-recomp",
-    "aliases": [
-     "quiver:astral-chain-astral-chain-recomp"
-    ],
-    "name": "Astral Chain Recomp",
-    "game": "Astral Chain",
-    "categories": [
-     "Nintendo Switch"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "captainj-sparrow/astral-chain-pc-recomp"
-    },
-    "description": "Astral Chain Recomp is a native PC port of Astral Chain for Windows that supports custom resolutions and anisotropic texture filtering.",
-    "developer": "captainj-sparrow",
-    "targets": [
-     "Windows",
-     "Linux"
-    ],
-    "catalogVersion": "1.25.1",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/astral-chain-astral-chain-recomp"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/98250ab0399e4cc86445-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
     "id": "puddz/astralchain-pc",
     "aliases": [
      "quiver:astral-chain-astralchain-pc"
@@ -39735,7 +39706,7 @@
     "targets": [
      "Linux"
     ],
-    "catalogVersion": "v0.1.0-testing.6",
+    "catalogVersion": "",
     "links": [
      {
       "label": "Quiver",
@@ -40165,7 +40136,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.1.2",
+    "catalogVersion": "v1.1.3",
     "links": [
      {
       "label": "Quiver",
@@ -40199,7 +40170,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -40326,7 +40297,7 @@
      "host": "github",
      "path": "SomeoneIsWorking/avpe"
     },
-    "description": "AVPE is a PC port of Aliens Versus Predator: Extinction (PS2) for Linux and Windows.\n\n- Missions at 60 fps, with 30 selectable\n- Wide screens, sharper textures, new light and soft mist (light and mist need Vulkan)\n- Redrawn command bars and sharp menus at the window's resolution\n- Mouse and keyboard with keys you can set, or a controller, with prompts for the one in use\n- Quick saves\n\nYou need your own copy of the USA edition (SLUS-20147) as a disc image. No PS2 BIOS is needed and no game files are included.\n\nThe Windows version is new and has only been played under Wine on Linux, not on a Windows PC. No real controller has been tried yet, only simulated ones.",
+    "description": "AVPE is a PC port of Aliens Versus Predator: Extinction (PS2) for Linux, Windows and Mac.\n\n- Missions at 60 fps, with 30 selectable\n- Wide screens, sharper textures, new light and soft mist (light and mist need Vulkan)\n- Redrawn command bars and sharp menus at the window's resolution\n- Mouse and keyboard with keys you can set, or a controller, with prompts for the one in use\n- Quick saves\n- Less stutter: effects are prepared while the game starts\n\nYou need your own copy of the USA edition (SLUS-20147) as a disc image. No PS2 BIOS is needed and no game files are included.\n\nThe Windows version was tested under Wine on Linux; players run it on Windows 11. No real controller has been tried yet, only simulated ones.\n\nThe Mac version needs Apple silicon (M1 or newer) and macOS 11 or newer. It was tested on one M2 only, in the first Marine mission. At the first start macOS stops the app: open System Settings > Privacy & Security and click Open Anyway beside AVPE.",
     "developer": "SomeoneIsWorking",
     "targets": [
      "Linux",
@@ -41057,7 +41028,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.4.0",
+    "catalogVersion": "v0.3.10",
     "links": [
      {
       "label": "Quiver",
@@ -41644,7 +41615,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.20",
+    "catalogVersion": "v0.1.21",
     "links": [
      {
       "label": "Quiver",
@@ -41874,7 +41845,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.4.0",
+    "catalogVersion": "v0.4.1",
     "links": [
      {
       "label": "Quiver",
@@ -41938,7 +41909,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.4.0",
+    "catalogVersion": "v0.4.1",
     "links": [
      {
       "label": "Quiver",
@@ -42071,7 +42042,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -42269,7 +42240,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "preview-502",
+    "catalogVersion": "preview-503",
     "links": [
      {
       "label": "Quiver",
@@ -42663,7 +42634,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.3.1",
+    "catalogVersion": "v0.3.2",
     "links": [
      {
       "label": "Quiver",
@@ -42964,6 +42935,39 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/be396a1143659eccf87d-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "killer1500nw/beasts-and-bumpkins-definitive-edition",
+    "aliases": [
+     "quiver:beasts-bumpkins-beasts-bumpkins-definitive-edition"
+    ],
+    "name": "Beasts & Bumpkins: Definitive Edition",
+    "game": "Beasts & Bumpkins",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "killer1500nw/beasts-and-bumpkins-definitive-edition"
+    },
+    "description": "Beasts & Bumpkins: Definitive Edition is a fan-made recompilation of Beasts & Bumpkins for Windows and Linux with multiplayer and restored content.",
+    "developer": "killer1500nw",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v1.1.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/beasts-bumpkins-beasts-bumpkins-definitive-edition"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/5e29a29e9f6da6c94d3c-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -43604,7 +43608,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.3.3",
+    "catalogVersion": "v0.4.1",
     "links": [
      {
       "label": "Quiver",
@@ -44300,7 +44304,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "V3",
+    "catalogVersion": "V4",
     "links": [
      {
       "label": "Quiver",
@@ -46043,39 +46047,6 @@
     ]
    },
    {
-    "id": "linkssy2/bodycount-more-bodies-edition",
-    "aliases": [
-     "quiver:bodycount-bodycount-more-bodies-edition"
-    ],
-    "name": "Bodycount: More Bodies Edition",
-    "game": "Bodycount",
-    "categories": [
-     "Xbox 360"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "linkssy2/Bodycount-More-Bodies-Edition"
-    },
-    "description": "Play all 17 missions in the campaign or chase high scores in Bodycount Mode. More Bodies Edition is a native PC port by linkssy2 for Windows and Linux. It adds mouse aiming, rebindable controls, an adjustable field of view, ultrawide support and an unlocked frame rate. Press F10 to track 41 local achievements in the RexLiveless Guide.",
-    "developer": "linkssy2",
-    "targets": [
-     "Linux",
-     "Windows"
-    ],
-    "catalogVersion": "v0.1.3",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/bodycount-bodycount-more-bodies-edition"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/0a794bd112ca1d76f0a6-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
     "id": "nikolaygorb/bodycountrecomp",
     "aliases": [
      "quiver:bodycount-bodycountrecomp"
@@ -46818,7 +46789,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.9.3-beta",
+    "catalogVersion": "v0.9.4-beta",
     "links": [
      {
       "label": "Quiver",
@@ -47082,7 +47053,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "builder-v0.5.17-mali-test.1",
+    "catalogVersion": "builder-v0.5.17-vulkan-test.1",
     "links": [
      {
       "label": "Quiver",
@@ -47283,7 +47254,7 @@
      "Android",
      "Linux"
     ],
-    "catalogVersion": "v0.3.45",
+    "catalogVersion": "v0.3.46",
     "links": [
      {
       "label": "Quiver",
@@ -47385,6 +47356,40 @@
      {
       "label": "Quiver",
       "url": "https://quiverlauncher.com/apps/breath-of-fire-iv-breathoffire4-recomp"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/e3225ff7d6b86dc85651-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "rages4calm/breathoffire4psxrecomp",
+    "aliases": [
+     "quiver:breath-of-fire-iv-breathoffire4psxrecomp"
+    ],
+    "name": "BreathOfFire4PSXRecomp",
+    "game": "Breath of Fire IV",
+    "categories": [
+     "PlayStation"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "rages4calm/BreathOfFire4PSXRecomp"
+    },
+    "description": "BreathOfFire4PSXRecomp is a native PC port of Breath of Fire IV for Windows, Linux and Android with features like widescreen, sharper 3D and smooth motion.",
+    "developer": "rages4calm",
+    "targets": [
+     "Android",
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.2.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/breath-of-fire-iv-breathoffire4psxrecomp"
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/e3225ff7d6b86dc85651-capsule.webp",
@@ -48693,8 +48698,8 @@
     "description": "bustinout-recomp is a native PC port of The Sims: Bustin' Out for Windows and Linux that uses no emulator.",
     "developer": "julian-perge",
     "targets": [
-     "Linux",
-     "Windows"
+     "Windows",
+     "Linux"
     ],
     "catalogVersion": "v0.1.0-jp.4",
     "links": [
@@ -48992,7 +48997,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v15zzzg",
+    "catalogVersion": "v15zzzh",
     "links": [
      {
       "label": "Quiver",
@@ -49317,7 +49322,8 @@
     "description": "Calypso is a Windows port of Twisted Metal 2012 that runs the game natively on PC without an emulator and supports higher resolutions and frame rates.",
     "developer": "TheEvilMF",
     "targets": [
-     "Windows"
+     "Windows",
+     "Linux"
     ],
     "catalogVersion": "v1.1.7",
     "links": [
@@ -49645,10 +49651,10 @@
     "description": "CaptainToad--QilinRecomp is a native PC port of Captain Toad: Treasure Tracker for Windows, Linux, macOS, and Android.",
     "developer": "Qilin1066",
     "targets": [
-     "Android",
      "Linux",
      "macOS",
-     "Windows"
+     "Windows",
+     "Android"
     ],
     "catalogVersion": "v0.6.1",
     "links": [
@@ -50796,7 +50802,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "2026-12-28",
+    "catalogVersion": "2026-12-29",
     "links": [
      {
       "label": "Quiver",
@@ -50831,7 +50837,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "cdda-experimental-2026-12-28-2256",
+    "catalogVersion": "cdda-experimental-2026-12-29-0647",
     "links": [
      {
       "label": "Quiver",
@@ -52255,6 +52261,36 @@
     ]
    },
    {
+    "id": "jeff-strutb/chronotrigger",
+    "aliases": [
+     "quiver:chrono-trigger-chronotrigger"
+    ],
+    "name": "chronotrigger",
+    "game": "Chrono Trigger",
+    "categories": [
+     "SNES"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "jeff-strutb/chronotrigger"
+    },
+    "description": "Chrono Trigger is a bit-exact decompilation of the Super Nintendo game, available for Windows, macOS, and Linux.",
+    "developer": "Jeffrey Wilbur, Strut B, LLC",
+    "targets": [],
+    "catalogVersion": "",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/chrono-trigger-chronotrigger"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/5c275d7d12e04f301dfe-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "tidegear/chuchu-rocket-re-nyastered",
     "aliases": [
      "quiver:chuchu-rocket-chuchu-rocket-re-nyastered"
@@ -53201,7 +53237,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -53230,7 +53266,9 @@
     },
     "description": "Codename: Tenka — Recompiled is a native PC port of the PlayStation game Codename: Tenka with mouselook, widescreen, and high resolutions.",
     "developer": "valpamp",
-    "targets": [],
+    "targets": [
+     "Windows"
+    ],
     "catalogVersion": "v0.2.1",
     "links": [
      {
@@ -53963,39 +54001,6 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/91cf7f2fa5dbba0f9319-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
-    "id": "linkssy2/condemned-2-bloodshot-bloodier-edition",
-    "aliases": [
-     "quiver:condemned-2-bloodshot-condemned-2-bloodshot-bloodier-edition"
-    ],
-    "name": "Condemned 2 Bloodshot: Bloodier Edition",
-    "game": "Condemned 2: Bloodshot",
-    "categories": [
-     "Xbox 360"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "linkssy2/Condemned-2-Bloodshot-Bloodier-Edition"
-    },
-    "description": "Condemned 2 Bloodshot: Bloodier Edition is a native PC recompilation of Condemned 2 Bloodshot with mouse and keyboard controls and PC graphics settings.",
-    "developer": "linkssy2",
-    "targets": [
-     "Linux",
-     "Windows"
-    ],
-    "catalogVersion": "v0.5.1",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/condemned-2-bloodshot-condemned-2-bloodshot-bloodier-edition"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/4460037d96c898e77597-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -55140,7 +55145,7 @@
      "Windows",
      "iOS"
     ],
-    "catalogVersion": "v0.8.1",
+    "catalogVersion": "v0.8.3",
     "links": [
      {
       "label": "Quiver",
@@ -55176,7 +55181,7 @@
      "Windows",
      "iOS"
     ],
-    "catalogVersion": "v0.8.1",
+    "catalogVersion": "v0.8.3",
     "links": [
      {
       "label": "Quiver",
@@ -55212,7 +55217,7 @@
      "Windows",
      "iOS"
     ],
-    "catalogVersion": "v0.8.1",
+    "catalogVersion": "v0.8.3",
     "links": [
      {
       "label": "Quiver",
@@ -55322,39 +55327,6 @@
     ]
    },
    {
-    "id": "linkssy2/crackdown-the-agency-edition",
-    "aliases": [
-     "quiver:crackdown-crackdown-the-agency-edition"
-    ],
-    "name": "Crackdown: The Agency Edition",
-    "game": "Crackdown",
-    "categories": [
-     "Xbox 360"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "linkssy2/Crackdown-The-Agency-Edition"
-    },
-    "description": "Crackdown The Agency Edition is a native PC port of Crackdown for Windows and Linux with mouse and keyboard controls and PC graphics settings.",
-    "developer": "linkssy2",
-    "targets": [
-     "Linux",
-     "Windows"
-    ],
-    "catalogVersion": "v0.1.7",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/crackdown-crackdown-the-agency-edition"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/396373378c7c763bd326-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
     "id": "kirianl/craftedrecomp",
     "aliases": [
      "quiver:yoshi-s-crafted-world-craftedrecomp"
@@ -55374,7 +55346,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.3.2",
+    "catalogVersion": "v0.4.0",
     "links": [
      {
       "label": "Quiver",
@@ -55475,7 +55447,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.3.10",
+    "catalogVersion": "v0.3.11",
     "links": [
      {
       "label": "Quiver",
@@ -56722,7 +56694,7 @@
      "Windows",
      "iOS"
     ],
-    "catalogVersion": "v0.8.0",
+    "catalogVersion": "v0.8.2",
     "links": [
      {
       "label": "Quiver",
@@ -56982,7 +56954,7 @@
     "targets": [
      "Linux"
     ],
-    "catalogVersion": "v0.9.0",
+    "catalogVersion": "v1.0.0",
     "links": [
      {
       "label": "Quiver",
@@ -57220,6 +57192,40 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/36ee43b3f94d54900ad5-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "laeresh/csvm",
+    "aliases": [
+     "quiver:crimson-skies-csvm"
+    ],
+    "name": "CSVM",
+    "game": "Crimson Skies: High Road to Revenge",
+    "categories": [
+     "PC"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "Laeresh/CSVM"
+    },
+    "description": "CSVM is a fan-made remake engine for Crimson Skies that plays the original game using your own legally-owned game files and supports PC VR.",
+    "developer": "Laeresh",
+    "targets": [
+     "Linux",
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "v0.9.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/crimson-skies-csvm"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/5595e976d5aad3612da1-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -58969,39 +58975,6 @@
     ]
    },
    {
-    "id": "linkssy2/darkwatchdarkeredition",
-    "aliases": [
-     "quiver:darkwatch-darkwatch-darker-edition"
-    ],
-    "name": "Darkwatch: Darker Edition",
-    "game": "Darkwatch",
-    "categories": [
-     "Xbox"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "linkssy2/DarkwatchDarkerEdition"
-    },
-    "description": "Darkwatch: Darker Edition is a Windows PC port of the Xbox game Darkwatch with native Direct3D 12 rendering and optional restored HD menus.",
-    "developer": "linkssy2",
-    "targets": [
-     "Windows",
-     "Linux"
-    ],
-    "catalogVersion": "v0.9.2",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/darkwatch-darkwatch-darker-edition"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/289c310ac6860ee7e999-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
     "id": "davidjoffe/dave_gnukem",
     "aliases": [
      "quiver:dave-gnukem"
@@ -59702,7 +59675,7 @@
     "description": "Dead or Alive 4 Online is a Windows native PC port of Dead or Alive 4.",
     "developer": "dwreckgg",
     "targets": [],
-    "catalogVersion": "alpha-v0.4.48",
+    "catalogVersion": "alpha-v0.4.49",
     "links": [
      {
       "label": "Quiver",
@@ -60395,6 +60368,39 @@
      {
       "label": "Quiver",
       "url": "https://quiverlauncher.com/apps/def-jam-vendetta-def-jam-vendetta-recompiled"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/33d8e7ba40a6302287b6-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "mechplaysgames/def-jam-vendetta-remix-public",
+    "aliases": [
+     "quiver:def-jam-vendetta-def-jam-vendetta-remix"
+    ],
+    "name": "Def Jam Vendetta Remix",
+    "game": "Def Jam Vendetta",
+    "categories": [
+     "PlayStation 2"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "mechplaysgames/Def-Jam-Vendetta-Remix-Public"
+    },
+    "description": "Def Jam Vendetta Remix is a native PC port of Def Jam Vendetta for Windows and Linux with higher resolutions and smoother frame rates.",
+    "developer": "mechplaysgames",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.2.9-test",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/def-jam-vendetta-def-jam-vendetta-remix"
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/33d8e7ba40a6302287b6-capsule.webp",
@@ -62715,7 +62721,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "1.8.0",
+    "catalogVersion": "1.8.1",
     "links": [
      {
       "label": "Quiver",
@@ -62748,7 +62754,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v1.0.71",
+    "catalogVersion": "v1.0.72",
     "links": [
      {
       "label": "Quiver",
@@ -64049,6 +64055,38 @@
     ]
    },
    {
+    "id": "astromaddie/dk64-vr",
+    "aliases": [
+     "quiver:donkey-kong-64-donkey-kong-64-vr"
+    ],
+    "name": "Donkey Kong 64 VR",
+    "game": "Donkey Kong 64",
+    "categories": [
+     "Nintendo 64"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "astromaddie/dk64-vr"
+    },
+    "description": "Donkey Kong 64 VR is a port of Donkey Kong 64 for Steam Frame that adds native OpenXR stereo mode with tracked stereo gameplay and a 3D cinema for cutscenes.",
+    "developer": "astromaddie",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v0.1.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/donkey-kong-64-donkey-kong-64-vr"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/a038d1056cec51840f15-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "edremix/donkey-kong-arcade-pc-port",
     "aliases": [
      "quiver:donkey-kong-donkey-kong-arcade-pc-port"
@@ -64404,6 +64442,38 @@
     ]
    },
    {
+    "id": "nightsightproductions/doom-1-2-recomp",
+    "aliases": [
+     "quiver:doom-doom-ii-doom-doom-ii-recomp"
+    ],
+    "name": "DOOM + DOOM II Recomp",
+    "game": "DOOM + DOOM II",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "NightSightProductions/DOOM-1-2-Recomp"
+    },
+    "description": "DOOM + DOOM II Recomp is a native Apple Silicon port of DOOM + DOOM II built by recompiling the original Windows release to run on macOS with Metal graphics.",
+    "developer": "NightSightProductions",
+    "targets": [
+     "macOS"
+    ],
+    "catalogVersion": "v1.0.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/doom-doom-ii-doom-doom-ii-recomp"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/22e77ea921ad19517161-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "atsb/doom64ex-plus",
     "aliases": [
      "quiver:doom-64-doom-64-ex"
@@ -64462,6 +64532,38 @@
      {
       "label": "Quiver",
       "url": "https://quiverlauncher.com/apps/doom-eternal-doom-eternal-mobile"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/eb22b89aa1a6e2646224-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "nightsightproductions/doom-eternal-recomp",
+    "aliases": [
+     "quiver:doom-eternal-doom-eternal-recomp"
+    ],
+    "name": "DOOM Eternal Recomp",
+    "game": "DOOM Eternal",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "NightSightProductions/DOOM-Eternal-Recomp"
+    },
+    "description": "DOOM Eternal Recomp is a native Apple Silicon port of DOOM Eternal that translates the game's Windows executable to C and compiles it for macOS using the Metal renderer.",
+    "developer": "NightSightProductions",
+    "targets": [
+     "macOS"
+    ],
+    "catalogVersion": "v1.1.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/doom-eternal-doom-eternal-recomp"
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/eb22b89aa1a6e2646224-capsule.webp",
@@ -65177,7 +65279,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "widescreen-preview-1",
+    "catalogVersion": "widescreen-xbox-update",
     "links": [
      {
       "label": "Quiver",
@@ -65455,6 +65557,38 @@
     ]
    },
    {
+    "id": "isaaki87/dq8-nativerecomp",
+    "aliases": [
+     "quiver:dragon-quest-viii-dq8-native-recomp"
+    ],
+    "name": "DQ8 Native Recomp",
+    "game": "Dragon Quest VIII: Journey of the Cursed King",
+    "categories": [
+     "PlayStation 2"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "Isaaki87/DQ8-NativeRecomp"
+    },
+    "description": "DQ8 Native Recomp is a PC port of Dragon Quest VIII for PlayStation 2 that statically recompiles the game to run natively on Windows.",
+    "developer": "Isaaki87",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v0.0.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/dragon-quest-viii-dq8-native-recomp"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/2296306be280f722e4b1-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "sinan-karakaya/dq8-recompiled",
     "aliases": [
      "quiver:dragon-quest-viii-journey-of-the-cursed-king-dq8recomp"
@@ -65476,7 +65610,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "9042b5c",
+    "catalogVersion": "496e32b",
     "links": [
      {
       "label": "Quiver",
@@ -65511,7 +65645,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.2.1",
+    "catalogVersion": "v1.2.2",
     "links": [
      {
       "label": "Quiver",
@@ -66361,7 +66495,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.3.4",
+    "catalogVersion": "v0.3.5",
     "links": [
      {
       "label": "Quiver",
@@ -66393,7 +66527,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -67120,7 +67254,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.5.1",
+    "catalogVersion": "v0.5.2",
     "links": [
      {
       "label": "Quiver",
@@ -67331,6 +67465,38 @@
     ]
    },
    {
+    "id": "omkr/ducktales-the-quest-for-gold-dos-recompilation",
+    "aliases": [
+     "quiver:ducktales-the-quest-for-gold-ducktales-the-quest-for-gold-dos-native-port"
+    ],
+    "name": "DuckTales: The Quest for Gold (DOS) – native port",
+    "game": "DuckTales: The Quest for Gold",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "OMKR/DuckTales-The-Quest-for-Gold-Dos-Recompilation"
+    },
+    "description": "DuckTales: The Quest for Gold (DOS) – native port is a PC port of the 1990 DOS game DuckTales: The Quest for Gold that can optionally use Amiga graphics and sound.",
+    "developer": "OMKR",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v.0.9.6",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/ducktales-the-quest-for-gold-ducktales-the-quest-for-gold-dos-native-port"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/a7272b80f11f5b743038-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "ozymandias81/dnf2001-leakozyrepo",
     "aliases": [
      "quiver:duke-nukem-forever-2001"
@@ -67484,7 +67650,7 @@
      "Linux",
      "Android"
     ],
-    "catalogVersion": "v1.0.904",
+    "catalogVersion": "staging-623ab1e445ec3803fa29058e12579c45f046247e-a4b41fd317ee",
     "links": [
      {
       "label": "Quiver",
@@ -68407,7 +68573,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.20",
+    "catalogVersion": "v1.21",
     "links": [
      {
       "label": "Quiver",
@@ -69102,7 +69268,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.17.51",
+    "catalogVersion": "v0.18.22",
     "links": [
      {
       "label": "Quiver",
@@ -69603,7 +69769,8 @@
     "targets": [
      "macOS",
      "Windows",
-     "Linux"
+     "Linux",
+     "Android"
     ],
     "catalogVersion": "macos-v1.5.2",
     "links": [
@@ -69780,6 +69947,39 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/c9f4380e90707c189d83-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "freeze-man-1/emerald-horn",
+    "aliases": [
+     "quiver:emerald-dragon-emerald-horn"
+    ],
+    "name": "Emerald Horn",
+    "game": "Emerald Dragon",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "freeze-man-1/Emerald-Horn"
+    },
+    "description": "Emerald Horn is a PC port of Emerald Dragon for PC Engine Super CD-ROM² that adds widescreen support, map features, and faster battles.",
+    "developer": "freeze-man-1",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v1.0.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/emerald-dragon-emerald-horn"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/9a2657093982b1c1ffdc-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -70530,7 +70730,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -70860,7 +71060,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.10.0",
+    "catalogVersion": "v0.13.0",
     "links": [
      {
       "label": "Quiver",
@@ -71293,7 +71493,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.7.63-beta",
+    "catalogVersion": "v0.7.64-beta",
     "links": [
      {
       "label": "Quiver",
@@ -71849,7 +72049,7 @@
      "Android",
      "Windows"
     ],
-    "catalogVersion": "snapshot-v1.13.1.20261228",
+    "catalogVersion": "snapshot-v1.13.1.20261229",
     "links": [
      {
       "label": "Quiver",
@@ -72124,6 +72324,39 @@
     ]
    },
    {
+    "id": "juansolo457/fear360-recomp",
+    "aliases": [
+     "quiver:f-e-a-r-f-e-a-r-360-recompiled"
+    ],
+    "name": "F.E.A.R. 360 Recompiled",
+    "game": "F.E.A.R.",
+    "categories": [
+     "Xbox 360"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "Juansolo457/fear360-recomp"
+    },
+    "description": "F.E.A.R. 360 Recompiled is a native PC port of F.E.A.R. 360 for Windows and Linux with higher resolutions and frame rates.",
+    "developer": "Juansolo457",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v1.7.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/f-e-a-r-f-e-a-r-360-recompiled"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/f0bf0338ed1847dd3f48-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "alyx-ml/f.e.a.r-macos",
     "aliases": [
      "quiver:f-e-a-r-f-e-a-r-macos"
@@ -72246,6 +72479,39 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/b26fd5282b65c5d88ddf-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "neuviemeporte/f15se2-ex",
+    "aliases": [
+     "quiver:f-15-strike-eagle-ii-f15se2-ex"
+    ],
+    "name": "F15SE2-EX",
+    "game": "F-15 Strike Eagle 2",
+    "categories": [
+     "PC"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "neuviemeporte/f15se2-ex"
+    },
+    "description": "F15SE2-EX is a PC port of F-15 Strike Eagle 2 that offers higher resolutions, widescreen support, and smoother frame rates.",
+    "developer": "neuviemeporte",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.9.8",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/f-15-strike-eagle-ii-f15se2-ex"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/3ce9094dd96013f0a42f-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -73295,6 +73561,40 @@
     ]
    },
    {
+    "id": "hcc35980-ai/fastfusion-recomp",
+    "aliases": [
+     "quiver:fast-fusion-fast-fusion-recomp"
+    ],
+    "name": "FAST Fusion Recomp",
+    "game": "FAST Fusion",
+    "categories": [
+     "Nintendo Switch"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "hcc35980-ai/FASTFusion-Recomp"
+    },
+    "description": "FAST Fusion Recomp is a native PC port of FAST Fusion for Windows, Android, and Linux, featuring 4K output, 120 FPS support, and auto accelerate.",
+    "developer": "hcc35980-ai",
+    "targets": [
+     "Android",
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v1.1.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/fast-fusion-fast-fusion-recomp"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/c0ef8d40ad3135f8827f-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "mrbaazzman/fastfivehd-native",
     "aliases": [
      "quiver:fast-five-the-movie-hd-fastfivehd-native"
@@ -73574,7 +73874,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.2.14",
+    "catalogVersion": "v0.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -73901,7 +74201,7 @@
     "targets": [
      "macOS"
     ],
-    "catalogVersion": "v0.6.36",
+    "catalogVersion": "v0.6.38",
     "links": [
      {
       "label": "Quiver",
@@ -74065,7 +74365,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.9.4",
+    "catalogVersion": "v0.9.5",
     "links": [
      {
       "label": "Quiver",
@@ -74073,6 +74373,40 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/7464f1ea57ef35441ff7-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "louisvarley/ffers",
+    "aliases": [
+     "quiver:frontier-first-encounters-ffe-rs"
+    ],
+    "name": "ffe-rs",
+    "game": "Frontier: First Encounters",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "louisvarley/ffers"
+    },
+    "description": "ffe-rs is a native Rust reimplementation of Frontier: First Encounters for Windows, Linux, and macOS with optional improvements and modern controls.",
+    "developer": "louisvarley",
+    "targets": [
+     "macOS",
+     "Windows",
+     "Linux"
+    ],
+    "catalogVersion": "v0.9.30",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/frontier-first-encounters-ffe-rs"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/eee35eadb4345ca509a7-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -74239,6 +74573,38 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/b308227ee7ae67680fa2-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "squall1904/ffx-recomp",
+    "aliases": [
+     "quiver:final-fantasy-x-ffx-recomp"
+    ],
+    "name": "ffx-recomp",
+    "game": "Final Fantasy X",
+    "categories": [
+     "PlayStation 2"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "Squall1904/ffx-recomp"
+    },
+    "description": "FFX Recomp is a native PC port of Final Fantasy X for PlayStation 2 that supports five languages and optional 60 FPS and HD graphics.",
+    "developer": "Squall1904",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v1.0.16",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/final-fantasy-x-ffx-recomp"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/751bcc0e303e6165e4de-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -75045,10 +75411,10 @@
     "description": "FireHearth is a Magic Knight Rayearth decompilation project for the Sega Saturn.",
     "developer": "DanimanX",
     "targets": [
-     "Android",
      "Linux",
      "macOS",
-     "Windows"
+     "Windows",
+     "Android"
     ],
     "catalogVersion": "v0.0.4",
     "links": [
@@ -75443,8 +75809,8 @@
     "developer": "Torisutan",
     "targets": [
      "Linux",
-     "macOS",
-     "Windows"
+     "Windows",
+     "macOS"
     ],
     "catalogVersion": "v0.4.1",
     "links": [
@@ -75454,6 +75820,39 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/853e116ef50ff07f308c-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "r2northstartools/flightcore",
+    "aliases": [
+     "quiver:flightcore"
+    ],
+    "name": "FlightCore",
+    "game": "Titanfall 2",
+    "categories": [
+     "PC"
+    ],
+    "type": "tool",
+    "repo": {
+     "host": "github",
+     "path": "R2NorthstarTools/FlightCore"
+    },
+    "description": "FlightCore is a port for Titanfall 2 that acts as an installer, updater, and mod-manager for Northstar.",
+    "developer": "R2NorthstarTools",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v3.2.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/flightcore"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/19866e3cdea6e2dbb855-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -77384,7 +77783,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.3.0",
+    "catalogVersion": "v1.3.0-no-avx2-test",
     "links": [
      {
       "label": "Quiver",
@@ -78806,7 +79205,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v2.0.0",
+    "catalogVersion": "v2.1.0",
     "links": [
      {
       "label": "Quiver",
@@ -79851,7 +80250,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.8.85",
+    "catalogVersion": "v0.8.89",
     "links": [
      {
       "label": "Quiver",
@@ -80727,7 +81126,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.1.10",
+    "catalogVersion": "v0.1.11",
     "links": [
      {
       "label": "Quiver",
@@ -82237,6 +82636,39 @@
     ]
    },
    {
+    "id": "theomega-hash/golden-axe_recomp_hd",
+    "aliases": [
+     "quiver:golden-axe-golden-axe-recomp-hd"
+    ],
+    "name": "Golden Axe Recomp HD",
+    "game": "Golden Axe",
+    "categories": [
+     "Mega Drive"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "TheOmega-hash/Golden-Axe_Recomp_HD"
+    },
+    "description": "Golden Axe Recomp HD is a native C port of Golden Axe for Windows and Android that supports optional HD packs.",
+    "developer": "TheOmega-hash",
+    "targets": [
+     "Android",
+     "Windows"
+    ],
+    "catalogVersion": "v0.9.1-test",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/golden-axe-golden-axe-recomp-hd"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/902428f25bd0a16dc9f1-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "akratch/goldenballoon",
     "aliases": [
      "quiver:diddykongracing-goldenballoon"
@@ -82686,7 +83118,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.2",
+    "catalogVersion": "v0.2.3",
     "links": [
      {
       "label": "Quiver",
@@ -83443,7 +83875,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.11.0-beta",
+    "catalogVersion": "v0.11.3-beta",
     "links": [
      {
       "label": "Quiver",
@@ -84429,7 +84861,7 @@
     "targets": [
      "macOS"
     ],
-    "catalogVersion": "v0.5.0",
+    "catalogVersion": "v0.6.0",
     "links": [
      {
       "label": "Quiver",
@@ -85423,7 +85855,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.1.5",
+    "catalogVersion": "v0.1.6",
     "links": [
      {
       "label": "Quiver",
@@ -85784,7 +86216,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.3.8",
+    "catalogVersion": "v0.3.9",
     "links": [
      {
       "label": "Quiver",
@@ -85818,7 +86250,7 @@
      "Linux",
      "Android"
     ],
-    "catalogVersion": "v1.2.7.1",
+    "catalogVersion": "v1.2.8",
     "links": [
      {
       "label": "Quiver",
@@ -85852,7 +86284,7 @@
      "Linux",
      "Android"
     ],
-    "catalogVersion": "v0.13.6",
+    "catalogVersion": "v0.14.0",
     "links": [
      {
       "label": "Quiver",
@@ -87181,39 +87613,6 @@
     ]
    },
    {
-    "id": "linkssy2/hellboy-the-science-of-evil-bprd-edition",
-    "aliases": [
-     "quiver:hellboy-the-science-of-evil-hellboy-the-science-of-evil-b-p-r-d-edition"
-    ],
-    "name": "Hellboy: The Science of Evil — B.P.R.D. Edition",
-    "game": "Hellboy: The Science of Evil",
-    "categories": [
-     "Xbox 360"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "linkssy2/Hellboy-The-Science-of-Evil-BPRD-Edition"
-    },
-    "description": "Hellboy: The Science of Evil — B.P.R.D. Edition is a Windows and Linux port of Hellboy: The Science of Evil that supports mouse and keyboard or controller and includes optional prototype chapters.",
-    "developer": "linkssy2",
-    "targets": [
-     "Linux",
-     "Windows"
-    ],
-    "catalogVersion": "v0.1.2",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/hellboy-the-science-of-evil-hellboy-the-science-of-evil-b-p-r-d-edition"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/7ebc63cab6074168db10-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
     "id": "thebradshaw/hellfire-saga-pc",
     "aliases": [
      "quiver:sonic-the-hellfire-saga-hellfire-saga-pc"
@@ -87504,6 +87903,40 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/e5638c90d712772b7618-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "fthomys/heros-tail-recompiled",
+    "aliases": [
+     "quiver:spyro-a-hero-s-tail-hero-s-tail-recompiled"
+    ],
+    "name": "Hero's Tail Recompiled",
+    "game": "Spyro: A Hero's Tail",
+    "categories": [
+     "Xbox"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "fthomys/heros-tail-recompiled"
+    },
+    "description": "Hero's Tail Recompiled is a recompilation of Spyro: A Hero's Tail for Windows, Linux and macOS that translates the game's code to C and runs without an emulator.",
+    "developer": "fthomys",
+    "targets": [
+     "Linux",
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "v0.1.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/spyro-a-hero-s-tail-hero-s-tail-recompiled"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/f2248b3ff55ee1ab8434-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -89331,7 +89764,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "0.114.11",
+    "catalogVersion": "0.114.14",
     "links": [
      {
       "label": "Quiver",
@@ -89339,6 +89772,38 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/71d0f1e90c3329f88934-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "jazzneo/hulk2008-recompiler",
+    "aliases": [
+     "quiver:the-incredible-hulk-hulk2008-recompiler"
+    ],
+    "name": "Hulk2008-Recompiler",
+    "game": "The Incredible Hulk",
+    "categories": [
+     "Xbox 360"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "Jazzneo/Hulk2008-Recompiler"
+    },
+    "description": "Hulk2008-Recompiler is a native Linux port of The Incredible Hulk (2008) that recompiles the game for PC with a graphical interface.",
+    "developer": "Jazzneo",
+    "targets": [
+     "Linux"
+    ],
+    "catalogVersion": "V1.0.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/the-incredible-hulk-hulk2008-recompiler"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/3a7995979934e378debf-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -90265,7 +90730,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.15.3",
+    "catalogVersion": "v0.15.5",
     "links": [
      {
       "label": "Quiver",
@@ -90364,7 +90829,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.9.26",
+    "catalogVersion": "xbox-poc",
     "links": [
      {
       "label": "Quiver",
@@ -91572,7 +92037,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "build-869.2-444001e61523",
+    "catalogVersion": "build-873.1-d0f05af0e101",
     "links": [
      {
       "label": "Quiver",
@@ -91767,7 +92232,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.2.5",
+    "catalogVersion": "v0.2.8",
     "links": [
      {
       "label": "Quiver",
@@ -92190,7 +92655,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.9.0",
+    "catalogVersion": "v0.10.0",
     "links": [
      {
       "label": "Quiver",
@@ -92748,7 +93213,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.5.1",
+    "catalogVersion": "v0.5.2",
     "links": [
      {
       "label": "Quiver",
@@ -92946,7 +93411,7 @@
      "macOS",
      "Android"
     ],
-    "catalogVersion": "v0.10.4",
+    "catalogVersion": "v0.10.6",
     "links": [
      {
       "label": "Quiver",
@@ -94258,7 +94723,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.1.2",
+    "catalogVersion": "v1.1.3",
     "links": [
      {
       "label": "Quiver",
@@ -94358,7 +94823,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -94392,7 +94857,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -94880,7 +95345,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v2.22.1",
+    "catalogVersion": "v2.22.2",
     "links": [
      {
       "label": "Quiver",
@@ -94944,7 +95409,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.3",
+    "catalogVersion": "v1.0.4",
     "links": [
      {
       "label": "Quiver",
@@ -95403,6 +95868,38 @@
      {
       "label": "Quiver",
       "url": "https://quiverlauncher.com/apps/killzone-shadow-fall-killzone-shadow-fall-owl"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/c52bdadd1f0a6f8bd1c2-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "hilistongit/killzone-shadowfall-steam-deck",
+    "aliases": [
+     "quiver:killzone-shadow-fall-killzone-shadow-fall-steam-deck"
+    ],
+    "name": "Killzone Shadow Fall · Steam Deck",
+    "game": "Killzone Shadow Fall",
+    "categories": [
+     "PlayStation 4"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "HilistonGit/killzone-shadowfall-steam-deck"
+    },
+    "description": "Killzone Shadow Fall is a native SteamOS port of Killzone Shadow Fall for Steam Deck with stable 30 FPS and HDR10 support.",
+    "developer": "Hiliston",
+    "targets": [
+     "Linux"
+    ],
+    "catalogVersion": "v0.2.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/killzone-shadow-fall-killzone-shadow-fall-steam-deck"
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/c52bdadd1f0a6f8bd1c2-capsule.webp",
@@ -96043,7 +96540,7 @@
      "host": "github",
      "path": "huckleberrypie/KitMysteryChallengeDemystified"
     },
-    "description": "Kit Mystery Challenge: Demystified is a fan-made cross-platform port of American Girl: Kit Mystery Challenge! for Nintendo DS that supports mods and custom textures.",
+    "description": "Kit Mystery Challenge: Demystified is a fan-made cross-platform port of American Girl: Kit Mystery Challenge! for Nintendo DS that supports mods, widescreen resolutions and controllers. The port seeks to reimplement Webfoot's DS game engine and its associated file formats (.dss, .dstex...) and runs natively on the platforms it is built on; no DS hardware emulation is involved. See Docs folder or the sections below for details.\n\nThe game was developed with AI coding assistance. The maintainer of this port would however like to stress that the port was made for research and preservation purposes and is not an endorsement of indiscriminate use of artificial intelligence to the detriment of creative effort or as a replacement thereof.",
     "developer": "huckleberrypie",
     "targets": [
      "Linux",
@@ -97539,7 +98036,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.9",
+    "catalogVersion": "launcher-1.363.165",
     "links": [
      {
       "label": "Quiver",
@@ -99806,7 +100303,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.1-exp14",
+    "catalogVersion": "v0.1.1-exp15",
     "links": [
      {
       "label": "Quiver",
@@ -101537,7 +102034,8 @@
     "description": "A-Train III is a native macOS port of A-Train III and its Construction Set, featuring original or modern isometric graphics with animated trains and buildings.",
     "developer": "ProfDrLuigi",
     "targets": [
-     "macOS"
+     "macOS",
+     "Windows"
     ],
     "catalogVersion": "v1.0.8",
     "links": [
@@ -101611,6 +102109,38 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/2dd9cb612c33c952320f-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "profdrluigi/macrecomp_enigmo",
+    "aliases": [
+     "quiver:enigmo-deluxe-macrecomp-enigmo-deluxe"
+    ],
+    "name": "MacRecomp Enigmo Deluxe",
+    "game": "Enigmo Deluxe",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "ProfDrLuigi/MacRecomp_Enigmo"
+    },
+    "description": "MacRecomp Enigmo Deluxe is a macOS port of Enigmo Deluxe that runs natively on Apple silicon and uses Metal for rendering.",
+    "developer": "ProfDrLuigi",
+    "targets": [
+     "macOS"
+    ],
+    "catalogVersion": "v1.1.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/enigmo-deluxe-macrecomp-enigmo-deluxe"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/1b6492dfecee45014437-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -102288,6 +102818,39 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/392a9fbffbcbe0964480-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "waifoof/magiciansquest-recomp",
+    "aliases": [
+     "quiver:magician-s-quest-mysterious-times-magiciansquest-recomp"
+    ],
+    "name": "MagiciansQuest-Recomp",
+    "game": "Magician's Quest: Mysterious Times",
+    "categories": [
+     "Nintendo DS"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "waifoof/MagiciansQuest-Recomp"
+    },
+    "description": "MagiciansQuest-Recomp is a native PC port of Magician's Quest: Mysterious Times that supports two-player co-op.",
+    "developer": "waifoof",
+    "targets": [
+     "Windows",
+     "Linux"
+    ],
+    "catalogVersion": "v1.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/magician-s-quest-mysterious-times-magiciansquest-recomp"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/e53d6dc6fafa14f2425f-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -103280,6 +103843,40 @@
     ]
    },
    {
+    "id": "nvd123-yt/mariokartwiicompiled-enhanced",
+    "aliases": [
+     "quiver:mario-kart-wii-mario-kart-wiicompiled-enhanced-fork"
+    ],
+    "name": "Mario Kart WiiCompiled — Enhanced Fork",
+    "game": "Mario Kart Wii",
+    "categories": [
+     "Wii"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "nvd123-YT/MarioKartWiiCompiled-Enhanced"
+    },
+    "description": "Mario Kart Wii Compiled — Enhanced Fork is a native PC port of Mario Kart Wii that offers frame interpolation and resizable aspect ratio.",
+    "developer": "nvd123-YT",
+    "targets": [
+     "Linux",
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "v1.01",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/mario-kart-wii-mario-kart-wiicompiled-enhanced-fork"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/e5e31f89248feec7b516-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "adriadam10/mkw-recomp",
     "aliases": [
      "quiver:mario-kart-world-mkw-recomp"
@@ -103366,7 +103963,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.121",
+    "catalogVersion": "v0.2.124",
     "links": [
      {
       "label": "Quiver",
@@ -103399,7 +103996,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.144",
+    "catalogVersion": "v0.2.147",
     "links": [
      {
       "label": "Quiver",
@@ -103466,7 +104063,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.17",
+    "catalogVersion": "v0.2.21",
     "links": [
      {
       "label": "Quiver",
@@ -103499,7 +104096,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.126",
+    "catalogVersion": "v0.2.128",
     "links": [
      {
       "label": "Quiver",
@@ -103959,7 +104556,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.1.2",
+    "catalogVersion": "v1.1.3",
     "links": [
      {
       "label": "Quiver",
@@ -105398,11 +105995,43 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.3.6",
+    "catalogVersion": "v0.3.7",
     "links": [
      {
       "label": "Quiver",
       "url": "https://quiverlauncher.com/apps/medal-of-honor-frontline-medal-of-honor-frontline-recompiled"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/8806f574da776499afe3-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "thestranger67/mohfl-xberecomp",
+    "aliases": [
+     "quiver:medal-of-honor-frontline-medal-of-honor-frontline-xbe-recomp"
+    ],
+    "name": "Medal of Honor: Frontline - XBE Recomp",
+    "game": "Medal of Honor: Frontline",
+    "categories": [
+     "Xbox"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "TheStranger67/MOHFL-XBERecomp"
+    },
+    "description": "Medal of Honor: Frontline - XBE Recomp is a native PC port of Medal of Honor: Frontline for Windows that allows adjusting display, graphics, and input settings.",
+    "developer": "TheStranger67",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "V0.9-Preview",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/medal-of-honor-frontline-medal-of-honor-frontline-xbe-recomp"
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/8806f574da776499afe3-capsule.webp",
@@ -105900,6 +106529,42 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/635250067eaac07c8bb5-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "saschb2b/mega-man-battle-network-cyberworld-endless",
+    "aliases": [
+     "quiver:mega-man-battle-network-cyberworld-endless"
+    ],
+    "name": "Mega Man Battle Network: Cyberworld Endless",
+    "game": "Mega Man Battle Network 6",
+    "categories": [
+     "Game Boy Advance"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
+    },
+    "description": "Mega Man Battle Network: Cyberworld Endless is a roguelike port of Mega Man Battle Network 6 with online multiplayer for trading and battling.",
+    "developer": "saschb2b",
+    "targets": [
+     "Linux",
+     "macOS",
+     "Windows",
+     "Android",
+     "iOS"
+    ],
+    "catalogVersion": "v0.30.4",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/mega-man-battle-network-cyberworld-endless"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/d1ec3263cd597330c8d9-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -106456,7 +107121,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.56.0",
+    "catalogVersion": "v0.57.0",
     "links": [
      {
       "label": "Quiver",
@@ -106552,7 +107217,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.1.19",
+    "catalogVersion": "v1.1.21",
     "links": [
      {
       "label": "Quiver",
@@ -107408,7 +108073,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.8.0-amd-test",
+    "catalogVersion": "v0.8.0-amd-test-2",
     "links": [
      {
       "label": "Quiver",
@@ -108978,7 +109643,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "0.3.0-alpha-exp-5",
+    "catalogVersion": "0.3.0-alpha-exp-6",
     "links": [
      {
       "label": "Quiver",
@@ -108986,6 +109651,41 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/ce64fecd73f62efdee5b-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "rainthefrog/mindmaze-port",
+    "aliases": [
+     "quiver:mindmaze-mindmaze-port"
+    ],
+    "name": "mindmaze-port",
+    "game": "MindMaze",
+    "categories": [
+     "PC"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "rainthefrog/mindmaze-port"
+    },
+    "description": "mindmaze-port is a PC port of Microsoft Encarta's MindMaze trivia game that supports HD art and extra question sources.",
+    "developer": "rainthefrog",
+    "targets": [
+     "Linux",
+     "macOS",
+     "Windows",
+     "Android"
+    ],
+    "catalogVersion": "v1.0.5",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/mindmaze-mindmaze-port"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/b4adbc5eea0a8a22beea-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -109185,39 +109885,6 @@
     ]
    },
    {
-    "id": "linkssy2/minorityreporteverybodyrunsprecogedition",
-    "aliases": [
-     "quiver:minority-report-everybody-runs-minority-report-everybody-runs-precog-edition"
-    ],
-    "name": "Minority Report Everybody Runs: Precog Edition",
-    "game": "Minority Report: Everybody Runs",
-    "categories": [
-     "Xbox"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "linkssy2/MinorityReportEverybodyRunsPrecogEdition"
-    },
-    "description": "Minority Report Everybody Runs: Precog Edition is a PC port of the Xbox game Minority Report: Everybody Runs with modern controls, graphics options, and an optional HD texture pack.",
-    "developer": "linkssy2",
-    "targets": [
-     "Linux",
-     "Windows"
-    ],
-    "catalogVersion": "v0.1.3",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/minority-report-everybody-runs-minority-report-everybody-runs-precog-edition"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/c351fd5a75667dcc8ff1-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
     "id": "gminustwo/minustwo",
     "aliases": [
      "quiver:godzilla-minus-two"
@@ -109306,7 +109973,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "cli-v0.19.0",
+    "catalogVersion": "mods-v0.92.1",
     "links": [
      {
       "label": "Quiver",
@@ -109400,7 +110067,7 @@
     "description": "MK3D Rollback is a native PC port of Mortal Kombat Deadly Alliance for Xbox with rollback netplay.",
     "developer": "Jstackzz",
     "targets": [],
-    "catalogVersion": "v2.0.43",
+    "catalogVersion": "v2.0.44",
     "links": [
      {
       "label": "Quiver",
@@ -109568,7 +110235,7 @@
      "Android",
      "macOS"
     ],
-    "catalogVersion": "v2.6.10",
+    "catalogVersion": "v2.6.11",
     "links": [
      {
       "label": "Quiver",
@@ -109739,6 +110406,38 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/e5e31f89248feec7b516-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "kelvin-quida/mlb-15-recomp",
+    "aliases": [
+     "quiver:mlb-15-the-show-mlb-15-recomp"
+    ],
+    "name": "MLB 15",
+    "game": "MLB 15: The Show",
+    "categories": [
+     "PlayStation 3"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "kelvin-quida/mlb-15-recomp"
+    },
+    "description": "MLB 15 Recomp is an experimental Windows PC port of MLB 15 The Show using static recompilation and a Direct3D 12 graphics backend.",
+    "developer": "kelvin-quida",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "0.9.2",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/mlb-15-the-show-mlb-15-recomp"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/021fa06833cff8215430-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -109992,7 +110691,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.9.20-beta",
+    "catalogVersion": "v0.9.21-beta",
     "links": [
      {
       "label": "Quiver",
@@ -110255,7 +110954,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v2026.12.28.1948",
+    "catalogVersion": "v2026.12.29.0514",
     "links": [
      {
       "label": "Quiver",
@@ -110890,6 +111589,39 @@
     ]
    },
    {
+    "id": "mortalkombatreception/mortal-kombat-reception",
+    "aliases": [
+     "quiver:mortal-kombat-deception-mortal-kombat-reception"
+    ],
+    "name": "Mortal Kombat ReCeption",
+    "game": "Mortal Kombat: Deception",
+    "categories": [
+     "Xbox"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "MortalKombatReCeption/Mortal-Kombat-ReCeption"
+    },
+    "description": "Mortal Kombat ReCeption is a native PC port of Mortal Kombat: Deception for Windows and Linux that includes modding tools and editors.",
+    "developer": "MKReCeption",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "0.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/mortal-kombat-deception-mortal-kombat-reception"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/4e1ede0ec80a86a26e00-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "pocketlucho/mortalkombat-recomp",
     "aliases": [
      "quiver:mortal-kombat-mortal-kombat-recomp"
@@ -111105,7 +111837,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "0.2.3",
+    "catalogVersion": "0.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -112159,6 +112891,38 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/93263a5315dc68562a1d-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "d4rksp4rt4n/mushi113",
+    "aliases": [
+     "quiver:the-tairyou-jigoku-mushi113"
+    ],
+    "name": "Mushi113",
+    "game": "The Tairyou Jigoku",
+    "categories": [
+     "PlayStation 2"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "d4rksp4rt4n/Mushi113"
+    },
+    "description": "Mushi113 is a native PC port of the PlayStation 2 game The Tairyou Jigoku with higher resolution, widescreen support, and 60 frames per second.",
+    "developer": "d4rksp4rt4n",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "setup-v1.4",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/the-tairyou-jigoku-mushi113"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/128885048d1c8b508b2f-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -113815,7 +114579,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.1.0c",
+    "catalogVersion": "bleeding-edge",
     "links": [
      {
       "label": "Quiver",
@@ -113845,7 +114609,7 @@
     "description": "NativeTM is a PC port of the five PlayStation Twisted Metal games that allows playing with higher resolutions, widescreen, and online ranked matches.",
     "developer": "7v0biscuit",
     "targets": [],
-    "catalogVersion": "v0.11",
+    "catalogVersion": "v0.12",
     "links": [
      {
       "label": "Quiver",
@@ -114234,7 +114998,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v2.0.1",
+    "catalogVersion": "v2.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -114788,7 +115552,8 @@
     "description": "NetherSX2-classic is an emulator for Android based on AetherSX2 that fixes RetroAchievements notifications and exposes more global settings.",
     "developer": "Trixarian",
     "targets": [
-     "Android"
+     "Android",
+     "Windows"
     ],
     "catalogVersion": "2.2n",
     "links": [
@@ -114820,6 +115585,7 @@
     "description": "NetherSX2-patch is an Android emulator that removes ad services, fixes RetroAchievements notifications, and updates game compatibility.",
     "developer": "Trixarian",
     "targets": [
+     "Windows",
      "Android"
     ],
     "catalogVersion": "2.2n",
@@ -116400,7 +117166,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.4.6",
+    "catalogVersion": "v0.4.7-test1",
     "links": [
      {
       "label": "Quiver",
@@ -116723,7 +117489,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.4.27",
+    "catalogVersion": "v0.4.28",
     "links": [
      {
       "label": "Quiver",
@@ -117613,7 +118379,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v0.1.15",
+    "catalogVersion": "v0.1.16",
     "links": [
      {
       "label": "Quiver",
@@ -117713,7 +118479,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.0.0-rc.6.nightly.20261227",
+    "catalogVersion": "v1.0.0-rc.7",
     "links": [
      {
       "label": "Quiver",
@@ -118011,7 +118777,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.4.81",
+    "catalogVersion": "v0.4.82",
     "links": [
      {
       "label": "Quiver",
@@ -118112,7 +118878,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.6.3",
+    "catalogVersion": "v0.7.0",
     "links": [
      {
       "label": "Quiver",
@@ -118309,7 +119075,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.10.2",
+    "catalogVersion": "dxc-v1.10.2611",
     "links": [
      {
       "label": "Quiver",
@@ -119148,6 +119914,40 @@
     ]
    },
    {
+    "id": "ksokolowski/olduvai",
+    "aliases": [
+     "quiver:prehistorik-olduvai"
+    ],
+    "name": "Olduvai",
+    "game": "Prehistorik",
+    "categories": [
+     "PC"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "ksokolowski/olduvai"
+    },
+    "description": "Olduvai is a native PC port of Prehistorik that offers classic DOS graphics or enhanced HD visuals with smooth motion.",
+    "developer": "Krzysztof Sokołowski",
+    "targets": [
+     "macOS",
+     "Windows",
+     "Linux"
+    ],
+    "catalogVersion": "v0.9.13",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/prehistorik-olduvai"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/e12e303330387853a738-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "arnaldolima1/gow-chains-of-olympus-pc",
     "aliases": [
      "quiver:god-of-war-chains-of-olympus-olympus"
@@ -119329,7 +120129,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.7.22",
+    "catalogVersion": "v0.7.31",
     "links": [
      {
       "label": "Quiver",
@@ -119363,7 +120163,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.2.2",
+    "catalogVersion": "v1.2.3",
     "links": [
      {
       "label": "Quiver",
@@ -119891,7 +120691,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.3.1",
+    "catalogVersion": "v1.4.0",
     "links": [
      {
       "label": "Quiver",
@@ -120626,6 +121426,40 @@
     ]
    },
    {
+    "id": "fswolf/open-ultima8",
+    "aliases": [
+     "quiver:ultima-viii-pagan-open-ultima8"
+    ],
+    "name": "Open Ultima8",
+    "game": "Ultima VIII: Pagan",
+    "categories": [
+     "PC"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "fswolf/open-ultima8"
+    },
+    "description": "Open Ultima8 is a native PC port of Ultima VIII: Pagan for Windows, Linux, and macOS, featuring modern upscaling, smooth zoom, and quality-of-life fixes.",
+    "developer": "fswolf",
+    "targets": [
+     "Linux",
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "v0.9.18",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/ultima-viii-pagan-open-ultima8"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/576042f15bcd0f3c2677-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "hokagocafe/open-amagami",
     "aliases": [
      "quiver:amagami-open-amagami"
@@ -120884,7 +121718,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.24.1",
+    "catalogVersion": "v0.24.2",
     "links": [
      {
       "label": "Quiver",
@@ -120950,7 +121784,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.9.7",
+    "catalogVersion": "v0.9.8",
     "links": [
      {
       "label": "Quiver",
@@ -120958,6 +121792,41 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/d27fa34554e0ad24a401-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "topaxi/openantigrav",
+    "aliases": [
+     "quiver:wipeout-pulse-openantigrav"
+    ],
+    "name": "OpenAntiGrav",
+    "game": "Wipeout Pulse",
+    "categories": [
+     "PlayStation 2"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "topaxi/OpenAntiGrav"
+    },
+    "description": "OpenAntiGrav is a clean-room reimplementation of the Wipeout racing engine for Windows, Linux, macOS, and Android, supporting multiple Wipeout titles.",
+    "developer": "topaxi",
+    "targets": [
+     "Linux",
+     "Android",
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "v0.5.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/wipeout-pulse-openantigrav"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/9b562d8911b2aaf87412-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -122135,6 +123004,39 @@
     ]
    },
    {
+    "id": "ewing002/fury-of-the-furries-native",
+    "aliases": [
+     "quiver:fury-of-the-furries-openfury"
+    ],
+    "name": "OpenFury",
+    "game": "Fury of the Furries",
+    "categories": [
+     "PC"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "ewing002/fury-of-the-furries-native"
+    },
+    "description": "OpenFury is a native C++ port of Fury of the Furries for Windows and Android that faithfully reimplements the game logic and includes a launcher with customizable display and audio settings.",
+    "developer": "ewing002",
+    "targets": [
+     "Android",
+     "Windows"
+    ],
+    "catalogVersion": "v1.1.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/fury-of-the-furries-openfury"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/0cbb1d1ec524e51a7f85-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "openfusionproject/openfusionlauncher",
     "aliases": [
      "quiver:fusionfall-openfusionlauncher-s-c-a-m-p-e-r"
@@ -122536,6 +123438,39 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/4d87638e04ee5b83ca74-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "elgreams/openinsaniquarium",
+    "aliases": [
+     "quiver:insaniquarium-deluxe-openinsaniquarium"
+    ],
+    "name": "OpenInsaniquarium",
+    "game": "Insaniquarium Deluxe",
+    "categories": [
+     "PC"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "elgreams/OpenInsaniquarium"
+    },
+    "description": "OpenInsaniquarium is a reimplementation of Insaniquarium Deluxe for Windows and Linux that plays identically to the original.",
+    "developer": "elgreams",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.2.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/insaniquarium-deluxe-openinsaniquarium"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/87d503c11bbd3495d7fd-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -123011,6 +123946,39 @@
     ]
    },
    {
+    "id": "vogster/openmagicka",
+    "aliases": [
+     "quiver:magicka-openmagicka"
+    ],
+    "name": "OpenMagicka",
+    "game": "Magicka",
+    "categories": [
+     "PC"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "vogster/OpenMagicka"
+    },
+    "description": "OpenMagicka is a PC port of Magicka that runs the game on modern systems and fixes issues with frame-rate dependent logic, controllers, and resolutions.",
+    "developer": "vogster",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.0.3",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/magicka-openmagicka"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/5ef35bed63f8ad47c216-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "the-new-platinum-team/openmbg",
     "aliases": [
      "quiver:marble-blast-gold-openmbg"
@@ -123265,7 +124233,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.2.0",
+    "catalogVersion": "v1.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -124110,6 +125078,39 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/665237778d4eb8cba195-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "nurbsn/openra.android",
+    "aliases": [
+     "quiver:openra-openra-android"
+    ],
+    "name": "OpenRA.Android",
+    "game": "Command & Conquer: Tiberian Dawn",
+    "categories": [
+     "PC"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "nurbsn/OpenRA.Android"
+    },
+    "description": "OpenRA for Android is a native Android port of the OpenRA RTS engine with touch-first controls and in-game mod management.",
+    "developer": "nurbsn",
+    "targets": [
+     "Android",
+     "Windows"
+    ],
+    "catalogVersion": "v1.0.14",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/openra-openra-android"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/0ce27acef8e7c1014f2f-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -125844,7 +126845,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.9.3",
+    "catalogVersion": "v0.9.4",
     "links": [
      {
       "label": "Quiver",
@@ -126877,6 +127878,40 @@
     ]
    },
    {
+    "id": "pedrocavalcanti-coder/overcooked_recomp",
+    "aliases": [
+     "quiver:overcooked-all-you-can-eat-overcooked-recomp"
+    ],
+    "name": "Overcooked_Recomp",
+    "game": "Overcooked! All You Can Eat",
+    "categories": [
+     "Nintendo Switch"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "PedroCavalcanti-coder/Overcooked_Recomp"
+    },
+    "description": "Overcooked_Recomp is a port of Overcooked! All You Can Eat for Windows, Linux, and Android that runs your own copy of the game.",
+    "developer": "PedroCavalcanti-coder",
+    "targets": [
+     "Android",
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v1.0.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/overcooked-all-you-can-eat-overcooked-recomp"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/4ba6419413adbaa09240-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "shameless-vibecoder/overedv",
     "aliases": [
      "quiver:armored-core-v-overedv"
@@ -126930,7 +127965,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.0.2",
+    "catalogVersion": "v1.0.4",
     "links": [
      {
       "label": "Quiver",
@@ -126999,7 +128034,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v1.1.7",
+    "catalogVersion": "v1.1.8",
     "links": [
      {
       "label": "Quiver",
@@ -127392,7 +128427,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.1.26",
+    "catalogVersion": "v0.1.27",
     "links": [
      {
       "label": "Quiver",
@@ -127758,6 +128793,38 @@
      {
       "label": "Quiver",
       "url": "https://quiverlauncher.com/apps/parasite-eve-ii-parasite-eve-ii-pc"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/cdf3da69c78f5ba3fbec-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "mercybydegrees/parasite-eve-ii-divergent-evolution",
+    "aliases": [
+     "quiver:parasite-eve-ii-parasite-eve-ii-divergent-evolution"
+    ],
+    "name": "Parasite Eve II: Divergent Evolution",
+    "game": "Parasite Eve II",
+    "categories": [
+     "PlayStation"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "MercyByDegrees/Parasite-Eve-II-Divergent-Evolution"
+    },
+    "description": "Parasite Eve II: Divergent Evolution is an unofficial Windows port of Parasite Eve II that enhances the game with faster camera cuts, faster doors, and HD artwork.",
+    "developer": "MercyByDegrees",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v1.1.7",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/parasite-eve-ii-parasite-eve-ii-divergent-evolution"
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/cdf3da69c78f5ba3fbec-capsule.webp",
@@ -128406,7 +129473,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.1-dev",
+    "catalogVersion": "v0.2-dev",
     "links": [
      {
       "label": "Quiver",
@@ -129232,7 +130299,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "2.9",
+    "catalogVersion": "3.0",
     "links": [
      {
       "label": "Quiver",
@@ -129686,7 +130753,7 @@
     "description": "PersonaDancingRecomp is a native port of Persona 3: Dancing in Moonlight for macOS and Linux that supports higher resolutions and frame rates.",
     "developer": "bar-shemtov",
     "targets": [],
-    "catalogVersion": "nightly-20261229-0122-0c9460d",
+    "catalogVersion": "nightly-20261229-1046-d1c26b5",
     "links": [
      {
       "label": "Quiver",
@@ -130040,7 +131107,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.96",
+    "catalogVersion": "v2.0",
     "links": [
      {
       "label": "Quiver",
@@ -130867,7 +131934,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.18",
+    "catalogVersion": "v0.1.19-beta.1",
     "links": [
      {
       "label": "Quiver",
@@ -130936,7 +132003,7 @@
      "macOS",
      "Android"
     ],
-    "catalogVersion": "v0.9.5",
+    "catalogVersion": "v1.0.0-rc1",
     "links": [
      {
       "label": "Quiver",
@@ -131009,6 +132076,40 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/da42e0baab2ce55fd53a-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "telltaleatheist/mech3-pm-re",
+    "aliases": [
+     "quiver:mechwarrior-3-pirate-s-moon-pirate-s-moon-rebuild"
+    ],
+    "name": "Pirate's Moon Rebuild",
+    "game": "MechWarrior 3: Pirate's Moon",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "telltaleatheist/mech3-pm-re"
+    },
+    "description": "Pirate's Moon Rebuild is a fan port of MechWarrior 3: Pirate's Moon for Windows, macOS, and Linux, with a built-in launcher and updated controls.",
+    "developer": "telltaleatheist",
+    "targets": [
+     "Windows",
+     "macOS",
+     "Linux"
+    ],
+    "catalogVersion": "pm-v1.9.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/mechwarrior-3-pirate-s-moon-pirate-s-moon-rebuild"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/d4de02c95d86cffe22b0-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -132622,7 +133723,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v0.31.0",
+    "catalogVersion": "v0.31.2-test.1",
     "links": [
      {
       "label": "Quiver",
@@ -132868,6 +133969,41 @@
     ]
    },
    {
+    "id": "gminustwo/polterscreen",
+    "aliases": [
+     "quiver:luigi-s-mansion-polterscreen"
+    ],
+    "name": "Polterscreen",
+    "game": "Luigi's Mansion",
+    "categories": [
+     "Nintendo 3DS"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "gminustwo/polterscreen"
+    },
+    "description": "Polterscreen is a native PC port of Luigi's Mansion for Windows, macOS, Linux, and Android that displays the game on a single screen.",
+    "developer": "gminustwo",
+    "targets": [
+     "Android",
+     "macOS",
+     "Windows",
+     "Linux"
+    ],
+    "catalogVersion": "v0.0.2",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/luigi-s-mansion-polterscreen"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/5f319ad87fa27fb27af5-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "tsavo/por",
     "aliases": [
      "quiver:pool-of-radiance-pool-of-radiance-special-edition"
@@ -133087,7 +134223,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "2026.12.27-789af270",
+    "catalogVersion": "2026.12.29-ad3a315c",
     "links": [
      {
       "label": "Quiver",
@@ -133351,7 +134487,7 @@
      "Android",
      "Windows"
     ],
-    "catalogVersion": "v0.2.8",
+    "catalogVersion": "v0.2.9",
     "links": [
      {
       "label": "Quiver",
@@ -134112,6 +135248,39 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/016c93272164e6955998-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "willisit-sudo/pop-classic-recomp",
+    "aliases": [
+     "quiver:prince-of-persia-classic"
+    ],
+    "name": "Prince of Persia Classic",
+    "game": "Prince of Persia Classic",
+    "categories": [
+     "Xbox 360"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "willisit-sudo/pop-classic-recomp"
+    },
+    "description": "Prince of Persia Classic is a port of Prince of Persia Classic for Windows and Linux that allows you to run the game with a prebuilt player.",
+    "developer": "willisit-sudo",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.2.2_Update",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/prince-of-persia-classic"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/0331a6c8a9c977e11d28-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -135083,7 +136252,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v20261228-2325",
+    "catalogVersion": "v20261229-1647",
     "links": [
      {
       "label": "Quiver",
@@ -135738,7 +136907,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "recity-2026.12.25.2",
+    "catalogVersion": "recity-2026.12.29",
     "links": [
      {
       "label": "Quiver",
@@ -135811,6 +136980,40 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/bb068926759d130f74bf-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "emil007/project-sunburn",
+    "aliases": [
+     "quiver:holiday-island-project-sunburn"
+    ],
+    "name": "Project Sunburn",
+    "game": "Holiday Island",
+    "categories": [
+     "PC"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "Emil007/Project-Sunburn"
+    },
+    "description": "Project Sunburn is a port of Holiday Island to Windows, macOS, Linux and the web browser that runs the original game code from your CD.",
+    "developer": "Emil007",
+    "targets": [
+     "Linux",
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "v1.9.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/holiday-island-project-sunburn"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/6d93f0503ad56f59aeac-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -135931,7 +137134,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.8.9",
+    "catalogVersion": "v0.8.10",
     "links": [
      {
       "label": "Quiver",
@@ -136160,9 +137363,9 @@
     "description": "Project Zero is a native PC port of F-Zero GX made by decompiling the game, offering higher resolutions and unlocked frame rates.",
     "developer": "FZGX-Project",
     "targets": [
+     "Windows",
      "Linux",
-     "macOS",
-     "Windows"
+     "macOS"
     ],
     "catalogVersion": "v1.0.1",
     "links": [
@@ -136295,7 +137498,7 @@
     "targets": [
      "macOS"
     ],
-    "catalogVersion": "v1.0.0-beta.3",
+    "catalogVersion": "v1.0.0-beta.4",
     "links": [
      {
       "label": "Quiver",
@@ -136790,7 +137993,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.9.1-beta",
+    "catalogVersion": "v0.9.2-beta",
     "links": [
      {
       "label": "Quiver",
@@ -137943,7 +139146,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "latest",
+    "catalogVersion": "v1.0.157",
     "links": [
      {
       "label": "Quiver",
@@ -137976,7 +139179,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v2.5.3",
+    "catalogVersion": "v2.6",
     "links": [
      {
       "label": "Quiver",
@@ -139728,7 +140931,7 @@
      "quiver:rayman-control-panel"
     ],
     "name": "Rayman Control Panel",
-    "game": "Rayman",
+    "game": "Rayman Forever",
     "categories": [
      "PC"
     ],
@@ -139816,6 +141019,38 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/393a23f90a1f4c8addf7-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "boufalternateii-boop/rayman-recomp",
+    "aliases": [
+     "quiver:rayman-rayman-recompiled"
+    ],
+    "name": "Rayman Recompiled",
+    "game": "Rayman Forever",
+    "categories": [
+     "PlayStation"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "boufalternateii-boop/rayman-recomp"
+    },
+    "description": "Rayman Recompiled builds a native Windows version of the PlayStation game Rayman with true widescreen and frame interpolation.",
+    "developer": "boufalternateii-boop",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v0.2.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/rayman-rayman-recompiled"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/6bd5929032ea34c2074e-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -140135,7 +141370,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.2.965",
+    "catalogVersion": "kit-de2482a0d2ddf0998cbb7c84",
     "links": [
      {
       "label": "Quiver",
@@ -140335,7 +141570,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v3.0.3.1",
+    "catalogVersion": "v3.0.3.2",
     "links": [
      {
       "label": "Quiver",
@@ -140504,6 +141739,38 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/c735a0bb07f818a86606-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "jefestrefe/quest-of-ki-pc-windows",
+    "aliases": [
+     "quiver:quest-of-ki-re-quest-of-ki"
+    ],
+    "name": "Re-Quest of Ki",
+    "game": "The Quest of Ki",
+    "categories": [
+     "NES"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "Jefestrefe/quest-of-ki-pc-windows"
+    },
+    "description": "Re-Quest of Ki is a native Windows port of Quest of Ki for the Nintendo Entertainment System with optional animated conversations and race mode.",
+    "developer": "Jefestrefe",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v0.1.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/quest-of-ki-re-quest-of-ki"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/3f00f4469c34eaebaaa4-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -141655,6 +142922,38 @@
     ]
    },
    {
+    "id": "exerra/recompetta",
+    "aliases": [
+     "quiver:bayonetta-recompetta"
+    ],
+    "name": "Recompetta",
+    "game": "Bayonetta",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "Exerra/Recompetta"
+    },
+    "description": "Recompetta is a native Apple Silicon port of Bayonetta for macOS that runs without Wine or Rosetta, featuring Metal rendering and high refresh rate gameplay.",
+    "developer": "Exerra",
+    "targets": [
+     "macOS"
+    ],
+    "catalogVersion": "v0.2.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/bayonetta-recompetta"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/80cde0289576cb090103-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "featurejosh/pokopia-recomp",
     "aliases": [
      "quiver:pokopia-pokopia-recomp-2"
@@ -141677,7 +142976,7 @@
      "macOS",
      "Android"
     ],
-    "catalogVersion": "v0.28.8",
+    "catalogVersion": "v0.28.9",
     "links": [
      {
       "label": "Quiver",
@@ -142482,6 +143781,39 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/efc587291a21f848ff6f-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "missingthedao/reduckburg",
+    "aliases": [
+     "quiver:donald-duck-quack-attack-reduckburg"
+    ],
+    "name": "reDuckburg",
+    "game": "Donald Duck: Goin' Quackers",
+    "categories": [
+     "PC"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "MissingTheDao/reDuckburg"
+    },
+    "description": "reDuckburg is a native port of the PC game Donald Duck: Quack Attack (Goin' Quackers) for Linux and Windows, with widescreen, smooth motion, controller support and automatic saving; or play it just as it was. You need your own disc of the European PC release of 2003, or an image of it; the setup copies the files it needs from there.",
+    "developer": "MissingTheDao",
+    "targets": [
+     "Windows",
+     "Linux"
+    ],
+    "catalogVersion": "v0.1.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/donald-duck-quack-attack-reduckburg"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/3ef24c6143bfcf194e57-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -143595,9 +144927,11 @@
     "developer": "gminustwo",
     "targets": [
      "Linux",
-     "Windows"
+     "Windows",
+     "Android",
+     "macOS"
     ],
-    "catalogVersion": "v0.0.4",
+    "catalogVersion": "v0.0.5",
     "links": [
      {
       "label": "Quiver",
@@ -144616,7 +145950,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.6.5.3",
+    "catalogVersion": "v0.6.5.4",
     "links": [
      {
       "label": "Quiver",
@@ -144715,7 +146049,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.2.4",
+    "catalogVersion": "v1.4.0",
     "links": [
      {
       "label": "Quiver",
@@ -145984,39 +147318,6 @@
     ]
    },
    {
-    "id": "linkssy2/roadrash64recompiled",
-    "aliases": [
-     "quiver:roadrash64-roadrash64recompiled"
-    ],
-    "name": "RoadRash64Recompiled",
-    "game": "Road Rash 64",
-    "categories": [
-     "Nintendo 64"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "linkssy2/RoadRash64Recompiled"
-    },
-    "description": "RoadRash64Recompiled brings Road Rash 64 to PC.",
-    "developer": "linkssy2",
-    "targets": [
-     "Windows",
-     "Linux"
-    ],
-    "catalogVersion": "v1.5.2",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/roadrash64-roadrash64recompiled"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/f2ea99b9c3a3e41810b7-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
     "id": "kingzmanh/robot-city-pc-native",
     "aliases": [
      "quiver:isaac-asimov-s-robot-city-robot-city-pc-native"
@@ -146115,6 +147416,38 @@
     ]
    },
    {
+    "id": "kelvin-quida/rock-band-recomp",
+    "aliases": [
+     "quiver:rock-band-rock-band-recomp"
+    ],
+    "name": "Rock Band 1",
+    "game": "Rock Band",
+    "categories": [
+     "Xbox 360"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "kelvin-quida/rock-band-recomp"
+    },
+    "description": "Rock Band Recomp is a native Windows x64 recompilation of Rock Band for Xbox 360 with Vulkan and Direct3D 12 support.",
+    "developer": "kelvin-quida",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v0.8.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/rock-band-rock-band-recomp"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/21d3c13e088273bf17eb-artwork.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "jacxpearce/rock-band-4-pc",
     "aliases": [
      "quiver:rock-band-4-rock-band-4-pc"
@@ -146134,7 +147467,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.4.5",
+    "catalogVersion": "v1.4.8",
     "links": [
      {
       "label": "Quiver",
@@ -146167,7 +147500,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.1.0",
+    "catalogVersion": "v1.5.0",
     "links": [
      {
       "label": "Quiver",
@@ -146890,7 +148223,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.28.0",
+    "catalogVersion": "v0.29.0",
     "links": [
      {
       "label": "Quiver",
@@ -146991,7 +148324,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.6",
+    "catalogVersion": "v2.1",
     "links": [
      {
       "label": "Quiver",
@@ -147315,6 +148648,7 @@
     "developer": "pedryvo",
     "targets": [
      "Linux",
+     "macOS",
      "Windows"
     ],
     "catalogVersion": "v0.6.0",
@@ -147758,6 +149092,40 @@
     ]
    },
    {
+    "id": "ruffle-rs/ruffle",
+    "aliases": [
+     "quiver:ruffle-2"
+    ],
+    "name": "Ruffle",
+    "game": "Ruffle",
+    "categories": [
+     "PC"
+    ],
+    "type": "emulator",
+    "repo": {
+     "host": "github",
+     "path": "ruffle-rs/ruffle"
+    },
+    "description": "Ruffle is an emulator for Adobe Flash Player content that targets both desktop and web platforms.",
+    "developer": "Ruffle",
+    "targets": [
+     "Linux",
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "nightly-2026-12-29",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/ruffle-2"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/8e127501e8f5e1350b74-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "ruffle-rs/ruffle-android",
     "aliases": [
      "quiver:ruffle-android"
@@ -147887,6 +149255,38 @@
     ]
    },
    {
+    "id": "rumlauncher/rum",
+    "aliases": [
+     "quiver:fidelity-on-hustler-rum"
+    ],
+    "name": "Rum",
+    "game": "Grand Theft Auto VI",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "rumlauncher/Rum"
+    },
+    "description": "Rum is a PC compatibility layer for Fidelity on Hustler, offering features like memory management and graphical profiles for smoother streaming.",
+    "developer": "808squigg",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v0.0.2",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/fidelity-on-hustler-rum"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/8f41d2b0492ada2a8113-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "pipeknight/rumble-racing",
     "aliases": [
      "quiver:rumble-racing-rumble-racing-recomp"
@@ -147908,7 +149308,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -148002,7 +149402,8 @@
     "description": "Run and Gun Recomp is a Windows recompilation of the arcade basketball game Run and Gun with options for original or HD graphics and CRT shader effects.",
     "developer": "LoVeMaKeRz",
     "targets": [
-     "Windows"
+     "Windows",
+     "Linux"
     ],
     "catalogVersion": "v1.1.0",
     "links": [
@@ -148034,7 +149435,8 @@
     "description": "Run and Gun 2 Recomp is a Windows PC port of Run and Gun 2 featuring 16:9 and 4:3 gameplay with Vulkan shaders and HD presets.",
     "developer": "LoVeMaKeRz",
     "targets": [
-     "Windows"
+     "Windows",
+     "Linux"
     ],
     "catalogVersion": "v1.1.0",
     "links": [
@@ -148300,7 +149702,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.3.6",
+    "catalogVersion": "v1.4.6",
     "links": [
      {
       "label": "Quiver",
@@ -148800,6 +150202,38 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/c2455e2d222a3bdef33e-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "lofitron/sacktap",
+    "aliases": [
+     "quiver:tony-hawk-s-pro-skater-4-sacktap"
+    ],
+    "name": "Sacktap",
+    "game": "Tony Hawk's Pro Skater 4",
+    "categories": [
+     "Game Boy Advance"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "Lofitron/Sacktap"
+    },
+    "description": "Sacktap is a static recompilation and native runtime for Tony Hawk's Pro Skater 4 on Game Boy Advance.",
+    "developer": "Lofitron",
+    "targets": [
+     "Linux"
+    ],
+    "catalogVersion": "v0.1.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/tony-hawk-s-pro-skater-4-sacktap"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/97f55a6d2aac341f4787-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -150053,6 +151487,40 @@
     ]
    },
    {
+    "id": "janezkranjc/scooby-doo-mistery-mouse-version",
+    "aliases": [
+     "quiver:scooby-doo-mystery-scooby-doo-mystery-native-reimplementation"
+    ],
+    "name": "Scooby-Doo Mystery, native reimplementation",
+    "game": "Scooby-Doo Mystery",
+    "categories": [
+     "Mega Drive"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "janezkranjc/scooby-doo-mistery-mouse-version"
+    },
+    "description": "Scooby-Doo Mystery is a native reimplementation of the Sega Genesis game engine, allowing players to run the game on modern platforms.",
+    "developer": "janezkranjc",
+    "targets": [
+     "Linux",
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "v0.4.5",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/scooby-doo-mystery-scooby-doo-mystery-native-reimplementation"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/4981a26a381b9abc6a09-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "dion-gionet/scp-cb-godot",
     "aliases": [
      "quiver:scp-containment-breach-scp-containment-breach-godot-port"
@@ -150405,7 +151873,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.1.0",
+    "catalogVersion": "v1.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -150698,7 +152166,7 @@
     "description": "Secret of Mana: bit-exact decompilation is a native port of Secret of Mana for Windows, macOS, and Linux that rebuilds the original ROM byte for byte and offers modern features.",
     "developer": "Jeffrey Wilbur, Strut B, LLC",
     "targets": [],
-    "catalogVersion": "v2.0",
+    "catalogVersion": "v2.3",
     "links": [
      {
       "label": "Quiver",
@@ -150799,7 +152267,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v1.0.2",
+    "catalogVersion": "v1.0.3",
     "links": [
      {
       "label": "Quiver",
@@ -151696,6 +153164,38 @@
     ]
    },
    {
+    "id": "nightsightproductions/sh2-recomp",
+    "aliases": [
+     "quiver:silent-hill-2-sh2-recomp"
+    ],
+    "name": "SH2-Recomp",
+    "game": "Silent Hill 2",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "NightSightProductions/SH2-Recomp"
+    },
+    "description": "SH2-Recomp is a native Apple Silicon port of Silent Hill 2 that runs the game natively on Metal with MetalFX upscaling and frame generation.",
+    "developer": "NightSightProductions",
+    "targets": [
+     "macOS"
+    ],
+    "catalogVersion": "v1.0.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/silent-hill-2-sh2-recomp"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/9d033390f1efe65bedec-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "phoenixd123/sh3-pc",
     "aliases": [
      "quiver:silent-hill-3-sh3-pc"
@@ -152433,7 +153933,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "Pre-release-shadPS4-2026-12-28-d4d90f3e2d2ae4fe396c881f36c6590278020256",
+    "catalogVersion": "Pre-release-shadPS4-2026-12-29-c8cca1063f9f821761dde6dbda08a19781f121de",
     "links": [
      {
       "label": "Quiver",
@@ -152515,6 +154015,38 @@
     ]
    },
    {
+    "id": "whitelilydragon/shangmuarchitect",
+    "aliases": [
+     "quiver:freedom-planet-architect-shangmuarchitect"
+    ],
+    "name": "ShangMuArchitect",
+    "game": "Freedom Planet Architect",
+    "categories": [
+     "PC"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "whitelilydragon/ShangMuArchitect"
+    },
+    "description": "Shang Mu Architect is a fan game port of Freedom Planet Architect for Windows, featuring campaign and editor modes.",
+    "developer": "whitelilydragon",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v1.2.2.3",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/freedom-planet-architect-shangmuarchitect"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/275593de1eff8c37e91d-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "vibecodekun/shantaerecomp",
     "aliases": [
      "quiver:shantae-shantaerecomp"
@@ -152580,6 +154112,39 @@
     ]
    },
    {
+    "id": "lagando/mksm",
+    "aliases": [
+     "quiver:mortal-kombat-shaolin-monks-shaolinmonks-rpg"
+    ],
+    "name": "ShaolinMonks RPG",
+    "game": "Mortal Kombat: Shaolin Monks",
+    "categories": [
+     "PlayStation 2"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "lagando/MKSM"
+    },
+    "description": "ShaolinMonks RPG is a PC port of Mortal Kombat: Shaolin Monks with an RPG mode and extra fighters.",
+    "developer": "LAGANDO",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v2.1.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/mortal-kombat-shaolin-monks-shaolinmonks-rpg"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/a19dae345fbbff685797-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "victormarcinschi/shatteredmemories",
     "aliases": [
      "quiver:silent-hill-shattered-memories-shattered-memories-recomp"
@@ -152599,7 +154164,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.14",
+    "catalogVersion": "v0.1.18",
     "links": [
      {
       "label": "Quiver",
@@ -152735,7 +154300,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.4",
+    "catalogVersion": "v0.1.5",
     "links": [
      {
       "label": "Quiver",
@@ -153197,7 +154762,7 @@
      "Android",
      "iOS"
     ],
-    "catalogVersion": "v9.3.3-ports.5",
+    "catalogVersion": "v9.3.3-ports.6",
     "links": [
      {
       "label": "Quiver",
@@ -154016,7 +155581,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.3.45",
+    "catalogVersion": "v0.3.47-mac.1",
     "links": [
      {
       "label": "Quiver",
@@ -154048,7 +155613,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.3.8",
+    "catalogVersion": "v0.3.9",
     "links": [
      {
       "label": "Quiver",
@@ -154864,8 +156429,8 @@
     "description": "Six Fret is a native PC port of Guitar Hero Live for Windows that allows playing the game with keyboard or gamepad input and includes achievements.",
     "developer": "LilBigJP",
     "targets": [
-     "Linux",
-     "Windows"
+     "Windows",
+     "Linux"
     ],
     "catalogVersion": "v0.1.2",
     "links": [
@@ -156177,9 +157742,10 @@
     "description": "slopband3 is a native PC port of Rock Band 3 for Windows, Linux and Mac OS with AI-assisted code.",
     "developer": "idio-sync",
     "targets": [
-     "Windows"
+     "Windows",
+     "Linux"
     ],
-    "catalogVersion": "nightly-20261227-18da3b1",
+    "catalogVersion": "nightly-20261229-8d3939d",
     "links": [
      {
       "label": "Quiver",
@@ -156764,7 +158330,7 @@
     "targets": [
      "Linux"
     ],
-    "catalogVersion": "v0.1.0",
+    "catalogVersion": "v0.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -156929,7 +158495,7 @@
      "Android",
      "Linux"
     ],
-    "catalogVersion": "android-0.18.1-alpha",
+    "catalogVersion": "0.71.5-beta",
     "links": [
      {
       "label": "Quiver",
@@ -158403,7 +159969,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.16.5",
+    "catalogVersion": "v0.16.6",
     "links": [
      {
       "label": "Quiver",
@@ -159073,6 +160639,40 @@
     ]
    },
    {
+    "id": "lupinthird/soundshapes-pc",
+    "aliases": [
+     "quiver:sound-shapes-soundshapes-pc"
+    ],
+    "name": "soundshapes-pc",
+    "game": "Sound Shapes",
+    "categories": [
+     "PlayStation 3"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "lupinthird/soundshapes-pc"
+    },
+    "description": "Sound Shapes PC host is a port of Sound Shapes for Windows, Linux, and macOS that allows owners of the game to run it on PC.",
+    "developer": "lupinthird",
+    "targets": [
+     "Linux",
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "v0.9.10",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/sound-shapes-soundshapes-pc"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/2efa5011c96e564c72a3-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "tekrantgaming/south-park-tower-defense-recompiled",
     "aliases": [
      "quiver:south-park-let-s-go-tower-defense-play-south-park-tower-defense-pc-port"
@@ -159125,7 +160725,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.3.8",
+    "catalogVersion": "v0.3.9",
     "links": [
      {
       "label": "Quiver",
@@ -159467,6 +161067,40 @@
     ]
    },
    {
+    "id": "gallaux/space-jam-recomp",
+    "aliases": [
+     "quiver:space-jam-space-jam-recomp"
+    ],
+    "name": "space-jam-recomp",
+    "game": "Space Jam",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "gallaux/space-jam-recomp"
+    },
+    "description": "Space Jam Recomp is a native C port of Space Jam for PC that includes up to four player support and online play.",
+    "developer": "gallaux",
+    "targets": [
+     "Linux",
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "v0.2.2",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/space-jam-space-jam-recomp"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/a08519ce83330e00ee2d-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "serenityg4k/spaceanimalsrecomp",
     "aliases": [
      "quiver:star-fox-spaceanimalsrecomp"
@@ -159775,7 +161409,7 @@
      "host": "github",
      "path": "SomeoneIsWorking/sparks-of-hope-revamped"
     },
-    "description": "Sparks of Hope: Revamped is a Linux PC port of Mario + Rabbids Sparks of Hope offering 60 frames per second and resolutions up to 4K.",
+    "description": "Sparks of Hope: Revamped is a PC port of Mario + Rabbids Sparks of Hope and Mario + Rabbids Kingdom Battle for Linux and Windows, at 60 frames per second and up to 4K. Either game is enough; with both, a screen at the start asks which to play.\n\nYou need your own game files. Kingdom Battle needs its update 1.9.589692.\n\nIt is early: only the opening and the first battles of each game have been played through. It works with AMD graphics. On NVIDIA cards players have seen a black screen or missing graphics; this is being worked on.",
     "developer": "SomeoneIsWorking",
     "targets": [
      "Linux",
@@ -160371,7 +162005,7 @@
      "host": "github",
      "path": "SomeoneIsWorking/psx-spider-man"
     },
-    "description": "Play Spider-Man (2000) and Spider-Man 2: Enter Electro on PC with widescreen, higher resolution and autosave, and 60 fps in the first game. Bring your own PlayStation discs.",
+    "description": "Play Spider-Man (2000) and Spider-Man 2: Enter Electro on PC with widescreen, higher resolution, autosave and 60 fps in both games. Bring your own PlayStation discs.",
     "developer": "SomeoneIsWorking",
     "targets": [
      "Windows",
@@ -160517,6 +162151,70 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/4fc91883efdd4ed90e07-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "djassie18698/splashdown2-pc",
+    "aliases": [
+     "quiver:splashdown-rides-gone-wild-splashdown-2-pc"
+    ],
+    "name": "Splashdown 2 PC",
+    "game": "Splashdown: Rides Gone Wild",
+    "categories": [
+     "PlayStation 2"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "Djassie18698/splashdown2-pc"
+    },
+    "description": "Splashdown 2 PC is a Windows recompilation of Splashdown: Rides Gone Wild for PlayStation 2 that translates game code to C++ and replaces PS2 hardware with PC code.",
+    "developer": "Djassie18698",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v0.99.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/splashdown-rides-gone-wild-splashdown-2-pc"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/8f6b4fa5505f0d586cb4-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "pintobeanv/splat2nrecomp",
+    "aliases": [
+     "quiver:splatoon-2-splat2nrecomp"
+    ],
+    "name": "Splat2nRecomp",
+    "game": "Splatoon 2",
+    "categories": [
+     "Nintendo Switch"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "PintoBeanV/Splat2nRecomp"
+    },
+    "description": "Splat2nRecomp is an unofficial PC port of Splatoon 2 that allows playing the Hero Mode story on PC.",
+    "developer": "Splat_Prodder",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v0.7.0-beta.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/splatoon-2-splat2nrecomp"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/611448105c14d83ebb8a-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -161592,7 +163290,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.9.1",
+    "catalogVersion": "v0.9.2",
     "links": [
      {
       "label": "Quiver",
@@ -162017,7 +163715,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.1.203",
+    "catalogVersion": "v0.1.204",
     "links": [
      {
       "label": "Quiver",
@@ -162251,7 +163949,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.4.0",
+    "catalogVersion": "v0.5.0",
     "links": [
      {
       "label": "Quiver",
@@ -162643,7 +164341,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.6.0",
+    "catalogVersion": "v0.6.1",
     "links": [
      {
       "label": "Quiver",
@@ -163504,7 +165202,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.6.7-beta.7",
+    "catalogVersion": "v0.6.7-beta.8",
     "links": [
      {
       "label": "Quiver",
@@ -163931,7 +165629,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v2.9.10",
+    "catalogVersion": "v2.9.11",
     "links": [
      {
       "label": "Quiver",
@@ -165084,7 +166782,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "dev-2026-12-28-pursuit-28d06c2",
+    "catalogVersion": "dev-2026-12-29-curling-27c4d77",
     "links": [
      {
       "label": "Quiver",
@@ -165676,7 +167374,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v2.2.2",
+    "catalogVersion": "v2.3.0-unstable.4",
     "links": [
      {
       "label": "Quiver",
@@ -167585,7 +169283,7 @@
     "description": "Syberia – Remastered for Mac is a native Apple Silicon port of Syberia – Remastered with Metal graphics.",
     "developer": "VictorMarcinschi",
     "targets": [],
-    "catalogVersion": "v0.3.0",
+    "catalogVersion": "v0.3.1",
     "links": [
      {
       "label": "Quiver",
@@ -168802,7 +170500,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.9.0",
+    "catalogVersion": "v1.0.0",
     "links": [
      {
       "label": "Quiver",
@@ -169160,7 +170858,7 @@
     "targets": [
      "macOS"
     ],
-    "catalogVersion": "v0.2",
+    "catalogVersion": "v0.4",
     "links": [
      {
       "label": "Quiver",
@@ -169192,7 +170890,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.3.0",
+    "catalogVersion": "v0.3.1",
     "links": [
      {
       "label": "Quiver",
@@ -169523,7 +171221,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.5.1",
+    "catalogVersion": "v0.5.2",
     "links": [
      {
       "label": "Quiver",
@@ -169748,7 +171446,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v2.0.11",
+    "catalogVersion": "v2.0.12",
     "links": [
      {
       "label": "Quiver",
@@ -170690,7 +172388,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.5",
+    "catalogVersion": "v0.1.6",
     "links": [
      {
       "label": "Quiver",
@@ -173014,7 +174712,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "FIX",
+    "catalogVersion": "v0.1.2",
     "links": [
      {
       "label": "Quiver",
@@ -173827,7 +175525,7 @@
      "quiver:rayman-thunderman"
     ],
     "name": "ThunderMan",
-    "game": "Rayman",
+    "game": "Rayman Forever",
     "categories": [
      "Sega Saturn"
     ],
@@ -173849,7 +175547,7 @@
       "url": "https://quiverlauncher.com/apps/rayman-thunderman"
      }
     ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/aa4ddfb3569782d1cc50-capsule.webp",
+    "image": "https://cdn.quiverlauncher.com/art/v1/6bd5929032ea34c2074e-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -174968,7 +176666,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -175101,7 +176799,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v1.1.1",
+    "catalogVersion": "v1.1.2",
     "links": [
      {
       "label": "Quiver",
@@ -175135,7 +176833,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v1.1.1",
+    "catalogVersion": "v1.1.2",
     "links": [
      {
       "label": "Quiver",
@@ -175301,7 +176999,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -175628,7 +177326,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v0.4.2",
+    "catalogVersion": "v0.4.3",
     "links": [
      {
       "label": "Quiver",
@@ -176255,7 +177953,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.7",
+    "catalogVersion": "v0.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -176490,7 +178188,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v2.0.0",
+    "catalogVersion": "v2.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -176754,7 +178452,7 @@
      "macOS",
      "Linux"
     ],
-    "catalogVersion": "v0.3.10",
+    "catalogVersion": "v0.3.11",
     "links": [
      {
       "label": "Quiver",
@@ -177681,7 +179379,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.47.0",
+    "catalogVersion": "v0.48.0",
     "links": [
      {
       "label": "Quiver",
@@ -178902,7 +180600,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.86.110",
+    "catalogVersion": "v0.86.111",
     "links": [
      {
       "label": "Quiver",
@@ -179555,7 +181253,7 @@
     "description": "UltimateFIXDP is a tool for Deadly Premonition The Director's Cut that fixes stability issues and adds graphical enhancements.",
     "developer": "LittleBitUA",
     "targets": [],
-    "catalogVersion": "v1.0.3",
+    "catalogVersion": "v1.0.4",
     "links": [
      {
       "label": "Quiver",
@@ -180278,6 +181976,38 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/5d3a1dc301151fa72e1c-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "chocolife13/undertalelauncher",
+    "aliases": [
+     "quiver:undertale-undertalelauncher"
+    ],
+    "name": "UndertaleLauncher",
+    "game": "Undertale",
+    "categories": [
+     "PC"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "chocolife13/UndertaleLauncher"
+    },
+    "description": "UndertaleLauncher is a launcher for Undertale that manages different game versions and multiple saves with backup indication.",
+    "developer": "chocolife13",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v1.2",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/undertale-undertalelauncher"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/b5aee86b90b1aacd33e5-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -181099,39 +182829,6 @@
     ]
    },
    {
-    "id": "linkssy2/urbanchaosriotresponseburneredition",
-    "aliases": [
-     "quiver:urban-chaos-riot-response-urban-chaos-riot-response-burner-edition"
-    ],
-    "name": "Urban Chaos Riot Response Burner Edition",
-    "game": "Urban Chaos: Riot Response",
-    "categories": [
-     "Xbox"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "linkssy2/UrbanChaosRiotResponseBurnerEdition"
-    },
-    "description": "Urban Chaos Riot Response Burner Edition is a PC port of Urban Chaos: Riot Response with PC rendering and input improvements.",
-    "developer": "linkssy2",
-    "targets": [
-     "Windows",
-     "Linux"
-    ],
-    "catalogVersion": "v0.5.5",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/urban-chaos-riot-response-urban-chaos-riot-response-burner-edition"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/a4e1d0298373986cf784-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
     "id": "thiagordsfx/urban-reign-recomp",
     "aliases": [
      "quiver:urban-reign-urban-reign-pc-port"
@@ -181347,9 +183044,9 @@
     "description": "urbz-recomp is a native PC port of The Urbz: Sims in the City for Windows, Linux, and macOS.",
     "developer": "julian-perge",
     "targets": [
+     "Windows",
      "Linux",
-     "macOS",
-     "Windows"
+     "macOS"
     ],
     "catalogVersion": "v0.6.0-jp.3",
     "links": [
@@ -181518,7 +183215,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "5.0.5",
+    "catalogVersion": "x-preview",
     "links": [
      {
       "label": "Quiver",
@@ -182108,7 +183805,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.93",
+    "catalogVersion": "v1.0.94",
     "links": [
      {
       "label": "Quiver",
@@ -182308,7 +184005,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.1.35",
+    "catalogVersion": "v0.1.36",
     "links": [
      {
       "label": "Quiver",
@@ -182841,7 +184538,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.17",
+    "catalogVersion": "v0.1.18",
     "links": [
      {
       "label": "Quiver",
@@ -183934,6 +185631,41 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/20f3550e65eb53bb0ed3-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "jsp244/vs-smb-recomp",
+    "aliases": [
+     "quiver:vs-super-mario-bros-vs-smb-recomp"
+    ],
+    "name": "vs-smb-recomp",
+    "game": "VS. Super Mario Bros.",
+    "categories": [
+     "Arcade"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "jsp244/vs-smb-recomp"
+    },
+    "description": "VS. Super Mario Bros. is a native PC port of the arcade game VS. Super Mario Bros. that allows for remastered graphics and music from Super Mario All-Stars.",
+    "developer": "jsp244",
+    "targets": [
+     "Android",
+     "Linux",
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "v1.3.11",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/vs-super-mario-bros-vs-smb-recomp"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/32f6ec380b0740fcce96-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -185201,7 +186933,7 @@
      "macOS",
      "Linux"
     ],
-    "catalogVersion": "v1.0.0-rc8-mp",
+    "catalogVersion": "v1.0.0-rc9-mp",
     "links": [
      {
       "label": "Quiver",
@@ -185267,7 +186999,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.0-rc7",
+    "catalogVersion": "v1.0.0-rc8",
     "links": [
      {
       "label": "Quiver",
@@ -185567,38 +187299,6 @@
      {
       "label": "Quiver",
       "url": "https://quiverlauncher.com/apps/wet-wet-recomp-2"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/3a2ca8d837868f803f1e-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
-    "id": "linkssy2/wet-wetter-edition",
-    "aliases": [
-     "quiver:wet-wet-wetter-edition"
-    ],
-    "name": "Wet: Wetter Edition",
-    "game": "WET",
-    "categories": [
-     "Xbox 360"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "linkssy2/Wet-Wetter-Edition"
-    },
-    "description": "Wet: Wetter Edition is a Windows and Linux port of WET that adds mouse aiming, controller support, and ultrawide resolution.",
-    "developer": "linkssy2",
-    "targets": [
-     "Windows"
-    ],
-    "catalogVersion": "v0.1.3",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/wet-wet-wetter-edition"
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/3a2ca8d837868f803f1e-capsule.webp",
@@ -186064,7 +187764,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.0.3",
+    "catalogVersion": "v1.0.4",
     "links": [
      {
       "label": "Quiver",
@@ -186532,6 +188232,40 @@
     ]
    },
    {
+    "id": "rembish/witchspace",
+    "aliases": [
+     "quiver:elite-plus-witchspace"
+    ],
+    "name": "Witchspace",
+    "game": "Elite Plus",
+    "categories": [
+     "PC"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "rembish/witchspace"
+    },
+    "description": "Witchspace is a free reimplementation of Elite Plus for PC that runs on Windows, Linux, and macOS, featuring trading, combat, and missions.",
+    "developer": "rembish",
+    "targets": [
+     "Linux",
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "v0.1.8",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/elite-plus-witchspace"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/1f4a39f1e105f8a3cddb-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "arkana-mechanika-studios/wizards-and-warriors-enhanced",
     "aliases": [
      "quiver:wizards-warriors-wizards-warriors-enhanced"
@@ -186657,6 +188391,39 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/fa47c2aedb1907aa39da-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "deanthecoder/wolfenshine",
+    "aliases": [
+     "quiver:wolfenstein-3d-wolfenshine"
+    ],
+    "name": "Wolfenshine",
+    "game": "Wolfenstein 3D",
+    "categories": [
+     "PC"
+    ],
+    "type": "reimplementation",
+    "repo": {
+     "host": "github",
+     "path": "deanthecoder/Wolfenshine"
+    },
+    "description": "Wolfenshine is a playable, cross-platform reimplementation of the 1992 classic. It reads the maps, artwork, music, and sounds from your own copy of Wolfenstein 3D, then brings them to life through a clean .NET engine written from scratch. At its heart is an authentic 320×200 software-rendered experience. Press F2 and that same game becomes something new: colored lights spill across rooms, muzzle flashes illuminate enemies, fog gathers in the distance, and bright doorways cast descending shafts into the darkness.",
+    "developer": "deanthecoder",
+    "targets": [
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "v0.4",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/wolfenstein-3d-wolfenshine"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/99d6176c488fa3c1a88b-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -186909,7 +188676,7 @@
      "macOS",
      "Android"
     ],
-    "catalogVersion": "v0.8.4-alpha",
+    "catalogVersion": "v0.9.0-alpha",
     "links": [
      {
       "label": "Quiver",
@@ -186942,7 +188709,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.6.1",
+    "catalogVersion": "v0.6.4",
     "links": [
      {
       "label": "Quiver",
@@ -187401,7 +189168,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v3.1.58",
+    "catalogVersion": "v3.1.59",
     "links": [
      {
       "label": "Quiver",
@@ -187537,7 +189304,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -187890,7 +189657,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.4",
+    "catalogVersion": "v0.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -188082,7 +189849,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v3.2",
+    "catalogVersion": "v3.3",
     "links": [
      {
       "label": "Quiver",
@@ -189032,7 +190799,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "20261228.0",
+    "catalogVersion": "20261229.1",
     "links": [
      {
       "label": "Quiver",
@@ -189130,7 +190897,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v2026.12.27.1",
+    "catalogVersion": "v2026.12.28.0",
     "links": [
      {
       "label": "Quiver",
@@ -189395,7 +191162,7 @@
     "targets": [
      "Linux"
     ],
-    "catalogVersion": "v0.1.10",
+    "catalogVersion": "v0.1.11",
     "links": [
      {
       "label": "Quiver",
@@ -191816,6 +193583,38 @@
     ]
    },
    {
+    "id": "ronyasobral3/zerogravity-android",
+    "aliases": [
+     "quiver:zerogravity-android"
+    ],
+    "name": "ZeroGravity Android",
+    "game": "Sonic Riders: Zero Gravity",
+    "categories": [
+     "Wii"
+    ],
+    "type": "emulator",
+    "repo": {
+     "host": "github",
+     "path": "ronyasobral3/ZeroGravity-Android"
+    },
+    "description": "ZeroGravity Android is an experimental emulator frontend for Android ARM64 based on the Dolphin core with Vulkan video and Cubeb audio.",
+    "developer": "ronyasobral3",
+    "targets": [
+     "Android"
+    ],
+    "catalogVersion": "v0.7.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/zerogravity-android"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/8351ee418142cb798596-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "mstan/zeroracersvirtualboyrecomp",
     "aliases": [
      "quiver:zero-racers-zero-racers-virtual-boy-recomp"
@@ -192349,7 +194148,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.4",
+    "catalogVersion": "v1.5",
     "links": [
      {
       "label": "Quiver",
@@ -208441,7 +210240,7 @@
   ]
  },
  "pocket": {
-  "updatedAt": "2026-12-29T03:04:20.422Z",
+  "updatedAt": "2026-12-29T12:51:35.623Z",
   "projects": [
    {
     "id": "emdavfpga-code/openfpga-alpha96v#ar-alpha96v",
@@ -209524,6 +211323,45 @@
     "download": {
      "label": "Pocket 0.2.3",
      "url": "https://github.com/emdavfpga-code/openFPGA-SSV/releases/download/v0.2.3/EmDav-SSV-Pocket-v0.2.3.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
+    "id": "emdavfpga-code/openfpga-genesishd",
+    "aliases": [
+     "pocket:emdav-genesishd62"
+    ],
+    "name": "EmDav.GenesisHD62 (Pocket)",
+    "game": "Sega Genesis / Mega Drive",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "emdavfpga-code/openFPGA-GenesisHD"
+    },
+    "description": "openFPGA console core · Sega 1988",
+    "developer": "EmDav",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "0.6.2",
+    "catalogDate": "2026-12-28",
+    "download": {
+     "label": "Pocket 0.6.2",
+     "url": "https://github.com/emdavfpga-code/openFPGA-GenesisHD/releases/download/v0.6.2/EmDav.GenesisHD62_0.6.2_2026-12-28.zip"
     },
     "links": [
      {
@@ -222391,11 +224229,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.3.0",
-    "catalogDate": "2026-12-27",
+    "catalogVersion": "1.4.0",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 1.3.0",
-     "url": "https://github.com/florianalber/gbc-plus/releases/download/v1.3.0/florianalber.GBCPlus_1.3.0.zip"
+     "label": "Pocket 1.4.0",
+     "url": "https://github.com/florianalber/gbc-plus/releases/download/v1.4.0/florianalber.GBCPlus_1.4.0.zip"
     },
     "links": [
      {
@@ -222430,11 +224268,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.3.0",
-    "catalogDate": "2026-12-27",
+    "catalogVersion": "1.4.0",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 1.3.0",
-     "url": "https://github.com/florianalber/gbc-plus/releases/download/v1.3.0/florianalber.GBPlus_1.3.0.zip"
+     "label": "Pocket 1.4.0",
+     "url": "https://github.com/florianalber/gbc-plus/releases/download/v1.4.0/florianalber.GBPlus_1.4.0.zip"
     },
     "links": [
      {
@@ -223059,6 +224897,45 @@
     "download": {
      "label": "Pocket 0.12.0",
      "url": "https://github.com/interface-2037/PocketIR/releases/download/v0.12.0/interface2037.PocketIR_0.12.0_2026-10-11.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
+    "id": "interface-2037/pocketmatinee",
+    "aliases": [
+     "pocket:interface2037-pocketmatinee"
+    ],
+    "name": "interface2037.PocketMatinee (Pocket)",
+    "game": "PocketMatinee",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "interface-2037/PocketMatinee"
+    },
+    "description": "openFPGA media core · interface2037 2026",
+    "developer": "interface2037",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "0.8.0",
+    "catalogDate": "2026-12-28",
+    "download": {
+     "label": "Pocket 0.8.0",
+     "url": "https://github.com/interface-2037/PocketMatinee/releases/download/v0.8.0/interface2037.PocketMatinee_0.8.0_2026-12-28.zip"
     },
     "links": [
      {
@@ -226902,7 +228779,7 @@
      "pocket:laserrapt0r-megarace2"
     ],
     "name": "laserrapt0r.MegaRace2 (Pocket)",
-    "game": "MegaRace II",
+    "game": "MegaRace 2",
     "categories": [
      "Analogue Pocket"
     ],
@@ -226919,11 +228796,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.3.2",
-    "catalogDate": "2026-12-28",
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 0.3.2",
-     "url": "https://github.com/laserrapt0r/openfpga-megarace2/releases/download/v0.3.2/megarace2-pocket-v0.3.2.zip"
+     "label": "Pocket 1.0.0",
+     "url": "https://github.com/laserrapt0r/openfpga-megarace2/releases/download/v1.0.0/megarace2-pocket-v1.0.0.zip"
     },
     "links": [
      {
