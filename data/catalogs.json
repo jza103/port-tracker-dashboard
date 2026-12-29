@@ -31905,7 +31905,7 @@
   ]
  },
  "quiver": {
-  "updatedAt": "2026-12-29T12:51:35.623Z",
+  "updatedAt": "2026-12-29T22:17:00.247Z",
   "projects": [
    {
     "id": "thefixinhixon/splosionmanrecomp",
@@ -33745,7 +33745,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.5.4",
+    "catalogVersion": "v1.6.0",
     "links": [
      {
       "label": "Quiver",
@@ -34529,7 +34529,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "V3.1",
+    "catalogVersion": "V3.2",
     "links": [
      {
       "label": "Quiver",
@@ -34559,7 +34559,7 @@
     "description": "Ace Combat 5 — Unofficial Android Port is a port of Ace Combat 5: The Unsung War for Android devices, featuring Vulkan 1.3 and touch controls.",
     "developer": "ChunMargin",
     "targets": [],
-    "catalogVersion": "v0.4.0-pre1",
+    "catalogVersion": "v0.4.0",
     "links": [
      {
       "label": "Quiver",
@@ -35073,7 +35073,7 @@
     "description": "Unofficial Android (arm64-v8a) port of Ace Combat 5: The Unsung War (NTSC-U) powered by Vulkan 1.3, SDL3, and an on-device ARM64 JIT.",
     "developer": "ChunMargin",
     "targets": [],
-    "catalogVersion": "v0.4.0-pre1",
+    "catalogVersion": "v0.4.0",
     "links": [
      {
       "label": "Quiver",
@@ -35373,7 +35373,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.182.0",
+    "catalogVersion": "v0.183.0",
     "links": [
      {
       "label": "Quiver",
@@ -35471,7 +35471,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.7.7-alpha",
+    "catalogVersion": "v0.7.8-alpha",
     "links": [
      {
       "label": "Quiver",
@@ -36062,7 +36062,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.8.0",
+    "catalogVersion": "v0.8.1",
     "links": [
      {
       "label": "Quiver",
@@ -37276,7 +37276,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.3.0-beta",
+    "catalogVersion": "v1.4.0-beta",
     "links": [
      {
       "label": "Quiver",
@@ -37376,7 +37376,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v3.6.8",
+    "catalogVersion": "v3.6.9",
     "links": [
      {
       "label": "Quiver",
@@ -37605,7 +37605,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "4.2.6-364-gdf767401d",
+    "catalogVersion": "4.2.6-379-g1b77916bb",
     "links": [
      {
       "label": "Quiver",
@@ -38924,7 +38924,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "1.10.2",
+    "catalogVersion": "1.10.3",
     "links": [
      {
       "label": "Quiver",
@@ -39089,7 +39089,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "2.1",
+    "catalogVersion": "2.2",
     "links": [
      {
       "label": "Quiver",
@@ -39540,10 +39540,8 @@
     },
     "description": "AstralChain-PC is an unofficial Windows port of Astral Chain made by static recompilation with Vulkan support.",
     "developer": "Puddz",
-    "targets": [
-     "Windows"
-    ],
-    "catalogVersion": "2026-12-08.3",
+    "targets": [],
+    "catalogVersion": "2026-12-29",
     "links": [
      {
       "label": "Quiver",
@@ -40303,7 +40301,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.4.1",
+    "catalogVersion": "v0.5.0",
     "links": [
      {
       "label": "Quiver",
@@ -42240,7 +42238,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "preview-503",
+    "catalogVersion": "preview-504",
     "links": [
      {
       "label": "Quiver",
@@ -42304,7 +42302,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.2.3",
+    "catalogVersion": "v0.2.3.1",
     "links": [
      {
       "label": "Quiver",
@@ -42960,7 +42958,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.1.1",
+    "catalogVersion": "v1.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -43844,7 +43842,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.1.1",
+    "catalogVersion": "v1.1.2",
     "links": [
      {
       "label": "Quiver",
@@ -43876,7 +43874,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.2.1",
+    "catalogVersion": "v1.2.2",
     "links": [
      {
       "label": "Quiver",
@@ -45804,7 +45802,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.9.7-18",
+    "catalogVersion": "v0.9.7-20",
     "links": [
      {
       "label": "Quiver",
@@ -45934,7 +45932,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.1.0",
+    "catalogVersion": "v0.1.1",
     "links": [
      {
       "label": "Quiver",
@@ -46067,7 +46065,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "1.1",
+    "catalogVersion": "1.3",
     "links": [
      {
       "label": "Quiver",
@@ -46237,7 +46235,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -47151,7 +47149,7 @@
      "Android",
      "Linux"
     ],
-    "catalogVersion": "v0.5.12",
+    "catalogVersion": "v0.5.14",
     "links": [
      {
       "label": "Quiver",
@@ -47254,7 +47252,7 @@
      "Android",
      "Linux"
     ],
-    "catalogVersion": "v0.3.46",
+    "catalogVersion": "v0.3.48",
     "links": [
      {
       "label": "Quiver",
@@ -47385,7 +47383,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.1",
+    "catalogVersion": "v0.2.4",
     "links": [
      {
       "label": "Quiver",
@@ -47717,7 +47715,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.1.40.0-R5.4",
+    "catalogVersion": "v1.0.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -48834,7 +48832,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.3.6",
+    "catalogVersion": "v0.3.7",
     "links": [
      {
       "label": "Quiver",
@@ -49556,7 +49554,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "1.2.0",
+    "catalogVersion": "1.2.0-nightly",
     "links": [
      {
       "label": "Quiver",
@@ -50837,7 +50835,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "cdda-experimental-2026-12-29-0647",
+    "catalogVersion": "cdda-experimental-2026-12-29-1527",
     "links": [
      {
       "label": "Quiver",
@@ -52278,7 +52276,7 @@
     "description": "Chrono Trigger is a bit-exact decompilation of the Super Nintendo game, available for Windows, macOS, and Linux.",
     "developer": "Jeffrey Wilbur, Strut B, LLC",
     "targets": [],
-    "catalogVersion": "",
+    "catalogVersion": "v1.3",
     "links": [
      {
       "label": "Quiver",
@@ -53897,7 +53895,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.8.1",
+    "catalogVersion": "v1.0.0",
     "links": [
      {
       "label": "Quiver",
@@ -55379,7 +55377,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.1",
+    "catalogVersion": "v0.1.2",
     "links": [
      {
       "label": "Quiver",
@@ -55513,7 +55511,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.5.1",
+    "catalogVersion": "v0.5.2",
     "links": [
      {
       "label": "Quiver",
@@ -55739,7 +55737,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v4.3.0",
+    "catalogVersion": "v4.4.0",
     "links": [
      {
       "label": "Quiver",
@@ -57447,7 +57445,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.5.1",
+    "catalogVersion": "v0.5.2",
     "links": [
      {
       "label": "Quiver",
@@ -58010,7 +58008,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.14.3",
+    "catalogVersion": "v1.14.5",
     "links": [
      {
       "label": "Quiver",
@@ -58307,7 +58305,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.4.1",
+    "catalogVersion": "v0.5.0",
     "links": [
      {
       "label": "Quiver",
@@ -58569,7 +58567,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.2.1",
+    "catalogVersion": "v1.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -60532,7 +60530,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.58.0",
+    "catalogVersion": "v0.59.0",
     "links": [
      {
       "label": "Quiver",
@@ -65279,7 +65277,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "widescreen-xbox-update",
+    "catalogVersion": "3ww-preview-1",
     "links": [
      {
       "label": "Quiver",
@@ -67222,7 +67220,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.6.4-test",
+    "catalogVersion": "v0.6.4-test2",
     "links": [
      {
       "label": "Quiver",
@@ -67254,7 +67252,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.5.2",
+    "catalogVersion": "v0.5.3",
     "links": [
      {
       "label": "Quiver",
@@ -67650,7 +67648,7 @@
      "Linux",
      "Android"
     ],
-    "catalogVersion": "staging-623ab1e445ec3803fa29058e12579c45f046247e-a4b41fd317ee",
+    "catalogVersion": "staging-b14edeeeff7236d523e65ee82767d79907619a40-bdd60c04a09e",
     "links": [
      {
       "label": "Quiver",
@@ -67883,7 +67881,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "beta-7",
+    "catalogVersion": "beta-7.1",
     "links": [
      {
       "label": "Quiver",
@@ -68143,7 +68141,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.9",
+    "catalogVersion": "v1.11",
     "links": [
      {
       "label": "Quiver",
@@ -70372,7 +70370,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "engage-v0.1.0-alpha.26",
+    "catalogVersion": "engage-v0.1.0-alpha.27",
     "links": [
      {
       "label": "Quiver",
@@ -70664,7 +70662,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.14.1",
+    "catalogVersion": "v0.14.2",
     "links": [
      {
       "label": "Quiver",
@@ -72180,7 +72178,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.9.5",
+    "catalogVersion": "v.0.9.5-SteamDeck-Flatpack",
     "links": [
      {
       "label": "Quiver",
@@ -72471,7 +72469,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "0.9",
+    "catalogVersion": "0.9.1",
     "links": [
      {
       "label": "Quiver",
@@ -74201,7 +74199,7 @@
     "targets": [
      "macOS"
     ],
-    "catalogVersion": "v0.6.38",
+    "catalogVersion": "v0.6.41",
     "links": [
      {
       "label": "Quiver",
@@ -74233,7 +74231,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v2.0.75",
+    "catalogVersion": "v2.0.77",
     "links": [
      {
       "label": "Quiver",
@@ -74265,7 +74263,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.4.35",
+    "catalogVersion": "v0.4.36",
     "links": [
      {
       "label": "Quiver",
@@ -74297,7 +74295,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v1.0.68",
+    "catalogVersion": "v1.0.70",
     "links": [
      {
       "label": "Quiver",
@@ -74365,7 +74363,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.9.5",
+    "catalogVersion": "v0.9.5.1",
     "links": [
      {
       "label": "Quiver",
@@ -74531,7 +74529,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.4.0",
+    "catalogVersion": "v1.5.0",
     "links": [
      {
       "label": "Quiver",
@@ -74793,7 +74791,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.4.0",
+    "catalogVersion": "v2026.12.29.2011",
     "links": [
      {
       "label": "Quiver",
@@ -76434,7 +76432,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.2.2",
+    "catalogVersion": "v0.2.3",
     "links": [
      {
       "label": "Quiver",
@@ -76992,7 +76990,7 @@
      "iOS",
      "macOS"
     ],
-    "catalogVersion": "v0.10.84",
+    "catalogVersion": "v0.10.85",
     "links": [
      {
       "label": "Quiver",
@@ -77458,39 +77456,6 @@
      {
       "label": "Quiver",
       "url": "https://quiverlauncher.com/apps/rollercoaster-tycoon-freerct"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/3fc13769f264fabb2fc2-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
-    "id": "freerct/freerct",
-    "aliases": [
-     "quiver:rollercoaster-tycoon-freerct-2"
-    ],
-    "name": "FreeRCT",
-    "game": "RollerCoaster Tycoon",
-    "categories": [
-     "PC"
-    ],
-    "type": "reimplementation",
-    "repo": {
-     "host": "github",
-     "path": "FreeRCT/FreeRCT"
-    },
-    "description": "FreeRCT is a native PC port of RollerCoaster Tycoon.",
-    "developer": "FreeRCT",
-    "targets": [
-     "Linux",
-     "Windows"
-    ],
-    "catalogVersion": "0.1",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/rollercoaster-tycoon-freerct-2"
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/3fc13769f264fabb2fc2-capsule.webp",
@@ -78376,7 +78341,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "2.2",
+    "catalogVersion": "2.3",
     "links": [
      {
       "label": "Quiver",
@@ -79529,7 +79494,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v2.6",
+    "catalogVersion": "v3.0",
     "links": [
      {
       "label": "Quiver",
@@ -80023,7 +79988,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.2.1",
+    "catalogVersion": "v0.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -80214,7 +80179,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "1.1.2",
+    "catalogVersion": "1.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -81057,7 +81022,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.1.3",
+    "catalogVersion": "v0.1.4",
     "links": [
      {
       "label": "Quiver",
@@ -82789,7 +82754,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.9.10",
+    "catalogVersion": "v0.9.11",
     "links": [
      {
       "label": "Quiver",
@@ -82890,7 +82855,7 @@
      "iOS",
      "Windows"
     ],
-    "catalogVersion": "v0.6.7",
+    "catalogVersion": "v0.6.8",
     "links": [
      {
       "label": "Quiver",
@@ -82956,7 +82921,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "2.4",
+    "catalogVersion": "2.5",
     "links": [
      {
       "label": "Quiver",
@@ -83118,7 +83083,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.3",
+    "catalogVersion": "v0.2.6",
     "links": [
      {
       "label": "Quiver",
@@ -83875,7 +83840,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.11.3-beta",
+    "catalogVersion": "v0.11.5-beta",
     "links": [
      {
       "label": "Quiver",
@@ -86284,7 +86249,7 @@
      "Linux",
      "Android"
     ],
-    "catalogVersion": "v0.14.0",
+    "catalogVersion": "v0.14.1",
     "links": [
      {
       "label": "Quiver",
@@ -87238,7 +87203,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.16.2",
+    "catalogVersion": "v0.16.3",
     "links": [
      {
       "label": "Quiver",
@@ -87929,7 +87894,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.1.1",
+    "catalogVersion": "v0.1.2",
     "links": [
      {
       "label": "Quiver",
@@ -90829,7 +90794,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "xbox-poc",
+    "catalogVersion": "v0.9.29",
     "links": [
      {
       "label": "Quiver",
@@ -91284,7 +91249,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.4",
+    "catalogVersion": "v1.5",
     "links": [
      {
       "label": "Quiver",
@@ -91675,7 +91640,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -92037,7 +92002,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "build-873.1-d0f05af0e101",
+    "catalogVersion": "build-877.1-3a667363315a",
     "links": [
      {
       "label": "Quiver",
@@ -93213,7 +93178,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.5.2",
+    "catalogVersion": "v0.5.3",
     "links": [
      {
       "label": "Quiver",
@@ -94000,7 +93965,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.10.0",
+    "catalogVersion": "v0.10.2",
     "links": [
      {
       "label": "Quiver",
@@ -94723,7 +94688,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.1.3",
+    "catalogVersion": "v1.1.4",
     "links": [
      {
       "label": "Quiver",
@@ -94789,7 +94754,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -95058,38 +95023,6 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/4bcf772c52236697351a-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
-    "id": "duck912/kar-ns2-recomp",
-    "aliases": [
-     "quiver:kirby-air-riders-kar-ns2-recomp"
-    ],
-    "name": "kar-ns2-recomp",
-    "game": "Kirby Air Riders",
-    "categories": [
-     "Other"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "Duck912/kar-ns2-recomp"
-    },
-    "description": "kar-ns2-recomp is a native Windows PC port of Kirby Air Riders made by static recompilation with NVN-HLE rendering on Vulkan.",
-    "developer": "Duck",
-    "targets": [
-     "Windows"
-    ],
-    "catalogVersion": "v0.1.5",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/kirby-air-riders-kar-ns2-recomp"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/24c1d60c45fd7220bf4e-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -95409,7 +95342,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.4",
+    "catalogVersion": "v1.0.5",
     "links": [
      {
       "label": "Quiver",
@@ -95831,7 +95764,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.0.6",
+    "catalogVersion": "v1.0.7",
     "links": [
      {
       "label": "Quiver",
@@ -98731,7 +98664,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.8.1",
+    "catalogVersion": "v1.8.2",
     "links": [
      {
       "label": "Quiver",
@@ -99220,7 +99153,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.4.7",
+    "catalogVersion": "v0.4.8",
     "links": [
      {
       "label": "Quiver",
@@ -99548,7 +99481,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "nightly",
+    "catalogVersion": "build-861",
     "links": [
      {
       "label": "Quiver",
@@ -99711,7 +99644,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.2-beta.8",
+    "catalogVersion": "v0.2.2",
     "links": [
      {
       "label": "Quiver",
@@ -100303,7 +100236,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.1-exp15",
+    "catalogVersion": "v0.1.1-exp16",
     "links": [
      {
       "label": "Quiver",
@@ -100336,7 +100269,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.1",
+    "catalogVersion": "v0.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -100368,7 +100301,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.28-beta",
+    "catalogVersion": "v0.1.29-beta",
     "links": [
      {
       "label": "Quiver",
@@ -100628,7 +100561,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.1.0",
+    "catalogVersion": "v1.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -102614,7 +102547,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.2.3",
+    "catalogVersion": "v0.2.4",
     "links": [
      {
       "label": "Quiver",
@@ -102746,7 +102679,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "0.9.29.0-beta-cave-mini-map-fix",
+    "catalogVersion": "0.9.30.0-alpha-stable-add-languages",
     "links": [
      {
       "label": "Quiver",
@@ -103502,7 +103435,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.1",
+    "catalogVersion": "v1.2",
     "links": [
      {
       "label": "Quiver",
@@ -103963,7 +103896,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.124",
+    "catalogVersion": "v0.2.125",
     "links": [
      {
       "label": "Quiver",
@@ -103996,7 +103929,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.147",
+    "catalogVersion": "v0.2.150",
     "links": [
      {
       "label": "Quiver",
@@ -104063,7 +103996,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.21",
+    "catalogVersion": "v0.2.23",
     "links": [
      {
       "label": "Quiver",
@@ -104096,7 +104029,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.128",
+    "catalogVersion": "v0.2.129",
     "links": [
      {
       "label": "Quiver",
@@ -104623,7 +104556,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.3.2",
+    "catalogVersion": "v0.4.0",
     "links": [
      {
       "label": "Quiver",
@@ -105180,7 +105113,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.4.5",
+    "catalogVersion": "v0.4.6",
     "links": [
      {
       "label": "Quiver",
@@ -105671,7 +105604,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.8.8",
+    "catalogVersion": "v0.8.9",
     "links": [
      {
       "label": "Quiver",
@@ -106091,7 +106024,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v.0.9.2",
+    "catalogVersion": "v.0.9.6",
     "links": [
      {
       "label": "Quiver",
@@ -106724,7 +106657,7 @@
      "macOS",
      "Linux"
     ],
-    "catalogVersion": "v0.4.2",
+    "catalogVersion": "v0.4.3",
     "links": [
      {
       "label": "Quiver",
@@ -107121,7 +107054,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.57.0",
+    "catalogVersion": "v0.58.0",
     "links": [
      {
       "label": "Quiver",
@@ -109146,7 +109079,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.12.1",
+    "catalogVersion": "v0.13.0",
     "links": [
      {
       "label": "Quiver",
@@ -109412,7 +109345,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.9.0",
+    "catalogVersion": "v0.10.0",
     "links": [
      {
       "label": "Quiver",
@@ -110334,7 +110267,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -110954,7 +110887,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v2026.12.29.0514",
+    "catalogVersion": "v2026.12.29.0754",
     "links": [
      {
       "label": "Quiver",
@@ -112488,7 +112421,7 @@
     "description": "mspacman-recomp is a native PC port of Ms. Pac-Man Maze Madness for Windows, macOS, and Linux, featuring widescreen, higher resolution, and random levels.",
     "developer": "DrkBnkl",
     "targets": [],
-    "catalogVersion": "v0.2.3",
+    "catalogVersion": "v0.2.4",
     "links": [
      {
       "label": "Quiver",
@@ -113207,7 +113140,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.1.22",
+    "catalogVersion": "v0.1.23",
     "links": [
      {
       "label": "Quiver",
@@ -113436,7 +113369,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.9",
+    "catalogVersion": "v0.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -114185,7 +114118,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "11/27/26",
+    "catalogVersion": "12/29/26",
     "links": [
      {
       "label": "Quiver",
@@ -115423,7 +115356,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.4.6",
+    "catalogVersion": "v0.4.7",
     "links": [
      {
       "label": "Quiver",
@@ -116169,7 +116102,7 @@
     "targets": [
      "macOS"
     ],
-    "catalogVersion": "v1.1.0",
+    "catalogVersion": "v1.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -116201,7 +116134,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.06",
+    "catalogVersion": "v0.07",
     "links": [
      {
       "label": "Quiver",
@@ -116265,7 +116198,7 @@
     "targets": [
      "macOS"
     ],
-    "catalogVersion": "v1.1.0",
+    "catalogVersion": "v1.1.1",
     "links": [
      {
       "label": "Quiver",
@@ -116973,7 +116906,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v5.0.0",
+    "catalogVersion": "v7.4.0-beta",
     "links": [
      {
       "label": "Quiver",
@@ -117005,7 +116938,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.6.0",
+    "catalogVersion": "v0.7.0",
     "links": [
      {
       "label": "Quiver",
@@ -117199,7 +117132,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.1.6-test2",
+    "catalogVersion": "v0.1.6-test3",
     "links": [
      {
       "label": "Quiver",
@@ -117457,7 +117390,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.6.5",
+    "catalogVersion": "v0.6.6",
     "links": [
      {
       "label": "Quiver",
@@ -118379,7 +118312,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v0.1.16",
+    "catalogVersion": "nightly",
     "links": [
      {
       "label": "Quiver",
@@ -118479,7 +118412,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.0.0-rc.7",
+    "catalogVersion": "v1.0.0-rc.7.nightly.20261229",
     "links": [
      {
       "label": "Quiver",
@@ -120163,7 +120096,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.2.3",
+    "catalogVersion": "v1.2.4",
     "links": [
      {
       "label": "Quiver",
@@ -120691,7 +120624,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.4.0",
+    "catalogVersion": "v1.4.1",
     "links": [
      {
       "label": "Quiver",
@@ -121981,7 +121914,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.1.45-beta",
+    "catalogVersion": "v0.1.46-beta",
     "links": [
      {
       "label": "Quiver",
@@ -122287,7 +122220,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.8",
+    "catalogVersion": "v1.0.9",
     "links": [
      {
       "label": "Quiver",
@@ -124066,7 +123999,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.9.18",
+    "catalogVersion": "v0.9.19",
     "links": [
      {
       "label": "Quiver",
@@ -124265,7 +124198,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.0-preview.3",
+    "catalogVersion": "v0.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -125304,7 +125237,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.9",
+    "catalogVersion": "v0.1.10",
     "links": [
      {
       "label": "Quiver",
@@ -126176,7 +126109,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.1.37",
+    "catalogVersion": "v1.1.38",
     "links": [
      {
       "label": "Quiver",
@@ -127796,7 +127729,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.9.4",
+    "catalogVersion": "v0.9.5",
     "links": [
      {
       "label": "Quiver",
@@ -127932,7 +127865,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.9.11-beta",
+    "catalogVersion": "v0.9.12-beta",
     "links": [
      {
       "label": "Quiver",
@@ -128000,7 +127933,7 @@
      "iOS",
      "Windows"
     ],
-    "catalogVersion": "v1.1.8",
+    "catalogVersion": "v1.1.9",
     "links": [
      {
       "label": "Quiver",
@@ -128754,7 +128687,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.1.2",
+    "catalogVersion": "v0.1.3",
     "links": [
      {
       "label": "Quiver",
@@ -128820,7 +128753,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.1.7",
+    "catalogVersion": "v1.1.9",
     "links": [
      {
       "label": "Quiver",
@@ -129473,7 +129406,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.2-dev",
+    "catalogVersion": "v0.3-dev",
     "links": [
      {
       "label": "Quiver",
@@ -129701,7 +129634,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v2.9.271",
+    "catalogVersion": "v2.9.274",
     "links": [
      {
       "label": "Quiver",
@@ -129805,7 +129738,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.4.2",
+    "catalogVersion": "v0.4.3",
     "links": [
      {
       "label": "Quiver",
@@ -130036,7 +129969,7 @@
      "iOS",
      "Windows"
     ],
-    "catalogVersion": "1.3",
+    "catalogVersion": "1.3-prerelease+26",
     "links": [
      {
       "label": "Quiver",
@@ -131204,7 +131137,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.3.7",
+    "catalogVersion": "v0.3.8",
     "links": [
      {
       "label": "Quiver",
@@ -134782,7 +134715,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0",
+    "catalogVersion": "v1.1",
     "links": [
      {
       "label": "Quiver",
@@ -134975,7 +134908,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.4",
+    "catalogVersion": "v1.0.6",
     "links": [
      {
       "label": "Quiver",
@@ -137134,7 +137067,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.8.10",
+    "catalogVersion": "v0.8.11",
     "links": [
      {
       "label": "Quiver",
@@ -137265,7 +137198,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "deps-ffmpeg-9.0.3-vekta1",
+    "catalogVersion": "v0.9.0",
     "links": [
      {
       "label": "Quiver",
@@ -139146,7 +139079,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.157",
+    "catalogVersion": "latest-aces",
     "links": [
      {
       "label": "Quiver",
@@ -139444,7 +139377,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -139869,7 +139802,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -141172,7 +141105,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.5",
+    "catalogVersion": "v0.1.6",
     "links": [
      {
       "label": "Quiver",
@@ -141370,7 +141303,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "kit-de2482a0d2ddf0998cbb7c84",
+    "catalogVersion": "kit-1fed80c39825b5601913ddc0",
     "links": [
      {
       "label": "Quiver",
@@ -141403,7 +141336,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.5.0",
+    "catalogVersion": "v0.5.1",
     "links": [
      {
       "label": "Quiver",
@@ -141570,7 +141503,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v3.0.3.2",
+    "catalogVersion": "v3.0.3.3",
     "links": [
      {
       "label": "Quiver",
@@ -142350,7 +142283,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.15.0",
+    "catalogVersion": "v1.16.1",
     "links": [
      {
       "label": "Quiver",
@@ -142641,7 +142574,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.3.0",
+    "catalogVersion": "v1.3.1",
     "links": [
      {
       "label": "Quiver",
@@ -142976,7 +142909,7 @@
      "macOS",
      "Android"
     ],
-    "catalogVersion": "v0.28.9",
+    "catalogVersion": "v0.28.10",
     "links": [
      {
       "label": "Quiver",
@@ -143075,7 +143008,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.10.0",
+    "catalogVersion": "v0.10.1",
     "links": [
      {
       "label": "Quiver",
@@ -143806,7 +143739,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.1.0",
+    "catalogVersion": "v0.1.2",
     "links": [
      {
       "label": "Quiver",
@@ -144071,7 +144004,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.2.3",
+    "catalogVersion": "v0.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -144236,7 +144169,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.10.2",
+    "catalogVersion": "v0.10.3",
     "links": [
      {
       "label": "Quiver",
@@ -145029,7 +144962,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v2.1.2",
+    "catalogVersion": "v2.1.3",
     "links": [
      {
       "label": "Quiver",
@@ -145530,7 +145463,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "residentevil-v1.4.3",
+    "catalogVersion": "residentevil-v1.5.0",
     "links": [
      {
       "label": "Quiver",
@@ -148026,7 +147959,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.3",
+    "catalogVersion": "v1.0.4",
     "links": [
      {
       "label": "Quiver",
@@ -149274,7 +149207,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.0.2",
+    "catalogVersion": "v0.0.6",
     "links": [
      {
       "label": "Quiver",
@@ -149734,7 +149667,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.4.0",
+    "catalogVersion": "v0.5.0",
     "links": [
      {
       "label": "Quiver",
@@ -149766,7 +149699,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.5.3",
+    "catalogVersion": "v0.6.3",
     "links": [
      {
       "label": "Quiver",
@@ -150754,7 +150687,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.2.7",
+    "catalogVersion": "v1.2.8",
     "links": [
      {
       "label": "Quiver",
@@ -151641,7 +151574,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.2",
+    "catalogVersion": "v0.1.3",
     "links": [
      {
       "label": "Quiver",
@@ -152267,7 +152200,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v1.0.3",
+    "catalogVersion": "v1.0.4",
     "links": [
      {
       "label": "Quiver",
@@ -153476,7 +153409,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.81.3",
+    "catalogVersion": "v0.81.5",
     "links": [
      {
       "label": "Quiver",
@@ -154132,7 +154065,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v2.1.1",
+    "catalogVersion": "v2.2",
     "links": [
      {
       "label": "Quiver",
@@ -154164,7 +154097,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.18",
+    "catalogVersion": "v0.1.19",
     "links": [
      {
       "label": "Quiver",
@@ -154663,7 +154596,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.1.15",
+    "catalogVersion": "v0.1.16",
     "links": [
      {
       "label": "Quiver",
@@ -155152,7 +155085,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.9.17-beta.3",
+    "catalogVersion": "v1.9.17-beta.4",
     "links": [
      {
       "label": "Quiver",
@@ -155581,7 +155514,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.3.47-mac.1",
+    "catalogVersion": "v0.3.47-mac.5",
     "links": [
      {
       "label": "Quiver",
@@ -157017,7 +156950,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v2.0.1",
+    "catalogVersion": "v2.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -157313,7 +157246,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.9.0-beta.2",
+    "catalogVersion": "v0.9.0-beta.3",
     "links": [
      {
       "label": "Quiver",
@@ -157909,7 +157842,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.2.4",
+    "catalogVersion": "v0.2.5",
     "links": [
      {
       "label": "Quiver",
@@ -158495,7 +158428,7 @@
      "Android",
      "Linux"
     ],
-    "catalogVersion": "0.71.5-beta",
+    "catalogVersion": "0.71.6-beta",
     "links": [
      {
       "label": "Quiver",
@@ -161088,7 +161021,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.2.2",
+    "catalogVersion": "v0.2.3",
     "links": [
      {
       "label": "Quiver",
@@ -161415,7 +161348,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.4.0",
+    "catalogVersion": "v0.5.0",
     "links": [
      {
       "label": "Quiver",
@@ -161547,7 +161480,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.3",
     "links": [
      {
       "label": "Quiver",
@@ -161745,7 +161678,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.1.4-windows-beta.5",
+    "catalogVersion": "v0.1.5-windows-beta.6",
     "links": [
      {
       "label": "Quiver",
@@ -162012,7 +161945,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.4.2",
+    "catalogVersion": "v0.4.3",
     "links": [
      {
       "label": "Quiver",
@@ -162175,7 +162108,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.99.0",
+    "catalogVersion": "v0.99.1",
     "links": [
      {
       "label": "Quiver",
@@ -162207,7 +162140,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.7.0-beta.1",
+    "catalogVersion": "v0.7.0-beta.5",
     "links": [
      {
       "label": "Quiver",
@@ -162568,7 +162501,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.5.1",
+    "catalogVersion": "v0.6.0",
     "links": [
      {
       "label": "Quiver",
@@ -162731,7 +162664,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.13.0",
+    "catalogVersion": "v0.14.0",
     "links": [
      {
       "label": "Quiver",
@@ -162765,7 +162698,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.4.2",
+    "catalogVersion": "v0.4.3",
     "links": [
      {
       "label": "Quiver",
@@ -164507,7 +164440,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.34",
+    "catalogVersion": "v0.2.36",
     "links": [
      {
       "label": "Quiver",
@@ -166782,7 +166715,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "dev-2026-12-29-curling-27c4d77",
+    "catalogVersion": "dev-2026-12-29-trampoline2-5dfa8a5",
     "links": [
      {
       "label": "Quiver",
@@ -167374,7 +167307,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v2.3.0-unstable.4",
+    "catalogVersion": "v2.2.6",
     "links": [
      {
       "label": "Quiver",
@@ -168300,7 +168233,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "e58963a",
+    "catalogVersion": "5e9c31a",
     "links": [
      {
       "label": "Quiver",
@@ -170730,7 +170663,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.3.4",
+    "catalogVersion": "v0.3.5",
     "links": [
      {
       "label": "Quiver",
@@ -171446,7 +171379,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v2.0.12",
+    "catalogVersion": "v2.1.0",
     "links": [
      {
       "label": "Quiver",
@@ -171610,7 +171543,7 @@
      "Linux",
      "Android"
     ],
-    "catalogVersion": "v0.6.0",
+    "catalogVersion": "v1.0.0",
     "links": [
      {
       "label": "Quiver",
@@ -172649,7 +172582,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -173005,7 +172938,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -173401,7 +173334,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.99.3-release",
+    "catalogVersion": "v0.99.4-release",
     "links": [
      {
       "label": "Quiver",
@@ -176203,7 +176136,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.4.1-beta",
+    "catalogVersion": "v0.4.2-beta",
     "links": [
      {
       "label": "Quiver",
@@ -176799,7 +176732,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v1.1.2",
+    "catalogVersion": "v1.1.3",
     "links": [
      {
       "label": "Quiver",
@@ -176833,7 +176766,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v1.1.2",
+    "catalogVersion": "v1.1.3",
     "links": [
      {
       "label": "Quiver",
@@ -176965,7 +176898,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -177657,7 +177590,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.5",
+    "catalogVersion": "v1.0.6",
     "links": [
      {
       "label": "Quiver",
@@ -177691,7 +177624,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.5",
+    "catalogVersion": "v1.0.6",
     "links": [
      {
       "label": "Quiver",
@@ -178155,7 +178088,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.6.0-rc3",
+    "catalogVersion": "v0.6.0-rc4",
     "links": [
      {
       "label": "Quiver",
@@ -178320,7 +178253,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -179181,7 +179114,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.8",
+    "catalogVersion": "v1.10.1",
     "links": [
      {
       "label": "Quiver",
@@ -179280,7 +179213,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "2026-12.16.16218",
+    "catalogVersion": "2026-12.16.16219",
     "links": [
      {
       "label": "Quiver",
@@ -179379,7 +179312,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.48.0",
+    "catalogVersion": "v0.49.1",
     "links": [
      {
       "label": "Quiver",
@@ -179409,7 +179342,7 @@
     "description": "Trivarda is a Rust recompilation of The Settlers 3 for PC that runs without Wine or an emulator.",
     "developer": "pietrondo",
     "targets": [],
-    "catalogVersion": "v0.1.16",
+    "catalogVersion": "v0.1.17",
     "links": [
      {
       "label": "Quiver",
@@ -179673,7 +179606,7 @@
      "macOS",
      "Linux"
     ],
-    "catalogVersion": "v0.1.12",
+    "catalogVersion": "v0.1.13",
     "links": [
      {
       "label": "Quiver",
@@ -180369,7 +180302,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.0.3",
+    "catalogVersion": "v1.0.4",
     "links": [
      {
       "label": "Quiver",
@@ -181710,7 +181643,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.9.4",
+    "catalogVersion": "v0.9.5",
     "links": [
      {
       "label": "Quiver",
@@ -183345,7 +183278,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.4.2",
+    "catalogVersion": "v0.4.3",
     "links": [
      {
       "label": "Quiver",
@@ -184205,7 +184138,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.5.3",
+    "catalogVersion": "v0.5.4",
     "links": [
      {
       "label": "Quiver",
@@ -184373,7 +184306,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.0-beta.5",
+    "catalogVersion": "v0.1.0-beta.6",
     "links": [
      {
       "label": "Quiver",
@@ -184538,7 +184471,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.18",
+    "catalogVersion": "v0.1.19",
     "links": [
      {
       "label": "Quiver",
@@ -185229,7 +185162,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "vodka-continued-1.1.4-beta.3",
+    "catalogVersion": "vodka-continued-1.1.4",
     "links": [
      {
       "label": "Quiver",
@@ -185489,7 +185422,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.1.21",
+    "catalogVersion": "v0.1.22",
     "links": [
      {
       "label": "Quiver",
@@ -186023,7 +185956,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -186835,7 +186768,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.1.5",
+    "catalogVersion": "v0.1.6",
     "links": [
      {
       "label": "Quiver",
@@ -187326,7 +187259,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "2.6",
+    "catalogVersion": "2.7",
     "links": [
      {
       "label": "Quiver",
@@ -188709,7 +188642,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.6.4",
+    "catalogVersion": "v0.6.8",
     "links": [
      {
       "label": "Quiver",
@@ -189236,7 +189169,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -189270,7 +189203,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.0.1",
+    "catalogVersion": "v1.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -189561,7 +189494,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.6.1-beta",
+    "catalogVersion": "v0.6.2-beta",
     "links": [
      {
       "label": "Quiver",
@@ -190176,7 +190109,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.5.27",
+    "catalogVersion": "v0.5.29",
     "links": [
      {
       "label": "Quiver",
@@ -190469,7 +190402,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.6.0",
+    "catalogVersion": "v0.6.1",
     "links": [
      {
       "label": "Quiver",
@@ -190799,7 +190732,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "20261229.1",
+    "catalogVersion": "20261229.3",
     "links": [
      {
       "label": "Quiver",
@@ -191030,7 +190963,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "2.0",
+    "catalogVersion": "2.1",
     "links": [
      {
       "label": "Quiver",
@@ -191064,7 +190997,7 @@
      "macOS",
      "Linux"
     ],
-    "catalogVersion": "v1.0.4",
+    "catalogVersion": "v1.0.5",
     "links": [
      {
       "label": "Quiver",
@@ -191361,7 +191294,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.2.1",
+    "catalogVersion": "v0.2.2",
     "links": [
      {
       "label": "Quiver",
@@ -193537,7 +193470,7 @@
      "Linux",
      "Android"
     ],
-    "catalogVersion": "v0.6.2",
+    "catalogVersion": "v0.6.3",
     "links": [
      {
       "label": "Quiver",
@@ -194261,7 +194194,7 @@
   ]
  },
  "mister": {
-  "updatedAt": "2026-12-29T03:04:20.422Z",
+  "updatedAt": "2026-12-29T22:17:00.247Z",
   "projects": [
    {
     "id": "mister-devel/3b1",
@@ -210204,7 +210137,7 @@
     "developer": "TheJesusFish",
     "updateAll": "optional",
     "updateAllDb": "Dual RAM Console Cores",
-    "catalogDate": "2026-11-23",
+    "catalogDate": "2026-12-29",
     "links": [],
     "sources": [
      "mister"
@@ -210240,7 +210173,7 @@
   ]
  },
  "pocket": {
-  "updatedAt": "2026-12-29T12:51:35.623Z",
+  "updatedAt": "2026-12-29T22:17:00.247Z",
   "projects": [
    {
     "id": "emdavfpga-code/openfpga-alpha96v#ar-alpha96v",
@@ -210616,11 +210549,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.7.0",
-    "catalogDate": "2026-12-26",
+    "catalogVersion": "0.8.0",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 0.7.0",
-     "url": "https://github.com/kewalker/gba-core/releases/download/v0.7.0/BitBird.GBA_0.7.0.zip"
+     "label": "Pocket 0.8.0",
+     "url": "https://github.com/kewalker/gba-core/releases/download/v0.8.0/BitBird.GBA_0.8.0.zip"
     },
     "links": [
      {
@@ -218728,11 +218661,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.0.3",
-    "catalogDate": "2026-12-13",
+    "catalogVersion": "1.0.4",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 1.0.3",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Asuka_and_Asuka/Asuka_Pocket.zip"
+     "label": "Pocket 1.0.4",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0d28c91cba577edc640b737607cfc3239206863e/Asuka_and_Asuka/Asuka_Pocket.zip"
     },
     "links": [
      {
@@ -218771,7 +218704,7 @@
     "catalogDate": "2026-12-17",
     "download": {
      "label": "Pocket 0.1.1-m15",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/B_Rap_Boys/BRapBoys_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/B_Rap_Boys/BRapBoys_Pocket.zip"
     },
     "links": [
      {
@@ -218810,7 +218743,7 @@
     "catalogDate": "2026-12-11",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/The_Berlin_Wall/BerlinWall_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/The_Berlin_Wall/BerlinWall_Pocket.zip"
     },
     "links": [
      {
@@ -218845,11 +218778,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.1.1",
-    "catalogDate": "2026-12-13",
+    "catalogVersion": "0.1.2",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 0.1.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Blood_Warrior/BloodWarrior_Pocket.zip"
+     "label": "Pocket 0.1.2",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0d28c91cba577edc640b737607cfc3239206863e/Blood_Warrior/BloodWarrior_Pocket.zip"
     },
     "links": [
      {
@@ -218888,7 +218821,7 @@
     "catalogDate": "2026-12-11",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Bonks_Adventure/BonksAdventure_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Bonks_Adventure/BonksAdventure_Pocket.zip"
     },
     "links": [
      {
@@ -218923,11 +218856,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.0.1",
-    "catalogDate": "2026-12-13",
+    "catalogVersion": "1.0.2",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 1.0.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Bonze_Adventure/BonzeAdventure_Pocket.zip"
+     "label": "Pocket 1.0.2",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0d28c91cba577edc640b737607cfc3239206863e/Bonze_Adventure/BonzeAdventure_Pocket.zip"
     },
     "links": [
      {
@@ -218962,11 +218895,50 @@
     "targets": [
      "Analogue Pocket"
     ],
+    "catalogVersion": "1.0.1",
+    "catalogDate": "2026-12-29",
+    "download": {
+     "label": "Pocket 1.0.1",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0d28c91cba577edc640b737607cfc3239206863e/CPS3/CPS3_Pocket.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
+    "id": "bazset/openfpga_bazset#bazset-capcom6809",
+    "aliases": [
+     "pocket:bazset-capcom6809"
+    ],
+    "name": "bazset.Capcom6809 (Pocket)",
+    "game": "Capcom 6809 Multicore",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "bazset/OpenFPGA_BAZSET"
+    },
+    "description": "openFPGA arcade multi core · Capcom 1985",
+    "developer": "bazset",
+    "targets": [
+     "Analogue Pocket"
+    ],
     "catalogVersion": "1.0.0",
-    "catalogDate": "2026-12-23",
+    "catalogDate": "2026-12-29",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/7496cad95487ea8ddff0feaa899bfb99881a02f1/CPS3/CPS3_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/d70e1c7f1e10ce733ed69b6406b2651823c72131/Capcom6809/Capcom6809_Pocket.zip"
     },
     "links": [
      {
@@ -219005,7 +218977,7 @@
     "catalogDate": "2026-12-06",
     "download": {
      "label": "Pocket B01",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Chack_n_Pop/ChacknPop_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Chack_n_Pop/ChacknPop_Pocket.zip"
     },
     "links": [
      {
@@ -219044,7 +219016,7 @@
     "catalogDate": "2026-12-23",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/1ad950426fac9608169682e63d8cba12559e38f5/Chase_HQ/ChaseHQ_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Chase_HQ/ChaseHQ_Pocket.zip"
     },
     "links": [
      {
@@ -219083,7 +219055,7 @@
     "catalogDate": "2026-12-13",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Diamond_Run/Diamond_Run_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Diamond_Run/Diamond_Run_Pocket.zip"
     },
     "links": [
      {
@@ -219122,7 +219094,7 @@
     "catalogDate": "2026-12-23",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a1bf3a161976b4d96cc0d921f493e8f815b3ab45/Diver_Boy/DiverBoy_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Diver_Boy/DiverBoy_Pocket.zip"
     },
     "links": [
      {
@@ -219161,7 +219133,7 @@
     "catalogDate": "2026-12-12",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip"
     },
     "links": [
      {
@@ -219200,7 +219172,7 @@
     "catalogDate": "2026-12-17",
     "download": {
      "label": "Pocket 1.0.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip"
     },
     "links": [
      {
@@ -219239,7 +219211,7 @@
     "catalogDate": "2026-12-16",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Dragon_Gun/Dragon_Gun_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Dragon_Gun/Dragon_Gun_Pocket.zip"
     },
     "links": [
      {
@@ -219278,7 +219250,7 @@
     "catalogDate": "2026-12-13",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Dyger/Dyger_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Dyger/Dyger_Pocket.zip"
     },
     "links": [
      {
@@ -219313,11 +219285,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.0.0",
-    "catalogDate": "2026-12-20",
+    "catalogVersion": "1.0.1",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/28281066e45bfdb6f30373bfb22e0cf230442bf9/Fantasia/EXPRO02_Pocket.zip"
+     "label": "Pocket 1.0.1",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0d28c91cba577edc640b737607cfc3239206863e/Fantasia/EXPRO02_Pocket.zip"
     },
     "links": [
      {
@@ -219352,11 +219324,50 @@
     "targets": [
      "Analogue Pocket"
     ],
+    "catalogVersion": "1.0.2",
+    "catalogDate": "2026-12-29",
+    "download": {
+     "label": "Pocket 1.0.2",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0d28c91cba577edc640b737607cfc3239206863e/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
+    "id": "bazset/openfpga_bazset#bazset-galspanicii",
+    "aliases": [
+     "pocket:bazset-galspanicii"
+    ],
+    "name": "bazset.GalsPanicII (Pocket)",
+    "game": "Gals Panic II",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "bazset/OpenFPGA_BAZSET"
+    },
+    "description": "openFPGA arcade core · Kaneko 1993",
+    "developer": "bazset",
+    "targets": [
+     "Analogue Pocket"
+    ],
     "catalogVersion": "1.0.1",
-    "catalogDate": "2026-12-14",
+    "catalogDate": "2026-12-29",
     "download": {
      "label": "Pocket 1.0.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Gals_Panic_II/GalsPanicII_Pocket.zip"
     },
     "links": [
      {
@@ -219395,7 +219406,7 @@
     "catalogDate": "2026-12-11",
     "download": {
      "label": "Pocket 1.1.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Gorf/Gorf_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Gorf/Gorf_Pocket.zip"
     },
     "links": [
      {
@@ -219434,7 +219445,7 @@
     "catalogDate": "2026-12-13",
     "download": {
      "label": "Pocket 1.0.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip"
     },
     "links": [
      {
@@ -219473,7 +219484,7 @@
     "catalogDate": "2026-12-13",
     "download": {
      "label": "Pocket 1.0.2",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Irem_M62/IremM62_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Irem_M62/IremM62_Pocket.zip"
     },
     "links": [
      {
@@ -219512,7 +219523,46 @@
     "catalogDate": "2026-12-25",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/34502080a1652f78fe21fde4b55fea13eeba35f4/IremM72/IremM72_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/fee4e1312cdffaeb203ecef9b809db50b3b1c5d0/IremM72/IremM72_Pocket.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
+    "id": "bazset/openfpga_bazset#bazset-iremm75",
+    "aliases": [
+     "pocket:bazset-iremm75"
+    ],
+    "name": "bazset.IremM75 (Pocket)",
+    "game": "Irem M75 Multicore",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "bazset/OpenFPGA_BAZSET"
+    },
+    "description": "openFPGA arcade multi core · Irem 1988",
+    "developer": "bazset",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-29",
+    "download": {
+     "label": "Pocket 1.0.0",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/bf502c8c3a07b6998821300d596074d3ccb9bddd/IremM75/IremM75_Pocket.zip"
     },
     "links": [
      {
@@ -219551,7 +219601,7 @@
     "catalogDate": "2026-12-12",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Krull/Krull_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Krull/Krull_Pocket.zip"
     },
     "links": [
      {
@@ -219590,7 +219640,7 @@
     "catalogDate": "2026-12-17",
     "download": {
      "label": "Pocket 1.0.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip"
     },
     "links": [
      {
@@ -219629,7 +219679,7 @@
     "catalogDate": "2026-12-16",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/91f7377d37ddbc0495f72064da0114bf92d7d284/Locked_n_Loaded/Locked_n_Loaded_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Locked_n_Loaded/Locked_n_Loaded_Pocket.zip"
     },
     "links": [
      {
@@ -219668,7 +219718,7 @@
     "catalogDate": "2026-12-23",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/8cd9f5e2f78343a005529658e8b5364d77ec9007/Mach_Breakers/MachBreakers_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Mach_Breakers/MachBreakers_Pocket.zip"
     },
     "links": [
      {
@@ -219707,7 +219757,7 @@
     "catalogDate": "2026-12-14",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Meikyu_Jima/MeikyuJima_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Meikyu_Jima/MeikyuJima_Pocket.zip"
     },
     "links": [
      {
@@ -219746,7 +219796,7 @@
     "catalogDate": "2026-12-12",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Mr_Do/MrDo_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Mr_Do/MrDo_Pocket.zip"
     },
     "links": [
      {
@@ -219785,7 +219835,7 @@
     "catalogDate": "2026-12-10",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Mug_Smashers/MugSmashers_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Mug_Smashers/MugSmashers_Pocket.zip"
     },
     "links": [
      {
@@ -219824,7 +219874,7 @@
     "catalogDate": "2026-12-12",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Mysterious_Stones/MysteriousStones_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Mysterious_Stones/MysteriousStones_Pocket.zip"
     },
     "links": [
      {
@@ -219863,7 +219913,7 @@
     "catalogDate": "2026-12-25",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/42d2f7a3a0e85a61ea0ecb3993b8e2d0e819260e/NamcoSystem1/NamcoSystem1_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/fee4e1312cdffaeb203ecef9b809db50b3b1c5d0/NamcoSystem1/NamcoSystem1_Pocket.zip"
     },
     "links": [
      {
@@ -219902,7 +219952,7 @@
     "catalogDate": "2026-12-13",
     "download": {
      "label": "Pocket 1.0.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Nintendo_8080/Nintendo8080_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Nintendo_8080/Nintendo8080_Pocket.zip"
     },
     "links": [
      {
@@ -219941,7 +219991,7 @@
     "catalogDate": "2026-12-25",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/84f147c4fdf379a43af7f51b3c700cb54ad3f427/NintendoVS/NintendoVS_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/1eaa965165506b38b2b214aedda78de95cd90d57/NintendoVS/NintendoVS_Pocket.zip"
     },
     "links": [
      {
@@ -219980,7 +220030,7 @@
     "catalogDate": "2026-12-23",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/8cd9f5e2f78343a005529658e8b5364d77ec9007/The_Outfoxies/Outfoxies_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/The_Outfoxies/Outfoxies_Pocket.zip"
     },
     "links": [
      {
@@ -220019,7 +220069,7 @@
     "catalogDate": "2026-12-23",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/bce739d0708bd23c2979f1d7653e1fd4fdaa85ff/Pac_Man/PacMan_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Pac_Man/PacMan_Pocket.zip"
     },
     "links": [
      {
@@ -220058,7 +220108,7 @@
     "catalogDate": "2026-12-09",
     "download": {
      "label": "Pocket 1.0.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip"
     },
     "links": [
      {
@@ -220097,7 +220147,7 @@
     "catalogDate": "2026-12-23",
     "download": {
      "label": "Pocket 1.1.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/309da3bf0118d336d09aaad6d7090fa308bdc651/Puckman_Multi/Puckman_Multi_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Puckman_Multi/Puckman_Multi_Pocket.zip"
     },
     "links": [
      {
@@ -220136,7 +220186,7 @@
     "catalogDate": "2026-12-15",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/ca4329d9791a58d2a9240691e2dd620096ba700e/Qix/Qix_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Qix/Qix_Pocket.zip"
     },
     "links": [
      {
@@ -220171,11 +220221,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.0.1",
-    "catalogDate": "2026-12-13",
+    "catalogVersion": "1.0.2",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 1.0.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip"
+     "label": "Pocket 1.0.2",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0d28c91cba577edc640b737607cfc3239206863e/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip"
     },
     "links": [
      {
@@ -220214,7 +220264,7 @@
     "catalogDate": "2026-12-13",
     "download": {
      "label": "Pocket 1.0.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Sega_System_1_2/SegaSystem12_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Sega_System_1_2/SegaSystem12_Pocket.zip"
     },
     "links": [
      {
@@ -220253,7 +220303,7 @@
     "catalogDate": "2026-12-25",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/eee104cbaf174b1aa172243d85e0ababe87fce97/Sega_System_16/SegaSystem16_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/1eaa965165506b38b2b214aedda78de95cd90d57/Sega_System_16/SegaSystem16_Pocket.zip"
     },
     "links": [
      {
@@ -220292,7 +220342,7 @@
     "catalogDate": "2026-12-13",
     "download": {
      "label": "Pocket 1.0.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Sega_System_E/Sega_System_E_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Sega_System_E/Sega_System_E_Pocket.zip"
     },
     "links": [
      {
@@ -220331,7 +220381,7 @@
     "catalogDate": "2026-12-13",
     "download": {
      "label": "Pocket 1.0.2",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Seicross/Seicross_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Seicross/Seicross_Pocket.zip"
     },
     "links": [
      {
@@ -220370,7 +220420,7 @@
     "catalogDate": "2026-12-17",
     "download": {
      "label": "Pocket 1.0.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip"
     },
     "links": [
      {
@@ -220409,7 +220459,7 @@
     "catalogDate": "2026-12-12",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Solomons_Key/SolomonsKey_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Solomons_Key/SolomonsKey_Pocket.zip"
     },
     "links": [
      {
@@ -220448,7 +220498,7 @@
     "catalogDate": "2026-12-23",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/7002fdae30f6a11fe481d48c11b091e872c4dee0/Space_Gun/SpaceGun_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Space_Gun/SpaceGun_Pocket.zip"
     },
     "links": [
      {
@@ -220487,7 +220537,7 @@
     "catalogDate": "2026-12-13",
     "download": {
      "label": "Pocket 1.0.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Taito_F2/Taito_F2_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Taito_F2/Taito_F2_Pocket.zip"
     },
     "links": [
      {
@@ -220526,7 +220576,46 @@
     "catalogDate": "2026-12-12",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Taito_L_System/Taito_L_System_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Taito_L_System/Taito_L_System_Pocket.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
+    "id": "bazset/openfpga_bazset#bazset-technos6502",
+    "aliases": [
+     "pocket:bazset-technos6502"
+    ],
+    "name": "bazset.Technos6502 (Pocket)",
+    "game": "Technos 6502 Multicore",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "bazset/OpenFPGA_BAZSET"
+    },
+    "description": "openFPGA arcade multi core · Technos Japan 1983",
+    "developer": "bazset",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-29",
+    "download": {
+     "label": "Pocket 1.0.0",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/9abe5fd8a4080c0778277d59847503913df7a3f7/Technos6502/Technos6502_Pocket.zip"
     },
     "links": [
      {
@@ -220565,7 +220654,46 @@
     "catalogDate": "2026-12-24",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/e9f202ab682642d79b97ad7107ea731b068676eb/Technos6809/Technos6809_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Technos6809/Technos6809_Pocket.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
+    "id": "bazset/openfpga_bazset#bazset-technos68k",
+    "aliases": [
+     "pocket:bazset-technos68k"
+    ],
+    "name": "bazset.Technos68K (Pocket)",
+    "game": "Technos 68000 Multicore",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "bazset/OpenFPGA_BAZSET"
+    },
+    "description": "openFPGA arcade multi core · Technos Japan 1989",
+    "developer": "bazset",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-29",
+    "download": {
+     "label": "Pocket 1.0.0",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/1dbe51881c793f8184f023fae4d0d06528156edd/Technos68K/Technos68K_Pocket.zip"
     },
     "links": [
      {
@@ -220604,7 +220732,7 @@
     "catalogDate": "2026-12-25",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/dc64b039083e23e2f539dbde8bc64a5591f1a13c/Toaplan68K/Toaplan68K_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/fee4e1312cdffaeb203ecef9b809db50b3b1c5d0/Toaplan68K/Toaplan68K_Pocket.zip"
     },
     "links": [
      {
@@ -220643,7 +220771,7 @@
     "catalogDate": "2026-12-06",
     "download": {
      "label": "Pocket B01",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Turtle_Ship/TurtleShip_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/fae23005eb569e1380fc6e13bc993506589ba66a/Turtle_Ship/TurtleShip_Pocket.zip"
     },
     "links": [
      {
@@ -220682,7 +220810,7 @@
     "catalogDate": "2026-12-13",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip"
     },
     "links": [
      {
@@ -220721,7 +220849,7 @@
     "catalogDate": "2026-12-13",
     "download": {
      "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Wizard_of_Wor/WizardOfWor_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Wizard_of_Wor/WizardOfWor_Pocket.zip"
     },
     "links": [
      {
@@ -220760,46 +220888,7 @@
     "catalogDate": "2026-12-15",
     "download": {
      "label": "Pocket 0.1.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Zero_Team_USA/ZeroTeamUSA_Pocket.zip"
-    },
-    "links": [
-     {
-      "label": "openFPGA inventory",
-      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
-     }
-    ],
-    "sources": [
-     "pocket"
-    ]
-   },
-   {
-    "id": "bazset/openfpga_bazset#bazset-gp2test",
-    "aliases": [
-     "pocket:bazset-gp2test"
-    ],
-    "name": "bazset.gp2test (Pocket)",
-    "game": "Gals Panic II (Test)",
-    "categories": [
-     "Analogue Pocket"
-    ],
-    "type": "core",
-    "tags": [
-     "FPGA"
-    ],
-    "repo": {
-     "host": "github",
-     "path": "bazset/OpenFPGA_BAZSET"
-    },
-    "description": "openFPGA arcade core · Kaneko 1993",
-    "developer": "bazset",
-    "targets": [
-     "Analogue Pocket"
-    ],
-    "catalogVersion": "1.0.0",
-    "catalogDate": "2026-12-25",
-    "download": {
-     "label": "Pocket 1.0.0",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/2914e7293901f821ba3594295d2399a08f2ee6e3/Gals_Panic_II/GalsPanicII_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Zero_Team_USA/ZeroTeamUSA_Pocket.zip"
     },
     "links": [
      {
@@ -220838,7 +220927,7 @@
     "catalogDate": "2026-12-10",
     "download": {
      "label": "Pocket 0.24.4",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Toki/Toki_Pocket.zip"
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Toki/Toki_Pocket.zip"
     },
     "links": [
      {
@@ -224190,11 +224279,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.4.2",
-    "catalogDate": "2026-12-26",
+    "catalogVersion": "0.5.0",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 0.4.2",
-     "url": "https://github.com/florianalber/gba-plus/releases/download/v0.4.2/florianalber.GBAPlus_0.4.2.zip"
+     "label": "Pocket 0.5.0",
+     "url": "https://github.com/florianalber/gba-plus/releases/download/v0.5.0/florianalber.GBAPlus_0.5.0.zip"
     },
     "links": [
      {

@@ -1,7 +1,7 @@
 {
  "meta": {
   "seededAt": "2026-10-25T14:56:57.670Z",
-  "lastSearchAt": "2026-12-28T19:15:31.916Z"
+  "lastSearchAt": "2026-12-29T22:17:00.247Z"
  },
  "firstSeen": {
   "00-evan/shattered-pixel-dungeon": "2026-11-18T07:43:56.086Z",
@@ -595,6 +595,7 @@
   "bazset/openfpga_bazset#bazset-bonksadventure": "2026-12-13T08:45:36.869Z",
   "bazset/openfpga_bazset#bazset-bonzeadventure": "2026-12-11T05:59:23.175Z",
   "bazset/openfpga_bazset#bazset-brapboys": "2026-12-11T05:59:23.175Z",
+  "bazset/openfpga_bazset#bazset-capcom6809": "2026-12-29T22:17:00.247Z",
   "bazset/openfpga_bazset#bazset-chacknpop": "2026-12-09T18:06:06.747Z",
   "bazset/openfpga_bazset#bazset-chasehq": "2026-12-24T00:31:20.874Z",
   "bazset/openfpga_bazset#bazset-cps3": "2026-12-10T08:55:05.615Z",
@@ -606,11 +607,13 @@
   "bazset/openfpga_bazset#bazset-dyger": "2026-12-14T03:52:41.179Z",
   "bazset/openfpga_bazset#bazset-expro02": "2026-12-20T20:11:38.524Z",
   "bazset/openfpga_bazset#bazset-galaxianhardware": "2026-12-14T21:15:50.563Z",
+  "bazset/openfpga_bazset#bazset-galspanicii": "2026-12-29T22:17:00.247Z",
   "bazset/openfpga_bazset#bazset-gorf": "2026-12-12T19:53:34.520Z",
   "bazset/openfpga_bazset#bazset-gp2test": "2026-12-13T08:45:36.869Z",
   "bazset/openfpga_bazset#bazset-ikkisunsoft": "2026-12-13T08:45:36.869Z",
   "bazset/openfpga_bazset#bazset-iremm62": "2026-12-13T08:45:36.869Z",
   "bazset/openfpga_bazset#bazset-iremm72": "2026-12-25T18:52:09.085Z",
+  "bazset/openfpga_bazset#bazset-iremm75": "2026-12-29T22:17:00.247Z",
   "bazset/openfpga_bazset#bazset-krull": "2026-12-13T08:45:36.869Z",
   "bazset/openfpga_bazset#bazset-kyugo": "2026-12-16T09:14:26.781Z",
   "bazset/openfpga_bazset#bazset-lockednloaded": "2026-12-16T21:16:05.442Z",
@@ -637,7 +640,9 @@
   "bazset/openfpga_bazset#bazset-spacegun": "2026-12-24T00:31:20.874Z",
   "bazset/openfpga_bazset#bazset-taitof2": "2026-12-14T03:52:41.179Z",
   "bazset/openfpga_bazset#bazset-taitolsystem": "2026-12-13T08:45:36.869Z",
+  "bazset/openfpga_bazset#bazset-technos6502": "2026-12-29T22:17:00.247Z",
   "bazset/openfpga_bazset#bazset-technos6809": "2026-12-25T00:24:25.467Z",
+  "bazset/openfpga_bazset#bazset-technos68k": "2026-12-29T22:17:00.247Z",
   "bazset/openfpga_bazset#bazset-toaplan68k": "2026-12-25T18:52:09.085Z",
   "bazset/openfpga_bazset#bazset-toki-bazset": "2026-12-11T05:59:23.175Z",
   "bazset/openfpga_bazset#bazset-turtleship": "2026-12-09T18:06:06.747Z",
@@ -3498,6 +3503,7 @@
   "lukdm/skeldal-android": "2026-11-21T12:50:29.411Z",
   "lukeross00/nolf2-real-mod": "2026-10-25T15:36:27.479Z",
   "lunarix-1/acnh-recomp-intelmac": "2026-12-23T19:10:47.940Z",
+  "lunarlaurus/adams-ant-farm-recomp": "2026-12-29T22:17:00.247Z",
   "lunarmeadow/barrett": "2026-11-12T07:26:48.272Z",
   "lupinthird/soundshapes-pc": "2026-12-29T12:51:35.623Z",
   "luukasr1/disgaea-d2-recomp-windows": "2026-12-26T06:18:38.060Z",
@@ -3660,6 +3666,7 @@
   "mbu-team/openmbu": "2026-11-13T01:13:49.326Z",
   "mcassador/valormortisvr": "2026-10-25T15:36:27.479Z",
   "mcbeefy34/openfpga-tempest": "2026-10-25T15:56:57.670Z",
+  "mcfbytes/buildroot_mister": "2026-12-29T22:17:00.247Z",
   "mcfredward/gloomhavenvr": "2026-10-25T15:36:27.479Z",
   "mchughalex/skate3recomp": "2026-10-23T22:25:39.434Z",
   "mcm190/aoer": "2026-12-21T17:59:54.627Z",
@@ -4490,6 +4497,7 @@
   "neuroloc/fear-vr-mod-extraction_point-perseus_mandate#fear-extraction-point-neuroloc-vr": "2026-12-02T21:45:39.072Z",
   "neuroloc/fear-vr-mod-extraction_point-perseus_mandate#fear-neuroloc-vr": "2026-12-02T21:45:39.072Z",
   "neuroloc/fear-vr-mod-extraction_point-perseus_mandate#fear-perseus-mandate-neuroloc-vr": "2026-12-02T21:45:39.072Z",
+  "neuroloc/warcraft-3-vr-mod": "2026-12-29T22:17:00.247Z",
   "neuromancer/wc1-re": "2026-10-25T15:36:27.479Z",
   "neuromancer/wc2-re": "2026-11-04T00:42:58.054Z",
   "neutralinsomniac/openfpga-megacd": "2026-10-25T15:56:57.670Z",
@@ -16494,6 +16502,30 @@
    },
    "autoFollow": false
   },
+  "lunarlaurus/adams-ant-farm-recomp": {
+   "id": "lunarlaurus/adams-ant-farm-recomp",
+   "name": "adams ant farm recomp",
+   "game": "adams ant farm recomp",
+   "categories": [
+    "Nintendo 64"
+   ],
+   "type": "recompilation",
+   "tags": [],
+   "repo": {
+    "host": "github",
+    "path": "LunarLaurus/adams-ant-farm-recomp"
+   },
+   "links": [],
+   "sources": [
+    "search"
+   ],
+   "discoveredFrom": {
+    "kind": "search",
+    "title": "topic:n64recomp stars:>10",
+    "date": "2026-12-29T22:17:00.247Z"
+   },
+   "autoFollow": false
+  },
   "lvl-vr/gtavxr": {
    "id": "lvl-vr/gtavxr",
    "name": "GTAVXR",
@@ -16927,6 +16959,34 @@
     "url": "https://www.youtube.com/watch?v=LYvaZfXg36M",
     "source": "YouTube: Paradise Decay",
     "date": "2026-10-22T21:45:08.000Z"
+   },
+   "autoFollow": true
+  },
+  "mcfbytes/buildroot_mister": {
+   "id": "mcfbytes/buildroot_mister",
+   "name": "Buildroot Mi STer",
+   "game": "Buildroot",
+   "categories": [
+    "MiSTer FPGA"
+   ],
+   "type": "core",
+   "tags": [
+    "FPGA"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "mcfbytes/Buildroot_MiSTer"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "STeve 2 Is BACK! DE25-Nano Gets 71 MiSTer Cores",
+    "url": "https://www.youtube.com/watch?v=dLJ_IaRc-ek",
+    "source": "YouTube: Pixel Cherry Ninja",
+    "date": "2026-12-29T13:41:25.000Z"
    },
    "autoFollow": true
   },
@@ -18195,6 +18255,35 @@
     "url": "https://www.youtube.com/watch?v=GJL5JhGvHjI",
     "source": "YouTube: NotAGameAddict",
     "date": "2026-12-26T11:00:03.000Z"
+   },
+   "autoFollow": true
+  },
+  "neuroloc/warcraft-3-vr-mod": {
+   "id": "neuroloc/warcraft-3-vr-mod",
+   "name": "Warcraft 3 VR Mod",
+   "game": "Warcraft 3 VR Mod",
+   "categories": [
+    "Other",
+    "VR Ports"
+   ],
+   "type": "port",
+   "tags": [
+    "VR"
+   ],
+   "repo": {
+    "host": "github",
+    "path": "NeuroLoc/Warcraft-3-VR-Mod"
+   },
+   "links": [],
+   "sources": [
+    "news"
+   ],
+   "discoveredFrom": {
+    "kind": "news",
+    "title": "Warcraft III VR Performance / New VR Mod with VR Controller / Quest 3 + RTX 4080 Super",
+    "url": "https://www.youtube.com/watch?v=bOPEAMdJsXY",
+    "source": "YouTube: NotAGameAddict",
+    "date": "2026-12-29T15:06:34.000Z"
    },
    "autoFollow": true
   },
@@ -23864,6 +23953,7 @@
   "djparentx/darkosen-r36s": "2026-10-31",
   "djules75/ofxr-bridge": "2026-10-25",
   "dodoflump/k2xpc": "2026-12-22",
+  "dodoflump/k3xpc": "2026-12-29",
   "dolphin-emu/dolphin": "2026-10-23",
   "dpusceddu/blackvr": "2026-12-14",
   "driftywinds/mixplorer-releases": "2026-11-18",
