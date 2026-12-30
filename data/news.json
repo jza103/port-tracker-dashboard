@@ -1,6 +1,97 @@
 {
  "articles": [
   {
+   "title": "I CAN'T BELIEVE SF2HD IS AI SLOP... WHAT IS HAPPENING?!",
+   "url": "https://www.youtube.com/watch?v=79-77Vet0Ls",
+   "date": "2026-12-30T22:11:28.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.c",
+   "image": "https://i4.ytimg.com/vi/79-77Vet0Ls/hqdefault.jpg",
+   "text": "I CAN'T BELIEVE SF2HD IS AI SLOP... WHAT IS HAPPENING?! Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Ways to Support the Channel (some affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa Someone AI-SLOPPED Street Fighter II Champion Edition... and I'm kinda loving it! Let's be clear: the original Street Fighter II Champion Edition can never be replaced. Its classic pixel graphics, character designs and arcade presentation are absolutely brilliant, and that's exactly what makes the original game so special. But it's certainly interesting seeing what happens when you give this legendary fighting game a modern visual makeover using AI-assisted graphics. This project takes the familiar Street Fighter II Champion Edition experience and gives it an impressive HD visual upgrade, with redesigned character sprites, enhanced backgrounds, dynamic lighting and new visual details. What's particularly interesting is that despite",
+   "repos": [],
+   "firstSeen": "2026-12-30T22:15:07.391Z"
+  },
+  {
+   "title": "The BEST Recomps, Decomps and PC Ports of 2026! Part 2",
+   "url": "https://www.youtube.com/watch?v=F76HawvILLY",
+   "date": "2026-12-30T22:00:39.000Z",
+   "source": "YouTube: Video Game Esoterica",
+   "outlet": "YouTube: Video Game Esoterica",
+   "summary": "SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica 2026 has been an INSANE year in gaming news and gaming recomps and gaming decomps that led to PC ports were all the rage! And while I talked about a TON of recomps and ports this year...I narrowed it down to a list of best recomps and best PC ports...IMO! and each and every one is available on Recomp Launcher, Quiver Launcher AND Deco",
+   "image": "https://i3.ytimg.com/vi/F76HawvILLY/hqdefault.jpg",
+   "text": "The BEST Recomps, Decomps and PC Ports of 2026! Part 2 SUPPORT THE CHANNEL : http://www.patreon.com/VideoGameEsoterica 2026 has been an INSANE year in gaming news and gaming recomps and gaming decomps that led to PC ports were all the rage! And while I talked about a TON of recomps and ports this year...I narrowed it down to a list of best recomps and best PC ports...IMO! and each and every one is available on Recomp Launcher, Quiver Launcher AND Decomp Buddy! PART 2 because you wanted it! Switch 2 recomps, Switch recomps, Xbox 360 recomps, Xbox One PC ports, PS4 PC ports, arcade recomps, GameCube recomps AND GameCube PC ports....and a TON more! Questions? Comments? Just leave them below and I will do my best to answer each and every one of them! http://www.patreon.com/VideoGameEsoterica You can follow us at IG : ChicagoGameCollector , or join our Discord Server : https://discord.gg/DjcrGc9 VGE",
+   "repos": [],
+   "firstSeen": "2026-12-30T22:15:07.391Z"
+  },
+  {
+   "title": "Someone brought Halo 3's iconic multiplayer to the web, and all 11 original maps are playable right in your browser",
+   "url": "https://www.xda-developers.com/someone-brought-halo-3-iconic-multiplayer-web-all-11-original-maps-are-playable-in-browser/",
+   "date": "2026-12-30T21:32:43.000Z",
+   "source": "XDA",
+   "outlet": "XDA",
+   "summary": "The unofficial AI-assisted port features multiplayer bots, classic game modes, and 60fps.",
+   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/halo-3-browser-port-214b59cf8b3719703f05c416cf3022bc.jpg",
+   "text": "Someone brought Halo 3's iconic multiplayer to the web, and all 11 original maps are playable right in your browser Halo 3 has finally been given the browser port treatment. Stephen Jayakar recently ported Halo 3 , complete with its 11 OG maps and local network multiplayer, to the web. In a recent Reddit post , Jayakar outlines how they utilized an existing Halo 3 decompilation for the project.",
+   "repos": [
+    "github:summers-aaron/halo-3",
+    "github:stephenjayakar/halo3-webasm"
+   ],
+   "firstSeen": "2026-12-30T22:15:07.391Z"
+  },
+  {
+   "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
+   "url": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/",
+   "date": "2026-12-30T21:00:37.000Z",
+   "source": "Hackaday",
+   "outlet": "Hackaday",
+   "summary": "Despite decades-long grumbling about the “win-tel monopoly”, Windows isn't wedded entirely to the x86 architecture — or if it is, they're in something of an open marriage. Long before Windows-on-ARM …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg",
+   "text": "Can You Imagine a More Exciting PS2 Game Than Windows NT? Despite decades-long grumbling about the “win-tel monopoly”, Windows isn't wedded entirely to the x86 architecture — or if it is, they're in something of an open marriage. Long before Windows-on-ARM became a debacle, Windows NT was built for all manner of RISC workstations…but not the PlayStation 2, a historical injustice [Ricardo] has finally set right . The PlayStation 2, as you may be aware, has a CPU based on the MIPS architecture. Windows NT 4.0 Workstation has a version for the MIPS architecture, so you'd think it would be an easy port, right? Well, no, because the PlayStation 2's EmotionEngine is only technically MIPS and is missing a number of rather important instructions that NT calls on the regular, as well as having a totally different set of registers and interrupts than the MIPS chip that NT was compiled for. There's also the rest of the system architecture, which is nothing like the workstations Microsoft envisioned the OS running on. [Ricardo]'s solution was to oversee the creation of a custom firmware that serves as something like a BIOS — called ARC in MIPS land– some low-level routines to catch all those annoyingly-absent opcodes and incorrect-for-the-hardware register calls and effectively emulate a MIPS4000 chip as a workaround. This way stock NT 4.0 can boot without any patching. One interesting thing about the PS2's odd architecture is that the hardware is all controlled through a second MIPS cor",
+   "repos": [
+    "github:rgsilva/ps2nt"
+   ],
+   "firstSeen": "2026-12-30T22:15:07.391Z"
+  },
+  {
+   "title": "STAR WARS Battlefront II (2017) VR Performance / New VR Mod with 6DOF Motion Controls / PCVR",
+   "url": "https://www.youtube.com/watch?v=DghNhuTqQlY",
+   "date": "2026-12-30T19:39:53.000Z",
+   "source": "YouTube: NotAGameAddict",
+   "outlet": "YouTube: NotAGameAddict",
+   "summary": "00:00 - VR gameplay 05:58 - VR gameplay with FPS overlay 11:05 - Third person 14:34 - Starfighter SWBF2017-VR mod was made by TalzorMod - https://github.com/TalzorMod/SWBF2017-VR STAR WARS™ Battlefront™ II - https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/",
+   "image": "https://i1.ytimg.com/vi/DghNhuTqQlY/hqdefault.jpg",
+   "text": "STAR WARS Battlefront II (2017) VR Performance / New VR Mod with 6DOF Motion Controls / PCVR 00:00 - VR gameplay 05:58 - VR gameplay with FPS overlay 11:05 - Third person 14:34 - Starfighter SWBF2017-VR mod was made by TalzorMod - https://github.com/TalzorMod/SWBF2017-VR STAR WARS™ Battlefront™ II - https://store.steampowered.com/app/1237950/STAR_WARS_Battlefront_II/",
+   "repos": [
+    "github:TalzorMod/SWBF2017-VR"
+   ],
+   "firstSeen": "2026-12-30T22:15:07.391Z"
+  },
+  {
+   "title": "F-Zero Forever is MASSIVE! 75 Tracks, Multiplayer & HD Mode 7 on PC",
+   "url": "https://www.youtube.com/watch?v=zSm-M99IzWc",
+   "date": "2026-12-30T18:11:08.000Z",
+   "source": "YouTube: Pixel Cherry Ninja",
+   "outlet": "YouTube: Pixel Cherry Ninja",
+   "summary": "Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.c",
+   "image": "https://i3.ytimg.com/vi/zSm-M99IzWc/hqdefault.jpg",
+   "text": "F-Zero Forever is MASSIVE! 75 Tracks, Multiplayer & HD Mode 7 on PC Buy a FightBox Controller USE CODE \"PixelCherryNinja\" for 10% OFF SITE WIDE https://fightboxarcade.com/ Buy a Octopus TR Fightstick https://www.trfightstick.com/?ref=PCN Click link then use code \"PCN\" for $25 Off EARLY ACCESS TO NEWS VIDEOS AND OTHER EXCLUSIVES https://www.youtube.com/channel/UCEozS0uaZibXKTQSu10XgSw/join https://www.patreon.com/PixelCherryNinja Buy a Morph2K https://www.pixelfx.co/product-page/morph-2k-analog-video-scaler?ref=PCN Buy a Zaparoo product (10% off) https://shop.zaparoo.com/discount/PixelCherryNinja or just enter code \"PixelCherryNinja\" Ways to Support the Channel (some affiliate links above) Join the Pixel Cherry Ninja Gaming Discord https://discord.gg/5W9pCy2nXa F-Zero Forever takes the original SNES classic and brings it to PC with an incredible collection of new features and content. This modern PC conversion combines 75 races across 15 cups, 12 playable cars, local split-screen multiplayer and online netplay for up to four players. It also introduces HD Mode 7, widescreen support, high refresh rates and a host of customisation options. The project brings together content from several F-Zero ROM hacks, including Community Grand Prix, Astra Velocity, Bower and MAX, with permission from their creators. You can even import compatible custom tracks and create your own racing collection. A seriously ambitious project for fans of Nintendo's classic anti-gravity racer. **Project and",
+   "repos": [],
+   "firstSeen": "2026-12-30T22:15:07.391Z"
+  },
+  {
+   "title": "The Best VR Game of 2026 Just Got BETTER!",
+   "url": "https://www.youtube.com/watch?v=kDXP3nW8Y2g",
+   "date": "2026-12-30T18:00:27.000Z",
+   "source": "YouTube: Beardo Benjo",
+   "outlet": "YouTube: Beardo Benjo",
+   "summary": "Gunman Contracts Standalone just got even better! My favourite native VR game of 2026 (the best of the year in my opinion) has just received a brand-new free content update featuring a new contract that takes players through a nightclub filled with innocent bystanders and plenty of badguys to takedown in the ULTIMATE John Wick VR power fantasy. If you're looking for satisfying VR gunplay, cinemati",
+   "image": "https://i4.ytimg.com/vi/kDXP3nW8Y2g/hqdefault.jpg",
+   "text": "The Best VR Game of 2026 Just Got BETTER! Gunman Contracts Standalone just got even better! My favourite native VR game of 2026 (the best of the year in my opinion) has just received a brand-new free content update featuring a new contract that takes players through a nightclub filled with innocent bystanders and plenty of badguys to takedown in the ULTIMATE John Wick VR power fantasy. If you're looking for satisfying VR gunplay, cinematic shootouts and immersive action, Gunman Contracts Standalone is THE must-play PC VR game of 2026! Grab Gunman Contracts Stand Alone from Steam here: https://store.steampowered.com/app/2421750/Gunman_Contracts__Stand_Alone/ Join this channel to get access to perks: https://www.youtube.com/channel/UCSzUG-hFZgaKpYA6w2WS8sQ/join If you want more VR gameplay videos, VR game reviews & VR first impressions then make sure to leave a like, drop a comment down below & hit subscribe to be rewarded with a constant stream of endless content made with love and care. I release a new pure gameplay video every Monday & cover first impressions & VR horror longplays 3 to 4 times a week. All your support is appreciated & simply engaging with these videos helps me to continue improving the content I make. Follow me on Twitter here - https://twitter.com/BeardoBenjoYT #VR #MetaQuest #VRGameplay #Quest3 #PSVR2 #Quest2 #PCVR #Questcreatorpartner - Gunman Contracts Stand Alone Review / Gunman Contracts Stand Alone Gameplay - VR Gunman Contracts Stand Alone Gameplay /",
+   "repos": [],
+   "firstSeen": "2026-12-30T22:15:07.391Z"
+  },
+  {
    "title": "I Put 21 Games in VR in 2026",
    "url": "https://www.youtube.com/watch?v=P2EPLFwJoAU",
    "date": "2026-12-30T17:33:58.000Z",
@@ -39,6 +130,18 @@
     "github:WyldBitLabs/Darkenstein-3D-VR"
    ],
    "firstSeen": "2026-12-30T17:49:03.472Z"
+  },
+  {
+   "title": "This Afro Samurai Recomp is Almost a Perfect PC Port on the Steam Deck",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GUEZvNUdpdEhEaGhEQVBsUmcybGtrRko4Uko2Nmo1UFdxZkpEemFwcU1FNldiZmtTX1Foek83NTRZck9yak5saUpxYUhBR092RFVWUzNtSVMzbVpGTWdqZ3l4ZktodlFpNHQ5OXJSVUMwdw?oc=5",
+   "date": "2026-12-30T14:21:21.000Z",
+   "source": "Google News",
+   "outlet": "Steam Deck HQ",
+   "summary": "",
+   "image": null,
+   "text": "This Afro Samurai Recomp is Almost a Perfect PC Port on the Steam Deck - Steam Deck HQ This Afro Samurai Recomp is Almost a Perfect PC Port on the Steam Deck Steam Deck HQ",
+   "repos": [],
+   "firstSeen": "2026-12-30T22:15:07.391Z"
   },
   {
    "title": "A New Recomp Launcher! EVERY Street Fighter Alpha Recompiled",
@@ -99,6 +202,18 @@
    "text": "Unofficial PC port of Resident Evil Code Veronica X increased to 261 FPS on Radeon RX 6700 XT - GameGPU Unofficial PC port of Resident Evil Code Veronica X increased to 261 FPS on Radeon RX 6700 XT GameGPU",
    "repos": [],
    "firstSeen": "2026-12-30T17:49:03.472Z"
+  },
+  {
+   "title": "Unofficial PC port of Resident Evil Code Veronica X increased to 261 FPS on Radeon RX 6700 XT",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOTVWZVpCZVZVeTU2d2V0Tk9BamtrRWxDb3gweXJ1QU5RWGZBNXl3Q2h2NzRWc0NzTElyTDZyOWZfMDN4Ti0ySnQ4RHc5dG5NQ0Q4YnZpWS1OYVhxQzZDUS1WaHdKbHloUlpRXzZjaU5makNRSS1LVEgwYWdSNzh4VElqSnh6VDdMNThJVnJWU3BmQnB4NF9LbmJRTUdneXBYRXhIMnlJRVhaX3BxVTFyMThIaEdJV2ZKUnpHMlgwcUw2TnpIRGNscmw1RzZHdGltM3dBT3NKaHpGcjVraUxmY0djcW5DNGxsT21fUS1WU0t1dlRGUUg3bHpZZEwtR1IyNW9nOW9HN2ZYaWc1cFcw?oc=5",
+   "date": "2026-12-30T11:26:35.000Z",
+   "source": "Google News",
+   "outlet": "GameGPU",
+   "summary": "",
+   "image": null,
+   "text": "Unofficial PC port of Resident Evil Code Veronica X increased to 261 FPS on Radeon RX 6700 XT - GameGPU Unofficial PC port of Resident Evil Code Veronica X increased to 261 FPS on Radeon RX 6700 XT GameGPU",
+   "repos": [],
+   "firstSeen": "2026-12-30T22:15:07.391Z"
   },
   {
    "title": "Steam Reveals the Most-played PC VR Games of 2026",
@@ -298,7 +413,7 @@
    "outlet": "Retro Handhelds",
    "summary": "AYN didn't exactly shake up the market with the AYN Odin 3 Portal, but this might be some of AYN's best engineering and ergonomics yet! The post Odin 3 Portal: An Ergonomics Review first appeared on Retro Handhelds .",
    "image": "https://rh-handhelds-content.nyc3.cdn.digitaloceanspaces.com/2026/12/9NsJ3DHf-AYN-Odin-3-Portal-Ergonomics.mp4",
-   "text": "Odin 3 Portal: An Ergonomics Review 2026s most ironic twists in our community isn't the emulation versus recomp space being walloped by AI, or even our gradual delve back to lower spec hardware (like the Retroid Pocket Duo or Anbernic RG 55G1 ), but the entire existence of the Odin 3 Portal . With AI development and storage scarcity driving up component prices and even seeing some notable downgrades, the AYN Odin 3 Portal came out with little fanfare due to it's high cost and, let's face it, lack of any real demand for it. The ironic part? This console is the best designed and best-engineered product AYN has ever put out, with ergonomics that make me almost okay with the nearly $600 I spent to have in sent to my doorstep, and it came and went like a dry fart in the wind. AYN Odin 3 Portal Screen size 7\" Panel type OLED Resolution 1920×1080 PPI 315 PPI Refresh rate 120Hz CPU Qualcomm Dragonwing Q8 (Q-8750) GPU Qualcomm Adreno 830 RAM 12 / 16 GB LPDDR5X Internal storage 128 GB UFS 3.1 / 256 GB UFS 3.1 / 512 GB UFS 3.1 / 1 TB UFS 3.1 External storage microSD Battery 9000 mAh Wi-Fi wifi7 Bluetooth bluetooth_6_0 Video out DisplayPort 4Kp60 Alt Mode Headphone jack Yes Dimensions 257 × 101 × 17.2 mm Weight 450 g Configurations Base · 12GB / 128GB — $399 Max (1TB) · 16GB / 1000GB — $699 Pro · 12GB / 256GB — $479 Max (512GB) · 16GB / 512GB — $549 No matching entries. AYN Odin 3 Portal 4 offers · from $399.00 Checked 15 minutes ago AY AYN Lowest $399.00 $419.00 › AY AYN Pro $479.00 $49",
+   "text": "Odin 3 Portal: An Ergonomics Review 2026s most ironic twists in our community isn't the emulation versus recomp space being walloped by AI, or even our gradual delve back to lower spec hardware (like the Retroid Pocket Duo or Anbernic RG 55G1 ), but the entire existence of the Odin 3 Portal . With AI development and storage scarcity driving up component prices and even seeing some notable downgrades, the AYN Odin 3 Portal came out with little fanfare due to it's high cost and, let's face it, lack of any real demand for it. The ironic part? This console is the best designed and best-engineered product AYN has ever put out, with ergonomics that make me almost okay with the nearly $600 I spent to have in sent to my doorstep, and it came and went like a dry fart in the wind. AYN Odin 3 Portal Screen size 7\" Panel type OLED Resolution 1920×1080 PPI 315 PPI Refresh rate 120Hz CPU Qualcomm Dragonwing Q8 (Q-8750) GPU Qualcomm Adreno 830 RAM 12 / 16 GB LPDDR5X Internal storage 128 GB UFS 3.1 / 256 GB UFS 3.1 / 512 GB UFS 3.1 / 1 TB UFS 3.1 External storage microSD Battery 9000 mAh Wi-Fi wifi7 Bluetooth bluetooth_6_0 Video out DisplayPort 4Kp60 Alt Mode Headphone jack Yes Dimensions 257 × 101 × 17.2 mm Weight 450 g Configurations Base · 12GB / 128GB — $399 Max (1TB) · 16GB / 1000GB — $699 Pro · 12GB / 256GB — $479 Max (512GB) · 16GB / 512GB — $549 No matching entries. AYN Odin 3 Portal 4 offers · from $399.00 Checked 9 minutes ago AY AYN Lowest $399.00 $419.00 › AY AYN Pro $479.00 $499",
    "repos": [],
    "firstSeen": "2026-12-29T22:17:00.247Z"
   },
@@ -920,6 +1035,18 @@
     "github:adnaneserrai/Breachline-VR"
    ],
    "firstSeen": "2026-12-28T19:15:31.916Z"
+  },
+  {
+   "title": "Fallout 4 decompiled brings native Ray Tracing and 140 FPS in 4K to the 2015 game",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX3ItcV93ZlZBSG4wYlhPZmlEdnVoaTgzUnNfVThTSU5LRjdDRTZQSkhVQkhNc21FUm85Q0laZW5sN05YTUVQV0o4X3hQZnl3SG9IRDM2aE9UazhBcF92Sm5FbFJmZ09sTFgyZEpvX21LTEdnWFRtbFByN3o4blltUVhCWmw2dkU5ZVhlVnhhVlBjY3pIVFgxbFZ5dnI2YTRVZkI3cHFfQTdmUV9lT0c3dUZfaGVvRlNEcWlnQg?oc=5",
+   "date": "2026-12-27T19:05:17.000Z",
+   "source": "Google News",
+   "outlet": "GameGPU",
+   "summary": "",
+   "image": null,
+   "text": "Fallout 4 decompiled brings native Ray Tracing and 140 FPS in 4K to the 2015 game - GameGPU Fallout 4 decompiled brings native Ray Tracing and 140 FPS in 4K to the 2015 game GameGPU",
+   "repos": [],
+   "firstSeen": "2026-12-30T22:15:07.391Z"
   },
   {
    "title": "Dead Space 2 VR Mod is a Masterpiece",
