@@ -31905,7 +31905,7 @@
   ]
  },
  "quiver": {
-  "updatedAt": "2026-12-30T06:53:57.680Z",
+  "updatedAt": "2026-12-30T17:49:03.472Z",
   "projects": [
    {
     "id": "thefixinhixon/splosionmanrecomp",
@@ -32849,7 +32849,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.10.0",
+    "catalogVersion": "v0.10.2",
     "links": [
      {
       "label": "Quiver",
@@ -33315,7 +33315,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.8.5",
+    "catalogVersion": "v1.0.0",
     "links": [
      {
       "label": "Quiver",
@@ -33779,7 +33779,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.86",
+    "catalogVersion": "v0.2.87",
     "links": [
      {
       "label": "Quiver",
@@ -35538,7 +35538,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.1.1",
+    "catalogVersion": "v1.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -35570,7 +35570,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.2.2",
+    "catalogVersion": "v1.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -37411,7 +37411,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v3.6.9",
+    "catalogVersion": "v3.6.11",
     "links": [
      {
       "label": "Quiver",
@@ -38766,7 +38766,7 @@
     "targets": [
      "macOS"
     ],
-    "catalogVersion": "v0.3.22",
+    "catalogVersion": "v0.3.24",
     "links": [
      {
       "label": "Quiver",
@@ -39124,7 +39124,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "2.2",
+    "catalogVersion": "2.3",
     "links": [
      {
       "label": "Quiver",
@@ -39286,7 +39286,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.2",
+    "catalogVersion": "v1.3",
     "links": [
      {
       "label": "Quiver",
@@ -39576,7 +39576,7 @@
     "description": "AstralChain-PC is an unofficial Windows port of Astral Chain made by static recompilation with Vulkan support.",
     "developer": "Puddz",
     "targets": [],
-    "catalogVersion": "2026-12-29",
+    "catalogVersion": "2026-12-30",
     "links": [
      {
       "label": "Quiver",
@@ -39870,7 +39870,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "ATARI800_7_3_1",
+    "catalogVersion": "ATARI800_7_3_2",
     "links": [
      {
       "label": "Quiver",
@@ -40399,7 +40399,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.5.0",
+    "catalogVersion": "v0.6.0",
     "links": [
      {
       "label": "Quiver",
@@ -40466,7 +40466,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.1.0-rc.4",
+    "catalogVersion": "v1.1.0-rc.5",
     "links": [
      {
       "label": "Quiver",
@@ -41026,7 +41026,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.5.3.3",
+    "catalogVersion": "v1.5.3.5",
     "links": [
      {
       "label": "Quiver",
@@ -41941,7 +41941,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.4.1",
+    "catalogVersion": "v0.4.2-rc1",
     "links": [
      {
       "label": "Quiver",
@@ -42329,14 +42329,14 @@
      "host": "github",
      "path": "centrevilletech/battlefront-eternal"
     },
-    "description": "Battlefront Eternal is a fan-made engine for Star Wars Battlefront and Battlefront II that supports online multiplayer and includes a built-in mod manager.",
+    "description": "Battlefront Eternal is a fan-made engine for Star Wars Battlefront and Battlefront II that supports online multiplayer and includes a built-in mod manager. You need your own PC copy of Star Wars: Battlefront (2004), Star Wars: Battlefront II (2005), or both. No game files are included.",
     "developer": "centrevilletech",
     "targets": [
      "Linux",
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "preview-505",
+    "catalogVersion": "preview-506",
     "links": [
      {
       "label": "Quiver",
@@ -42368,7 +42368,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.9.1.1",
+    "catalogVersion": "v0.9.3",
     "links": [
      {
       "label": "Quiver",
@@ -42497,7 +42497,7 @@
      "host": "github",
      "path": "lucasliet/BattleShip-remix"
     },
-    "description": "BattleShip-Remix is a native PC and Switch port of Smash Remix 2.0.1 for Super Smash Bros. N64.",
+    "description": "BattleShip-Remix is a native port of Smash Remix 2.0.1, the Super Smash Bros. (N64) mod, for Windows, Linux, macOS, Android, Nintendo Switch and PS5. You need your own Smash Remix 2.0.1 ROM.",
     "developer": "lucasliet",
     "targets": [
      "Windows",
@@ -43056,7 +43056,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.3.0",
+    "catalogVersion": "v1.4.0",
     "links": [
      {
       "label": "Quiver",
@@ -43704,7 +43704,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.4.1",
+    "catalogVersion": "v0.4.2",
     "links": [
      {
       "label": "Quiver",
@@ -43739,7 +43739,7 @@
      "Android",
      "macOS"
     ],
-    "catalogVersion": "v1.8.8",
+    "catalogVersion": "v1.8.9",
     "links": [
      {
       "label": "Quiver",
@@ -46143,6 +46143,39 @@
     ]
    },
    {
+    "id": "gitlab:linkssy4/bodycount-more-bodies-edition",
+    "aliases": [
+     "quiver:bodycount-bodycount-more-bodies-edition"
+    ],
+    "name": "Bodycount: More Bodies Edition",
+    "game": "Bodycount",
+    "categories": [
+     "Xbox 360"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "gitlab",
+     "path": "linkssy4/Bodycount-More-Bodies-Edition"
+    },
+    "description": "Play all 17 missions in the campaign or chase high scores in Bodycount Mode. More Bodies Edition is a native PC port by linkssy2 for Windows and Linux. It adds mouse aiming, rebindable controls, an adjustable field of view, ultrawide support and an unlocked frame rate. Press F10 to track 41 local achievements in the RexLiveless Guide.",
+    "developer": "linkssy2",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.1.4",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/bodycount-bodycount-more-bodies-edition"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/0a794bd112ca1d76f0a6-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "nikolaygorb/bodycountrecomp",
     "aliases": [
      "quiver:bodycount-bodycountrecomp"
@@ -46163,7 +46196,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "1.3",
+    "catalogVersion": "1.4",
     "links": [
      {
       "label": "Quiver",
@@ -46599,7 +46632,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.9.3b",
+    "catalogVersion": "v0.9.3c",
     "links": [
      {
       "label": "Quiver",
@@ -47383,7 +47416,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.2.10",
+    "catalogVersion": "v0.2.11",
     "links": [
      {
       "label": "Quiver",
@@ -49125,7 +49158,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.4.0-beta.4",
+    "catalogVersion": "v0.4.0",
     "links": [
      {
       "label": "Quiver",
@@ -50896,7 +50929,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "2026-12-29",
+    "catalogVersion": "2026-12-30",
     "links": [
      {
       "label": "Quiver",
@@ -50931,7 +50964,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "cdda-experimental-2026-12-29-1527",
+    "catalogVersion": "cdda-experimental-2026-12-30-1301",
     "links": [
      {
       "label": "Quiver",
@@ -50966,7 +50999,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "cataclysm-tlg-1.0-2026-12-28-2322",
+    "catalogVersion": "cataclysm-tlg-1.0-2026-12-30-1042",
     "links": [
      {
       "label": "Quiver",
@@ -53499,7 +53532,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.6.7",
+    "catalogVersion": "v0.6.8",
     "links": [
      {
       "label": "Quiver",
@@ -53532,7 +53565,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.6.6",
+    "catalogVersion": "v0.6.7",
     "links": [
      {
       "label": "Quiver",
@@ -53565,7 +53598,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.6.1",
+    "catalogVersion": "v0.6.2",
     "links": [
      {
       "label": "Quiver",
@@ -54164,6 +54197,39 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/91cf7f2fa5dbba0f9319-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "gitlab:linkssy4/condemned-2-bloodshot-bloodier-edition",
+    "aliases": [
+     "quiver:condemned-2-bloodshot-condemned-2-bloodshot-bloodier-edition"
+    ],
+    "name": "Condemned 2 Bloodshot: Bloodier Edition",
+    "game": "Condemned 2: Bloodshot",
+    "categories": [
+     "Xbox 360"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "gitlab",
+     "path": "linkssy4/Condemned-2-Bloodshot-Bloodier-Edition"
+    },
+    "description": "Condemned 2 Bloodshot: Bloodier Edition is a native PC recompilation of Condemned 2 Bloodshot with mouse and keyboard controls and PC graphics settings.",
+    "developer": "linkssy2",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.5.2",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/condemned-2-bloodshot-condemned-2-bloodshot-bloodier-edition"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/4460037d96c898e77597-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -55414,7 +55480,7 @@
      "Windows",
      "iOS"
     ],
-    "catalogVersion": "v0.8.4",
+    "catalogVersion": "v0.8.5",
     "links": [
      {
       "label": "Quiver",
@@ -55524,6 +55590,39 @@
     ]
    },
    {
+    "id": "gitlab:linkssy4/crackdown-the-agency-edition",
+    "aliases": [
+     "quiver:crackdown-crackdown-the-agency-edition"
+    ],
+    "name": "Crackdown: The Agency Edition",
+    "game": "Crackdown",
+    "categories": [
+     "Xbox 360"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "gitlab",
+     "path": "linkssy4/Crackdown-The-Agency-Edition"
+    },
+    "description": "Crackdown The Agency Edition is a native PC port of Crackdown for Windows and Linux with mouse and keyboard controls and PC graphics settings.",
+    "developer": "linkssy2",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.1.9",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/crackdown-crackdown-the-agency-edition"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/396373378c7c763bd326-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "kirianl/craftedrecomp",
     "aliases": [
      "quiver:yoshi-s-crafted-world-craftedrecomp"
@@ -55543,7 +55642,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.4.4",
+    "catalogVersion": "v0.4.5",
     "links": [
      {
       "label": "Quiver",
@@ -55644,7 +55743,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.3.11",
+    "catalogVersion": "v0.4.0",
     "links": [
      {
       "label": "Quiver",
@@ -57120,7 +57219,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.2",
+    "catalogVersion": "v1.3",
     "links": [
      {
       "label": "Quiver",
@@ -58045,7 +58144,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "1.1.3-nightly",
+    "catalogVersion": "1.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -58208,7 +58307,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.14.5",
+    "catalogVersion": "v1.14.6",
     "links": [
      {
       "label": "Quiver",
@@ -59173,6 +59272,39 @@
     ]
    },
    {
+    "id": "gitlab:linkssy4/darkwatch-darker-edition",
+    "aliases": [
+     "quiver:darkwatch-darkwatch-darker-edition"
+    ],
+    "name": "Darkwatch: Darker Edition",
+    "game": "Darkwatch",
+    "categories": [
+     "Xbox"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "gitlab",
+     "path": "linkssy4/Darkwatch-Darker-Edition"
+    },
+    "description": "Darkwatch: Darker Edition is a Windows PC port of the Xbox game Darkwatch with native Direct3D 12 rendering and optional restored HD menus.",
+    "developer": "linkssy2",
+    "targets": [
+     "Windows",
+     "Linux"
+    ],
+    "catalogVersion": "v0.9.3",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/darkwatch-darkwatch-darker-edition"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/289c310ac6860ee7e999-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "davidjoffe/dave_gnukem",
     "aliases": [
      "quiver:dave-gnukem"
@@ -59294,7 +59426,7 @@
      "macOS",
      "Linux"
     ],
-    "catalogVersion": "v0.18.1-beta",
+    "catalogVersion": "v0.18.3-beta",
     "links": [
      {
       "label": "Quiver",
@@ -59486,7 +59618,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.3.1",
+    "catalogVersion": "v0.3.2",
     "links": [
      {
       "label": "Quiver",
@@ -59873,7 +60005,7 @@
     "description": "Dead or Alive 4 Online is a Windows native PC port of Dead or Alive 4.",
     "developer": "dwreckgg",
     "targets": [],
-    "catalogVersion": "alpha-v0.4.49",
+    "catalogVersion": "alpha-v0.4.51",
     "links": [
      {
       "label": "Quiver",
@@ -60730,7 +60862,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.59.0",
+    "catalogVersion": "v0.61.0",
     "links": [
      {
       "label": "Quiver",
@@ -61200,6 +61332,38 @@
     ]
    },
    {
+    "id": "thiagofmedeiros/devilmaycry1re",
+    "aliases": [
+     "quiver:devil-may-cry-devil-may-cry-1-recompilation"
+    ],
+    "name": "Devil May Cry 1 Recompilation",
+    "game": "Devil May Cry",
+    "categories": [
+     "PlayStation 2"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "thiagofmedeiros/DevilMayCry1Re"
+    },
+    "description": "Devil May Cry 1 Recompilation is a native PC port of Devil May Cry for Windows that offers 4K resolution, true widescreen, and sharper textures.",
+    "developer": "thiagofmedeiros",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "1.0.2",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/devil-may-cry-devil-may-cry-1-recompilation"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/42df1c4d4c95b255e6f8-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "trishatiqui1224-ai/dmc4-ios",
     "aliases": [
      "quiver:devil-may-cry-4-devil-may-cry-4-ios-ipados-native-static-recompilation-port"
@@ -61449,7 +61613,7 @@
     "description": "Diablo III Switch Recomp is a native PC port of Diablo III: Eternal Collection for Nintendo Switch, running on Vulkan and SDL3.",
     "developer": "retrogameworld",
     "targets": [],
-    "catalogVersion": "v1.12.2",
+    "catalogVersion": "v1.12.3",
     "links": [
      {
       "label": "Quiver",
@@ -62233,7 +62397,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.5.0",
+    "catalogVersion": "v0.5.1",
     "links": [
      {
       "label": "Quiver",
@@ -62952,7 +63116,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v1.0.72",
+    "catalogVersion": "v1.0.74",
     "links": [
      {
       "label": "Quiver",
@@ -65213,7 +65377,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.7.0",
+    "catalogVersion": "v1.7.1",
     "links": [
      {
       "label": "Quiver",
@@ -65910,7 +66074,7 @@
      "Android",
      "Windows"
     ],
-    "catalogVersion": "v0.3.1",
+    "catalogVersion": "v0.3.2",
     "links": [
      {
       "label": "Quiver",
@@ -67849,7 +68013,7 @@
      "Linux",
      "Android"
     ],
-    "catalogVersion": "staging-a3b2948bb7bbf34e1aa3e874ba3b7f644a13c63a-8013ee816cf6",
+    "catalogVersion": "v1.0.908",
     "links": [
      {
       "label": "Quiver",
@@ -68342,7 +68506,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.11",
+    "catalogVersion": "v1.13.1",
     "links": [
      {
       "label": "Quiver",
@@ -68573,7 +68737,7 @@
      "macOS",
      "Linux"
     ],
-    "catalogVersion": "v1.1",
+    "catalogVersion": "v1.2",
     "links": [
      {
       "label": "Quiver",
@@ -68607,7 +68771,7 @@
      "macOS",
      "Linux"
     ],
-    "catalogVersion": "v1.1",
+    "catalogVersion": "v1.2",
     "links": [
      {
       "label": "Quiver",
@@ -68772,7 +68936,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.22.1",
+    "catalogVersion": "v1.23.2",
     "links": [
      {
       "label": "Quiver",
@@ -69532,7 +69696,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.18.22",
+    "catalogVersion": "v0.18.35",
     "links": [
      {
       "label": "Quiver",
@@ -69765,7 +69929,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v1.2.1",
+    "catalogVersion": "daily-20261230",
     "links": [
      {
       "label": "Quiver",
@@ -72313,7 +72477,7 @@
      "Android",
      "Windows"
     ],
-    "catalogVersion": "snapshot-v1.13.1.20261229",
+    "catalogVersion": "snapshot-v1.13.1.20261230",
     "links": [
      {
       "label": "Quiver",
@@ -73088,7 +73252,9 @@
     "developer": "Fable2Recomp",
     "targets": [
      "Linux",
-     "Windows"
+     "Windows",
+     "Android",
+     "macOS"
     ],
     "catalogVersion": "nightly",
     "links": [
@@ -73619,7 +73785,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.2.1",
+    "catalogVersion": "v1.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -73691,70 +73857,6 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/a3e1e3d0f6a6f2af30ab-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
-    "id": "bassobr/far-cry-instincts-predator-recomp",
-    "aliases": [
-     "quiver:far-cry-instincts-predator-far-cry-instincts-predator-static-recompilation-for-w"
-    ],
-    "name": "Far Cry Instincts Predator: static recompilation for Windows",
-    "game": "Far Cry Instincts: Predator",
-    "categories": [
-     "Xbox 360"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "bassobr/Far-Cry-Instincts-Predator-Recomp"
-    },
-    "description": "Far Cry Instincts Predator: static recompilation for Windows is a native PC port of the Xbox 360 game Far Cry Instincts Predator with a native renderer and adjustable frame rates.",
-    "developer": "bassobr",
-    "targets": [
-     "Windows"
-    ],
-    "catalogVersion": "v0.9.1",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/far-cry-instincts-predator-far-cry-instincts-predator-static-recompilation-for-w"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/a3e1e3d0f6a6f2af30ab-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
-    "id": "bassobr/far-cry-instincts-recomp",
-    "aliases": [
-     "quiver:far-cry-instincts-recomp"
-    ],
-    "name": "Far Cry Instincts Recomp",
-    "game": "Far Cry Instincts",
-    "categories": [
-     "Xbox"
-    ],
-    "type": "recompilation",
-    "repo": {
-     "host": "github",
-     "path": "bassobr/Far-Cry-Instincts-Recomp"
-    },
-    "description": "Far Cry Instincts Recomp is a native PC port of Far Cry Instincts for Xbox, recompiling the game's code to C++ and running it on Direct3D 11 with features like resolution scaling and unlocked frame rates.",
-    "developer": "bassobr",
-    "targets": [
-     "Windows"
-    ],
-    "catalogVersion": "v0.9.1",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/far-cry-instincts-recomp"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/ba191f9655d81654e930-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -74138,7 +74240,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.3.0",
+    "catalogVersion": "v0.3.1",
     "links": [
      {
       "label": "Quiver",
@@ -74204,7 +74306,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.5.1",
+    "catalogVersion": "v0.6.0",
     "links": [
      {
       "label": "Quiver",
@@ -74465,7 +74567,7 @@
     "targets": [
      "macOS"
     ],
-    "catalogVersion": "v0.6.46",
+    "catalogVersion": "v0.6.47",
     "links": [
      {
       "label": "Quiver",
@@ -74497,7 +74599,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v2.0.78",
+    "catalogVersion": "v2.0.79",
     "links": [
      {
       "label": "Quiver",
@@ -74629,7 +74731,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.9.5.1",
+    "catalogVersion": "v0.9.6.1",
     "links": [
      {
       "label": "Quiver",
@@ -74861,7 +74963,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.16",
+    "catalogVersion": "v1.0.17",
     "links": [
      {
       "label": "Quiver",
@@ -76108,7 +76210,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v0.4.1",
+    "catalogVersion": "v0.4.2",
     "links": [
      {
       "label": "Quiver",
@@ -79138,7 +79240,7 @@
      "Windows",
      "iOS"
     ],
-    "catalogVersion": "v0.4.21",
+    "catalogVersion": "v0.4.22",
     "links": [
      {
       "label": "Quiver",
@@ -79792,7 +79894,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v3.0.1",
+    "catalogVersion": "v3.0.2",
     "links": [
      {
       "label": "Quiver",
@@ -80477,7 +80579,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "1.2.0",
+    "catalogVersion": "1.2.1",
     "links": [
      {
       "label": "Quiver",
@@ -80513,7 +80615,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.8.93",
+    "catalogVersion": "v0.8.96",
     "links": [
      {
       "label": "Quiver",
@@ -83321,7 +83423,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.1.13",
+    "catalogVersion": "v0.1.14",
     "links": [
      {
       "label": "Quiver",
@@ -83452,7 +83554,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.1.1",
+    "catalogVersion": "0.1.2",
     "links": [
      {
       "label": "Quiver",
@@ -83979,7 +84081,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "Pre-release-GR2port-2026-12-26-8bdd4a85cf57fd0e0e5086318ba553eb4685381e",
+    "catalogVersion": "Pre-release-GR2port-2026-12-30-eeda08278c764c1e5bb27c37bc7884aa943240f6",
     "links": [
      {
       "label": "Quiver",
@@ -84209,7 +84311,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.11.5-beta",
+    "catalogVersion": "v0.11.6-beta",
     "links": [
      {
       "label": "Quiver",
@@ -84997,7 +85099,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "Pre-release-GRRport-2026-12-29-2121257bf8ad6b1c330112c3cc039d7406deb436",
+    "catalogVersion": "Pre-release-GRRport-2026-12-30-9d50940a9ca3e920771ffee8908f8c8412f40b9a",
     "links": [
      {
       "label": "Quiver",
@@ -85230,7 +85332,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "nightly",
+    "catalogVersion": "v0.12.0",
     "links": [
      {
       "label": "Quiver",
@@ -85262,7 +85364,7 @@
     "targets": [
      "macOS"
     ],
-    "catalogVersion": "v0.6.0",
+    "catalogVersion": "v0.7.0",
     "links": [
      {
       "label": "Quiver",
@@ -85297,7 +85399,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "nightly",
+    "catalogVersion": "v0.5.0",
     "links": [
      {
       "label": "Quiver",
@@ -86188,7 +86290,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.0.3",
+    "catalogVersion": "v1.0.4",
     "links": [
      {
       "label": "Quiver",
@@ -87705,7 +87807,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.8.0",
+    "catalogVersion": "v0.8.1",
     "links": [
      {
       "label": "Quiver",
@@ -88107,6 +88209,39 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/a6bed572e6484effcc09-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "gitlab:linkssy4/hellboy-the-science-of-evil-bprd-edition",
+    "aliases": [
+     "quiver:hellboy-the-science-of-evil-hellboy-the-science-of-evil-b-p-r-d-edition"
+    ],
+    "name": "Hellboy: The Science of Evil — B.P.R.D. Edition",
+    "game": "Hellboy: The Science of Evil",
+    "categories": [
+     "Xbox 360"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "gitlab",
+     "path": "linkssy4/Hellboy-The-Science-of-Evil-BPRD-Edition"
+    },
+    "description": "Hellboy: The Science of Evil — B.P.R.D. Edition is a Windows and Linux port of Hellboy: The Science of Evil that supports mouse and keyboard or controller and includes optional prototype chapters.",
+    "developer": "linkssy2",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.1.3",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/hellboy-the-science-of-evil-hellboy-the-science-of-evil-b-p-r-d-edition"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/7ebc63cab6074168db10-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -89197,6 +89332,41 @@
     ]
    },
    {
+    "id": "basvroegop/holmcross",
+    "aliases": [
+     "quiver:wild-arms-holmcross"
+    ],
+    "name": "Holmcross",
+    "game": "Wild Arms",
+    "categories": [
+     "PlayStation"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "basvroegop/holmcross"
+    },
+    "description": "Holmcross is a native port of Wild Arms for Windows, macOS, Android and Linux that allows for higher resolutions and framerates.",
+    "developer": "basvroegop",
+    "targets": [
+     "Android",
+     "Linux",
+     "macOS",
+     "Windows"
+    ],
+    "catalogVersion": "v1.0.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/wild-arms-holmcross"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/92c05d4e82e741eb8920-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "voicedrew11/holyland",
     "aliases": [
      "quiver:king-s-field-the-ancient-city-holyland"
@@ -89871,7 +90041,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v1.0.3",
+    "catalogVersion": "v1.0.4",
     "links": [
      {
       "label": "Quiver",
@@ -91027,7 +91197,7 @@
      "macOS",
      "iOS"
     ],
-    "catalogVersion": "v0.12.8",
+    "catalogVersion": "v0.12.9",
     "links": [
      {
       "label": "Quiver",
@@ -91851,7 +92021,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.6",
+    "catalogVersion": "v1.6-linux-test1",
     "links": [
      {
       "label": "Quiver",
@@ -92080,7 +92250,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.12.0",
+    "catalogVersion": "v0.12.1",
     "links": [
      {
       "label": "Quiver",
@@ -92636,7 +92806,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "build-883.3-6a1de04c91d9",
+    "catalogVersion": "build-887.1-ced3150e9909",
     "links": [
      {
       "label": "Quiver",
@@ -94599,7 +94769,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.10.3",
+    "catalogVersion": "v0.10.4",
     "links": [
      {
       "label": "Quiver",
@@ -95322,7 +95492,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.1.7",
+    "catalogVersion": "v1.1.8",
     "links": [
      {
       "label": "Quiver",
@@ -96008,7 +96178,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.1.2",
+    "catalogVersion": "v1.1.3",
     "links": [
      {
       "label": "Quiver",
@@ -96430,7 +96600,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.4.1-test2",
+    "catalogVersion": "v1.4.1-test3",
     "links": [
      {
       "label": "Quiver",
@@ -98630,11 +98800,7 @@
     },
     "description": "LARecomp is a PC port of Midnight Club: Los Angeles Complete Edition that runs the game directly on your computer with a new renderer and support for higher frame rates.",
     "developer": "mzzvxm",
-    "targets": [
-     "Linux",
-     "macOS",
-     "Windows"
-    ],
+    "targets": [],
     "catalogVersion": "v1.0.11",
     "links": [
      {
@@ -99365,7 +99531,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v1.68.0",
+    "catalogVersion": "v1.69.0",
     "links": [
      {
       "label": "Quiver",
@@ -100442,7 +100608,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.7",
+    "catalogVersion": "darth-vader-0.1.8",
     "links": [
      {
       "label": "Quiver",
@@ -102378,7 +102544,7 @@
     "targets": [
      "Linux"
     ],
-    "catalogVersion": "v0.2.1",
+    "catalogVersion": "v0.2.2",
     "links": [
      {
       "label": "Quiver",
@@ -103753,6 +103919,39 @@
     ]
    },
    {
+    "id": "mandyfr/mandy",
+    "aliases": [
+     "quiver:grand-theft-auto-vi-mandy"
+    ],
+    "name": "Mandy",
+    "game": "Grand Theft Auto VI",
+    "categories": [
+     "Other"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "github",
+     "path": "MandyFR/mandy"
+    },
+    "description": "Mandy is a PC port of Grand Theft Auto VI for Windows and Linux that runs the Xbox Series build from your own copy.",
+    "developer": "MandyFR",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v2.2.5",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/grand-theft-auto-vi-mandy"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/8f41d2b0492ada2a8113-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "meandmydawgcoco-collab/manhunt-pc",
     "aliases": [
      "quiver:manhunt-manhunt-pc-xbox"
@@ -104629,7 +104828,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.126",
+    "catalogVersion": "v0.2.128",
     "links": [
      {
       "label": "Quiver",
@@ -104662,7 +104861,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.154",
+    "catalogVersion": "v0.2.158",
     "links": [
      {
       "label": "Quiver",
@@ -104696,7 +104895,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.3.12",
+    "catalogVersion": "v0.3.14",
     "links": [
      {
       "label": "Quiver",
@@ -104729,7 +104928,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.27",
+    "catalogVersion": "v0.2.30",
     "links": [
      {
       "label": "Quiver",
@@ -104762,7 +104961,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.129",
+    "catalogVersion": "v0.2.131",
     "links": [
      {
       "label": "Quiver",
@@ -106725,7 +106924,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.0.1",
     "links": [
      {
       "label": "Quiver",
@@ -107817,7 +108016,7 @@
     "description": "MekHQ is a Java helper program for MegaMek that allows users to run a campaign.",
     "developer": "MegaMek",
     "targets": [],
-    "catalogVersion": "v0.51.01.17",
+    "catalogVersion": "v0.51.02.4",
     "links": [
      {
       "label": "Quiver",
@@ -109357,7 +109556,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v4.0.5",
+    "catalogVersion": "v4.0.6",
     "links": [
      {
       "label": "Quiver",
@@ -109878,7 +110077,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.13.0",
+    "catalogVersion": "v0.13.1",
     "links": [
      {
       "label": "Quiver",
@@ -110618,6 +110817,39 @@
     ]
    },
    {
+    "id": "gitlab:linkssy4/minority-report-everybody-runs-precog-edition",
+    "aliases": [
+     "quiver:minority-report-everybody-runs-minority-report-everybody-runs-precog-edition"
+    ],
+    "name": "Minority Report Everybody Runs: Precog Edition",
+    "game": "Minority Report: Everybody Runs",
+    "categories": [
+     "Xbox"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "gitlab",
+     "path": "linkssy4/Minority-Report-Everybody-Runs-Precog-Edition"
+    },
+    "description": "Minority Report Everybody Runs: Precog Edition is a PC port of the Xbox game Minority Report: Everybody Runs with modern controls, graphics options, and an optional HD texture pack.",
+    "developer": "linkssy2",
+    "targets": [
+     "Linux",
+     "Windows"
+    ],
+    "catalogVersion": "v0.1.4",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/minority-report-everybody-runs-minority-report-everybody-runs-precog-edition"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/c351fd5a75667dcc8ff1-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "gminustwo/minustwo",
     "aliases": [
      "quiver:godzilla-minus-two"
@@ -110968,7 +111200,7 @@
      "Android",
      "macOS"
     ],
-    "catalogVersion": "v2.6.12",
+    "catalogVersion": "v2.6.13",
     "links": [
      {
       "label": "Quiver",
@@ -111586,7 +111818,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.6.0",
+    "catalogVersion": "v0.7.0",
     "links": [
      {
       "label": "Quiver",
@@ -113450,7 +113682,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.4.15",
+    "catalogVersion": "v0.4.16",
     "links": [
      {
       "label": "Quiver",
@@ -114411,38 +114643,6 @@
     ]
    },
    {
-    "id": "golem-and-kiln/n64-007-the-world-is-not-enough",
-    "aliases": [
-     "quiver:007-the-world-is-not-enough-n64-007-the-world-is-not-enough"
-    ],
-    "name": "N64-007-the-world-is-not-enough",
-    "game": "The World Is Not Enough (PS1)",
-    "categories": [
-     "Nintendo 64"
-    ],
-    "type": "port",
-    "repo": {
-     "host": "github",
-     "path": "golem-and-kiln/N64-007-the-world-is-not-enough"
-    },
-    "description": "N64-007-the-world-is-not-enough is a PC port of The World Is Not Enough for PlayStation with modern aiming and dedicated controls.",
-    "developer": "SheeshFr",
-    "targets": [
-     "Windows"
-    ],
-    "catalogVersion": "v1.0.31",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/007-the-world-is-not-enough-n64-007-the-world-is-not-enough"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/da562b2f368583261466-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
     "id": "fzurita/n64-bfn-decomp",
     "aliases": [
      "quiver:banjo-tooie-n64-bfn-decomp"
@@ -114475,38 +114675,6 @@
     ]
    },
    {
-    "id": "golem-and-kiln/n64-castlevania-legacy-of-darkness",
-    "aliases": [
-     "quiver:castlevania-legacy-of-darkness-n64-castlevania-legacy-of-darkness"
-    ],
-    "name": "N64-castlevania-legacy-of-darkness",
-    "game": "Castlevania: Legacy of Darkness",
-    "categories": [
-     "Nintendo 64"
-    ],
-    "type": "reimplementation",
-    "repo": {
-     "host": "github",
-     "path": "golem-and-kiln/N64-castlevania-legacy-of-darkness"
-    },
-    "description": "N64-castlevania-legacy-of-darkness is a heavily modded PC port of Castlevania: Legacy of Darkness for Windows.",
-    "developer": "SheeshFr",
-    "targets": [
-     "Windows"
-    ],
-    "catalogVersion": "v1.0.40",
-    "links": [
-     {
-      "label": "Quiver",
-      "url": "https://quiverlauncher.com/apps/castlevania-legacy-of-darkness-n64-castlevania-legacy-of-darkness"
-     }
-    ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/9c540c89e15db3ccf62b-capsule.webp",
-    "sources": [
-     "quiver"
-    ]
-   },
-   {
     "id": "naev/naev",
     "aliases": [
      "quiver:naev-naev"
@@ -114528,7 +114696,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.14.0-beta.1",
+    "catalogVersion": "v0.14.0",
     "links": [
      {
       "label": "Quiver",
@@ -118780,7 +118948,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.1",
+    "catalogVersion": "v0.2.2",
     "links": [
      {
       "label": "Quiver",
@@ -119348,7 +119516,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.0.0-rc.7.nightly.20261230",
+    "catalogVersion": "v1.0.0-rc.7.nightly.20261230.2",
     "links": [
      {
       "label": "Quiver",
@@ -119747,7 +119915,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.7.6",
+    "catalogVersion": "v0.7.7",
     "links": [
      {
       "label": "Quiver",
@@ -120308,7 +120476,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.1.1",
     "links": [
      {
       "label": "Quiver",
@@ -121567,7 +121735,7 @@
       "url": "https://quiverlauncher.com/apps/call-of-duty-united-offensive-open-cod-uo"
      }
     ],
-    "image": "https://cdn.quiverlauncher.com/art/v1/16ebaa1e68d612caa180-capsule.webp",
+    "image": "https://cdn.quiverlauncher.com/art/v1/82ac51fc4b59fde9ac2a-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -125169,7 +125337,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.3.1",
+    "catalogVersion": "v1.4.0",
     "links": [
      {
       "label": "Quiver",
@@ -126066,7 +126234,7 @@
      "host": "github",
      "path": "OpenRAC/OpenRAC"
     },
-    "description": "OpenRAC is a PC port of Ratchet & Clank that decompiles the game into C and rebuilds it for Windows, macOS, and Linux.",
+    "description": "OpenRAC is a PC port of the Ratchet & Clank series that decompiles the game into C and rebuilds it for Windows, macOS, and Linux.",
     "developer": "OpenRAC",
     "targets": [
      "Linux",
@@ -126074,7 +126242,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "sdk-v1.42.4",
+    "catalogVersion": "launcher-dev-1.2.1-dev.1026432",
     "links": [
      {
       "label": "Quiver",
@@ -126240,7 +126408,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.10",
+    "catalogVersion": "v0.1.11",
     "links": [
      {
       "label": "Quiver",
@@ -127178,7 +127346,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v1.1.38",
+    "catalogVersion": "v1.1.39",
     "links": [
      {
       "label": "Quiver",
@@ -127581,7 +127749,7 @@
      "Android",
      "macOS"
     ],
-    "catalogVersion": "v0.4.82",
+    "catalogVersion": "v0.4.83",
     "links": [
      {
       "label": "Quiver",
@@ -128474,7 +128642,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.15.0",
+    "catalogVersion": "nightly",
     "links": [
      {
       "label": "Quiver",
@@ -128867,7 +129035,7 @@
      "Android",
      "iOS"
     ],
-    "catalogVersion": "v2.0.8",
+    "catalogVersion": "v2.0.9",
     "links": [
      {
       "label": "Quiver",
@@ -128967,7 +129135,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.9.13-beta",
+    "catalogVersion": "v0.9.15-beta",
     "links": [
      {
       "label": "Quiver",
@@ -129000,7 +129168,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.0.4",
+    "catalogVersion": "v1.0.5",
     "links": [
      {
       "label": "Quiver",
@@ -129855,7 +130023,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.1.10",
+    "catalogVersion": "v1.1.11",
     "links": [
      {
       "label": "Quiver",
@@ -130118,7 +130286,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.4",
+    "catalogVersion": "v0.1.6",
     "links": [
      {
       "label": "Quiver",
@@ -131334,7 +131502,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "3.0",
+    "catalogVersion": "3.1",
     "links": [
      {
       "label": "Quiver",
@@ -132342,7 +132510,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "suite-v0.2.5",
+    "catalogVersion": "suite-v0.2.6",
     "links": [
      {
       "label": "Quiver",
@@ -132969,7 +133137,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.19-beta.1",
+    "catalogVersion": "v0.1.19",
     "links": [
      {
       "label": "Quiver",
@@ -134160,7 +134328,7 @@
      "Android",
      "Windows"
     ],
-    "catalogVersion": "v0.9.1",
+    "catalogVersion": "v0.9.2",
     "links": [
      {
       "label": "Quiver",
@@ -134488,7 +134656,7 @@
      "Windows",
      "Android"
     ],
-    "catalogVersion": "v0.9.23",
+    "catalogVersion": "v0.9.24",
     "links": [
      {
       "label": "Quiver",
@@ -135161,7 +135329,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.3.0",
+    "catalogVersion": "v0.3.1",
     "links": [
      {
       "label": "Quiver",
@@ -135326,7 +135494,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.0-rc3",
+    "catalogVersion": "v0.1.0-rc4",
     "links": [
      {
       "label": "Quiver",
@@ -136045,7 +136213,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.9",
+    "catalogVersion": "v1.0.10",
     "links": [
      {
       "label": "Quiver",
@@ -137322,7 +137490,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v20261229-1647",
+    "catalogVersion": "v20261230-1550",
     "links": [
      {
       "label": "Quiver",
@@ -137491,6 +137659,38 @@
      }
     ],
     "image": "https://cdn.quiverlauncher.com/art/v1/e964fc701fa3726bb663-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
+    "id": "kiexster/project-lightkeeper",
+    "aliases": [
+     "quiver:destiny-rising-project-lightkeeper"
+    ],
+    "name": "Project Lightkeeper",
+    "game": "Destiny Rising",
+    "categories": [
+     "Mobile"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "KIexster/Project-Lightkeeper"
+    },
+    "description": "Project Lightkeeper is a preservation port of Destiny Rising for Windows that emulates online services to keep the game playable.",
+    "developer": "KIexster",
+    "targets": [
+     "Windows"
+    ],
+    "catalogVersion": "v0.1.1",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/destiny-rising-project-lightkeeper"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/50d15ca53b0a9d8d51b4-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -138236,7 +138436,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.8.11",
+    "catalogVersion": "v0.8.12",
     "links": [
      {
       "label": "Quiver",
@@ -138600,7 +138800,7 @@
     "targets": [
      "macOS"
     ],
-    "catalogVersion": "v1.0.0-beta.6",
+    "catalogVersion": "v1.0.0-beta.7",
     "links": [
      {
       "label": "Quiver",
@@ -142274,7 +142474,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.6",
+    "catalogVersion": "v0.1.7",
     "links": [
      {
       "label": "Quiver",
@@ -142541,7 +142741,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "stable-20261228-1a2cda4",
+    "catalogVersion": "stable-20261230-029cd67",
     "links": [
      {
       "label": "Quiver",
@@ -142704,7 +142904,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.8.0",
+    "catalogVersion": "v0.9.0",
     "links": [
      {
       "label": "Quiver",
@@ -142736,7 +142936,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.9.0",
+    "catalogVersion": "v0.10.0",
     "links": [
      {
       "label": "Quiver",
@@ -142833,7 +143033,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.6.0",
+    "catalogVersion": "v0.7.0",
     "links": [
      {
       "label": "Quiver",
@@ -143452,7 +143652,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.16.1",
+    "catalogVersion": "v1.16.3",
     "links": [
      {
       "label": "Quiver",
@@ -144144,7 +144344,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.2.0",
+    "catalogVersion": "v0.3.1",
     "links": [
      {
       "label": "Quiver",
@@ -145173,7 +145373,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.3.1",
+    "catalogVersion": "v0.3.2",
     "links": [
      {
       "label": "Quiver",
@@ -145897,7 +146097,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.4.2",
+    "catalogVersion": "v0.4.3",
     "links": [
      {
       "label": "Quiver",
@@ -146337,7 +146537,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.1.0",
+    "catalogVersion": "v0.1.1",
     "links": [
      {
       "label": "Quiver",
@@ -147151,7 +147351,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.5.1",
+    "catalogVersion": "v1.5.3",
     "links": [
      {
       "label": "Quiver",
@@ -147253,7 +147453,7 @@
      "macOS",
      "Linux"
     ],
-    "catalogVersion": "v0.5.0",
+    "catalogVersion": "v0.5.1",
     "links": [
      {
       "label": "Quiver",
@@ -148420,6 +148620,39 @@
     ]
    },
    {
+    "id": "gitlab:linkssy4/road-rash-64-recompiled",
+    "aliases": [
+     "quiver:roadrash64-roadrash64recompiled"
+    ],
+    "name": "RoadRash64Recompiled",
+    "game": "Road Rash 64",
+    "categories": [
+     "Nintendo 64"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "gitlab",
+     "path": "linkssy4/road-rash-64-recompiled"
+    },
+    "description": "RoadRash64Recompiled brings Road Rash 64 to PC.",
+    "developer": "linkssy2",
+    "targets": [
+     "Windows",
+     "Linux"
+    ],
+    "catalogVersion": "v1.5.2",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/roadrash64-roadrash64recompiled"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/f2ea99b9c3a3e41810b7-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "kingzmanh/robot-city-pc-native",
     "aliases": [
      "quiver:isaac-asimov-s-robot-city-robot-city-pc-native"
@@ -148864,7 +149097,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.0",
+    "catalogVersion": "v1.1.0",
     "links": [
      {
       "label": "Quiver",
@@ -150409,7 +150642,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.0.6",
+    "catalogVersion": "v0.0.7",
     "links": [
      {
       "label": "Quiver",
@@ -151464,7 +151697,7 @@
      "Android",
      "iOS"
     ],
-    "catalogVersion": "v0.5.517",
+    "catalogVersion": "v0.5.519",
     "links": [
      {
       "label": "Quiver",
@@ -151922,7 +152155,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.2.8",
+    "catalogVersion": "v1.3.1",
     "links": [
      {
       "label": "Quiver",
@@ -152450,7 +152683,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.21.0",
+    "catalogVersion": "v0.22.0",
     "links": [
      {
       "label": "Quiver",
@@ -153401,7 +153634,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.12.0",
+    "catalogVersion": "v0.12.1",
     "links": [
      {
       "label": "Quiver",
@@ -154871,7 +155104,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.2.45",
+    "catalogVersion": "v1.2.46",
     "links": [
      {
       "label": "Quiver",
@@ -155033,7 +155266,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "0.9.11",
+    "catalogVersion": "0.9.12",
     "links": [
      {
       "label": "Quiver",
@@ -155101,7 +155334,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "Pre-release-shadPS4-2026-12-29-c8cca1063f9f821761dde6dbda08a19781f121de",
+    "catalogVersion": "Pre-release-shadPS4-2026-12-30-ad65e12b89e810c250d5d22444b08947c7cc2f8d",
     "links": [
      {
       "label": "Quiver",
@@ -155170,7 +155403,7 @@
      "macOS",
      "Android"
     ],
-    "catalogVersion": "v0.80.4",
+    "catalogVersion": "v0.80.5",
     "links": [
      {
       "label": "Quiver",
@@ -155831,7 +156064,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.1.16",
+    "catalogVersion": "v0.1.17",
     "links": [
      {
       "label": "Quiver",
@@ -158185,7 +158418,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v2.0.3",
+    "catalogVersion": "v2.1.0",
     "links": [
      {
       "label": "Quiver",
@@ -158481,7 +158714,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.9.0-beta.3",
+    "catalogVersion": "v0.9.0-beta.4",
     "links": [
      {
       "label": "Quiver",
@@ -158513,7 +158746,7 @@
     "targets": [
      "Android"
     ],
-    "catalogVersion": "v0.3.5",
+    "catalogVersion": "v0.3.6",
     "links": [
      {
       "label": "Quiver",
@@ -158682,7 +158915,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.9.2",
+    "catalogVersion": "v0.9.3",
     "links": [
      {
       "label": "Quiver",
@@ -158913,7 +159146,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "nightly-20261229-6ef0948",
+    "catalogVersion": "nightly-20261230-76f68d5",
     "links": [
      {
       "label": "Quiver",
@@ -162649,7 +162882,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.6.0",
+    "catalogVersion": "v0.6.1",
     "links": [
      {
       "label": "Quiver",
@@ -163246,7 +163479,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.4.3",
+    "catalogVersion": "v0.5.0",
     "links": [
      {
       "label": "Quiver",
@@ -164587,7 +164820,7 @@
     "description": "SSARecomp-Android is an Android port of Skylanders: Spyro's Adventure featuring touch controls and a Vulkan driver for Adreno GPUs.",
     "developer": "PixDel",
     "targets": [],
-    "catalogVersion": "v0.5.7",
+    "catalogVersion": "v0.5.8",
     "links": [
      {
       "label": "Quiver",
@@ -164916,7 +165149,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v1.5.6",
+    "catalogVersion": "v1.5.7",
     "links": [
      {
       "label": "Quiver",
@@ -168050,7 +168283,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "dev-2026-12-29-achievement-milestones-3183904",
+    "catalogVersion": "dev-2026-12-30-which-wiggler-9f6d7ef",
     "links": [
      {
       "label": "Quiver",
@@ -168409,7 +168642,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.2.0",
+    "catalogVersion": "v1.3.0",
     "links": [
      {
       "label": "Quiver",
@@ -170490,7 +170723,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.2.35",
+    "catalogVersion": "v0.2.36",
     "links": [
      {
       "label": "Quiver",
@@ -172754,7 +172987,7 @@
       "url": "https://quiverlauncher.com/apps/tempest-collection"
      }
     ],
-    "image": "https://github.com/jedeyesniv-art/Tempest-Collection/blob/main/art/steam/capsule_600x900.png",
+    "image": "https://cdn.quiverlauncher.com/art/v1/b1ccd344d825543909d1-capsule.webp",
     "sources": [
      "quiver"
     ]
@@ -173983,7 +174216,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v1.3.0",
+    "catalogVersion": "v1.3.1",
     "links": [
      {
       "label": "Quiver",
@@ -174767,7 +175000,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.8.3",
+    "catalogVersion": "v0.9.0",
     "links": [
      {
       "label": "Quiver",
@@ -177406,7 +177639,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.6.7",
+    "catalogVersion": "v1.6.9",
     "links": [
      {
       "label": "Quiver",
@@ -177569,7 +177802,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.4.2-beta",
+    "catalogVersion": "v0.4.3-beta",
     "links": [
      {
       "label": "Quiver",
@@ -180811,7 +181044,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.49.1",
+    "catalogVersion": "v0.50.0",
     "links": [
      {
       "label": "Quiver",
@@ -180841,7 +181074,7 @@
     "description": "Trivarda is a Rust recompilation of The Settlers 3 for PC that runs without Wine or an emulator.",
     "developer": "pietrondo",
     "targets": [],
-    "catalogVersion": "v0.1.18",
+    "catalogVersion": "v0.1.19",
     "links": [
      {
       "label": "Quiver",
@@ -181140,7 +181373,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.1.1",
+    "catalogVersion": "v0.2.0",
     "links": [
      {
       "label": "Quiver",
@@ -181634,7 +181867,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.1.0-windows-setup.1",
+    "catalogVersion": "v1.0.0",
     "links": [
      {
       "label": "Quiver",
@@ -182194,7 +182427,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "1.4.1",
+    "catalogVersion": "1.4.2",
     "links": [
      {
       "label": "Quiver",
@@ -182460,7 +182693,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "0.3.3",
+    "catalogVersion": "0.3.4",
     "links": [
      {
       "label": "Quiver",
@@ -183368,7 +183601,7 @@
     "targets": [
      "iOS"
     ],
-    "catalogVersion": "0.1.3",
+    "catalogVersion": "0.1.4",
     "links": [
      {
       "label": "Quiver",
@@ -184261,6 +184494,39 @@
     ]
    },
    {
+    "id": "gitlab:linkssy4/urban-chaos-riot-response-burner-edition",
+    "aliases": [
+     "quiver:urban-chaos-riot-response-urban-chaos-riot-response-burner-edition"
+    ],
+    "name": "Urban Chaos Riot Response Burner Edition",
+    "game": "Urban Chaos: Riot Response",
+    "categories": [
+     "Xbox"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "gitlab",
+     "path": "linkssy4/Urban-Chaos-Riot-Response-Burner-Edition"
+    },
+    "description": "Urban Chaos Riot Response Burner Edition is a PC port of Urban Chaos: Riot Response with PC rendering and input improvements.",
+    "developer": "linkssy2",
+    "targets": [
+     "Windows",
+     "Linux"
+    ],
+    "catalogVersion": "v0.5.6",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/urban-chaos-riot-response-urban-chaos-riot-response-burner-edition"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/a4e1d0298373986cf784-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "thiagordsfx/urban-reign-recomp",
     "aliases": [
      "quiver:urban-reign-urban-reign-pc-port"
@@ -184777,7 +185043,7 @@
      "Linux",
      "macOS"
     ],
-    "catalogVersion": "v0.4.3",
+    "catalogVersion": "v0.5.0",
     "links": [
      {
       "label": "Quiver",
@@ -185237,7 +185503,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v1.0.94",
+    "catalogVersion": "v1.0.95",
     "links": [
      {
       "label": "Quiver",
@@ -185570,7 +185836,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v0.11.0-alpha2",
+    "catalogVersion": "v0.10.0-alpha8",
     "links": [
      {
       "label": "Quiver",
@@ -185603,7 +185869,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.4.1",
+    "catalogVersion": "v0.4.2",
     "links": [
      {
       "label": "Quiver",
@@ -185970,7 +186236,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.1.20-beta.1",
+    "catalogVersion": "v0.1.20",
     "links": [
      {
       "label": "Quiver",
@@ -187421,7 +187687,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v0.10.2",
+    "catalogVersion": "v0.11.1",
     "links": [
      {
       "label": "Quiver",
@@ -188771,6 +189037,39 @@
     ]
    },
    {
+    "id": "gitlab:linkssy4/wet-wetter-edition",
+    "aliases": [
+     "quiver:wet-wet-wetter-edition"
+    ],
+    "name": "Wet: Wetter Edition",
+    "game": "WET",
+    "categories": [
+     "Xbox 360"
+    ],
+    "type": "recompilation",
+    "repo": {
+     "host": "gitlab",
+     "path": "linkssy4/Wet-Wetter-Edition"
+    },
+    "description": "Wet: Wetter Edition is a Windows and Linux port of WET that adds mouse aiming, controller support, and ultrawide resolution.",
+    "developer": "linkssy2",
+    "targets": [
+     "Windows",
+     "Linux"
+    ],
+    "catalogVersion": "v0.1.4",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/wet-wet-wetter-edition"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/3a2ca8d837868f803f1e-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "nikolaygorb/wetrecomp",
     "aliases": [
      "quiver:wet-recomp"
@@ -188790,7 +189089,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "2.7",
+    "catalogVersion": "2.8",
     "links": [
      {
       "label": "Quiver",
@@ -189455,7 +189754,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v1.3.0",
+    "catalogVersion": "v1.3.1",
     "links": [
      {
       "label": "Quiver",
@@ -189717,7 +190016,7 @@
      "Windows",
      "macOS"
     ],
-    "catalogVersion": "v1.6.1",
+    "catalogVersion": "v1.6.2",
     "links": [
      {
       "label": "Quiver",
@@ -190207,7 +190506,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.6.9",
+    "catalogVersion": "v0.7.1",
     "links": [
      {
       "label": "Quiver",
@@ -190666,7 +190965,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "v3.1.59",
+    "catalogVersion": "v3.1.60",
     "links": [
      {
       "label": "Quiver",
@@ -191740,7 +192039,7 @@
      "Windows",
      "Linux"
     ],
-    "catalogVersion": "v0.5.29",
+    "catalogVersion": "v0.5.34",
     "links": [
      {
       "label": "Quiver",
@@ -192395,7 +192694,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "20261230.0",
+    "catalogVersion": "20261230.1",
     "links": [
      {
       "label": "Quiver",
@@ -192493,7 +192792,7 @@
      "Linux",
      "Windows"
     ],
-    "catalogVersion": "v2026.12.28.0",
+    "catalogVersion": "v2026.12.30.0",
     "links": [
      {
       "label": "Quiver",
@@ -192957,7 +193256,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.2.2",
+    "catalogVersion": "v0.2.3",
     "links": [
      {
       "label": "Quiver",
@@ -193248,7 +193547,7 @@
     "targets": [
      "Windows"
     ],
-    "catalogVersion": "v0.2.4",
+    "catalogVersion": "v0.2.5",
     "links": [
      {
       "label": "Quiver",
@@ -195146,6 +195445,39 @@
     ]
    },
    {
+    "id": "verdite-project/zeptar",
+    "aliases": [
+     "quiver:shadow-tower-zeptar"
+    ],
+    "name": "Zeptar",
+    "game": "Shadow Tower",
+    "categories": [
+     "PlayStation"
+    ],
+    "type": "port",
+    "repo": {
+     "host": "github",
+     "path": "verdite-project/zeptar"
+    },
+    "description": "Zeptar is a native PC port of Shadow Tower built from its decompilation, featuring widescreen support, adjustable resolution, and modern controls.",
+    "developer": "verdite-project",
+    "targets": [
+     "Windows",
+     "Linux"
+    ],
+    "catalogVersion": "v0.1.0",
+    "links": [
+     {
+      "label": "Quiver",
+      "url": "https://quiverlauncher.com/apps/shadow-tower-zeptar"
+     }
+    ],
+    "image": "https://cdn.quiverlauncher.com/art/v1/6c61a547a436bf59116d-capsule.webp",
+    "sources": [
+     "quiver"
+    ]
+   },
+   {
     "id": "real-gecko/zero-tolerance",
     "aliases": [
      "quiver:zero-tolerance-zero-tolerance-recomp"
@@ -195810,7 +196142,7 @@
      "macOS",
      "Windows"
     ],
-    "catalogVersion": "3.0.0-prerelease.248+2026-12-25",
+    "catalogVersion": "3.0.0-prerelease.249+2026-12-29",
     "links": [
      {
       "label": "Quiver",
@@ -195890,7 +196222,7 @@
   ]
  },
  "mister": {
-  "updatedAt": "2026-12-29T22:17:00.247Z",
+  "updatedAt": "2026-12-30T17:49:03.472Z",
   "projects": [
    {
     "id": "mister-devel/3b1",
@@ -211833,7 +212165,7 @@
     "developer": "TheJesusFish",
     "updateAll": "optional",
     "updateAllDb": "Dual RAM Console Cores",
-    "catalogDate": "2026-12-29",
+    "catalogDate": "2026-12-30",
     "links": [],
     "sources": [
      "mister"
@@ -211869,7 +212201,7 @@
   ]
  },
  "pocket": {
-  "updatedAt": "2026-12-30T06:53:57.680Z",
+  "updatedAt": "2026-12-30T17:49:03.472Z",
   "projects": [
    {
     "id": "emdavfpga-code/openfpga-alpha96v#ar-alpha96v",
@@ -212323,11 +212655,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.0.0",
-    "catalogDate": "2026-12-06",
+    "catalogVersion": "1.1.0",
+    "catalogDate": "2026-12-30",
     "download": {
-     "label": "Pocket 1.0.0",
-     "url": "https://github.com/dennisbohn/openfpga-model1/releases/download/v1.0.0/Chainy.Model1_1.0.0.zip"
+     "label": "Pocket 1.1.0",
+     "url": "https://github.com/dennisbohn/openfpga-model1/releases/download/v1.1.0/Chainy.Model1_1.1.0.zip"
     },
     "links": [
      {
@@ -217744,11 +218076,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.0.1",
-    "catalogDate": "2026-12-26",
+    "catalogVersion": "1.0.2",
+    "catalogDate": "2026-12-30",
     "download": {
-     "label": "Pocket 1.0.1",
-     "url": "https://github.com/RndMnkIII/World-Rally-2-Pocket/releases/download/v1.0.1/World-Rally-2-Analogizer-v1.0.1.zip"
+     "label": "Pocket 1.0.2",
+     "url": "https://github.com/RndMnkIII/World-Rally-2-Pocket/releases/download/v1.0.2/World-Rally-2-Analogizer-v1.0.2.zip"
     },
     "links": [
      {
@@ -217783,11 +218115,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.0.2",
-    "catalogDate": "2026-12-26",
+    "catalogVersion": "1.0.3",
+    "catalogDate": "2026-12-30",
     "download": {
-     "label": "Pocket 1.0.2",
-     "url": "https://github.com/RndMnkIII/World-Rally-Pocket/releases/download/v1.0.2/World-Rally-Analogizer-v1.0.2.zip"
+     "label": "Pocket 1.0.3",
+     "url": "https://github.com/RndMnkIII/World-Rally-Pocket/releases/download/v1.0.3/World-Rally-Analogizer-v1.0.3.zip"
     },
     "links": [
      {
@@ -219031,11 +219363,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.1.1",
-    "catalogDate": "2026-12-28",
+    "catalogVersion": "1.1.2",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 1.1.1",
-     "url": "https://github.com/openfpgaOS/Doom/releases/download/heretic-v1.1.1/heretic-v1.1.1.zip"
+     "label": "Pocket 1.1.2",
+     "url": "https://github.com/openfpgaOS/Doom/releases/download/heretic-v1.1.2/heretic-v1.1.2.zip"
     },
     "links": [
      {
@@ -219070,11 +219402,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.1.1",
-    "catalogDate": "2026-12-28",
+    "catalogVersion": "1.1.3",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 1.1.1",
-     "url": "https://github.com/openfpgaOS/Doom/releases/download/hexen-v1.1.1/hexen-v1.1.1.zip"
+     "label": "Pocket 1.1.3",
+     "url": "https://github.com/openfpgaOS/Doom/releases/download/hexen-v1.1.3/hexen-v1.1.3.zip"
     },
     "links": [
      {
@@ -219109,11 +219441,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.1.1",
-    "catalogDate": "2026-12-28",
+    "catalogVersion": "1.1.3",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 1.1.1",
-     "url": "https://github.com/openfpgaOS/Duke3D/releases/download/duke3d-v1.1.1/duke3d-v1.1.1.zip"
+     "label": "Pocket 1.1.3",
+     "url": "https://github.com/openfpgaOS/Duke3D/releases/download/duke3d-v1.1.3/duke3d-v1.1.3.zip"
     },
     "links": [
      {
@@ -219148,11 +219480,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.1.1",
-    "catalogDate": "2026-12-28",
+    "catalogVersion": "1.1.3",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 1.1.1",
-     "url": "https://github.com/openfpgaOS/ScummVM/releases/download/scummvm-v1.1.1/scummvm-v1.1.1.zip"
+     "label": "Pocket 1.1.3",
+     "url": "https://github.com/openfpgaOS/ScummVM/releases/download/scummvm-v1.1.3/scummvm-v1.1.3.zip"
     },
     "links": [
      {
@@ -219226,11 +219558,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.1.1",
-    "catalogDate": "2026-12-28",
+    "catalogVersion": "1.1.3",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 1.1.1",
-     "url": "https://github.com/openfpgaOS/Quake/releases/download/quake-v1.1.1/quake-v1.1.1.zip"
+     "label": "Pocket 1.1.3",
+     "url": "https://github.com/openfpgaOS/Quake/releases/download/quake-v1.1.3/quake-v1.1.3.zip"
     },
     "links": [
      {
@@ -220647,6 +220979,45 @@
     ]
    },
    {
+    "id": "bazset/openfpga_bazset#bazset-capcomz80",
+    "aliases": [
+     "pocket:bazset-capcomz80"
+    ],
+    "name": "bazset.CapcomZ80 (Pocket)",
+    "game": "Capcom Z80 Multicore",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "bazset/OpenFPGA_BAZSET"
+    },
+    "description": "openFPGA arcade multi core · Capcom 1984",
+    "developer": "bazset",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-29",
+    "download": {
+     "label": "Pocket 1.0.0",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/d19da1324abc34dffa74d50123ac4c5f3728d310/CapcomZ80/CapcomZ80_Pocket.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
     "id": "bazset/openfpga_bazset#bazset-chacknpop",
     "aliases": [
      "pocket:bazset-chacknpop"
@@ -220959,6 +221330,45 @@
     ]
    },
    {
+    "id": "bazset/openfpga_bazset#bazset-dynamiteduke",
+    "aliases": [
+     "pocket:bazset-dynamiteduke"
+    ],
+    "name": "bazset.DynamiteDuke (Pocket)",
+    "game": "Seibu Dynamite Duke Multicore",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "bazset/OpenFPGA_BAZSET"
+    },
+    "description": "openFPGA arcade multi core · Seibu Kaihatsu 1989",
+    "developer": "bazset",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-30",
+    "download": {
+     "label": "Pocket 1.0.0",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/39164f5f9ddd38b8cb733de2b9afe999794a334c/DynamiteDuke/DynamiteDuke_Pocket.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
     "id": "bazset/openfpga_bazset#bazset-expro02",
     "aliases": [
      "pocket:bazset-expro02"
@@ -221159,7 +221569,7 @@
      "pocket:bazset-iremm62"
     ],
     "name": "bazset.IremM62 (Pocket)",
-    "game": "Irem M62",
+    "game": "Irem M62 Multicore",
     "categories": [
      "Analogue Pocket"
     ],
@@ -221176,11 +221586,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.0.2",
-    "catalogDate": "2026-12-13",
+    "catalogVersion": "1.0.3",
+    "catalogDate": "2026-12-30",
     "download": {
-     "label": "Pocket 1.0.2",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Irem_M62/IremM62_Pocket.zip"
+     "label": "Pocket 1.0.3",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/7e448ebb6b4772f2556f8df470f744913713470c/Irem_M62/IremM62_Pocket.zip"
     },
     "links": [
      {
@@ -221310,6 +221720,45 @@
     ]
    },
    {
+    "id": "bazset/openfpga_bazset#bazset-konamiscramble",
+    "aliases": [
+     "pocket:bazset-konamiscramble"
+    ],
+    "name": "bazset.KonamiScramble (Pocket)",
+    "game": "Konami Scramble",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "bazset/OpenFPGA_BAZSET"
+    },
+    "description": "openFPGA arcade multi core · Konami 1981",
+    "developer": "bazset",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-30",
+    "download": {
+     "label": "Pocket 1.0.0",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/cd8f1f3764532e0102f8575974e7cd92e421e1d8/Konami_Scramble/KonamiScramble_Pocket.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
     "id": "bazset/openfpga_bazset#bazset-krull",
     "aliases": [
      "pocket:bazset-krull"
@@ -221376,6 +221825,45 @@
     "download": {
      "label": "Pocket 1.0.1",
      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
+    "id": "bazset/openfpga_bazset#bazset-leland",
+    "aliases": [
+     "pocket:bazset-leland"
+    ],
+    "name": "bazset.Leland (Pocket)",
+    "game": "Leland Multicore",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "bazset/OpenFPGA_BAZSET"
+    },
+    "description": "openFPGA arcade multi core · Leland 1989",
+    "developer": "bazset",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-30",
+    "download": {
+     "label": "Pocket 1.0.0",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/f72996cc36f920cedf38af6a49da49bf363acf19/Leland/Leland_Pocket.zip"
     },
     "links": [
      {
@@ -221493,6 +221981,45 @@
     "download": {
      "label": "Pocket 1.0.0",
      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Meikyu_Jima/MeikyuJima_Pocket.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
+    "id": "bazset/openfpga_bazset#bazset-midwaymcr",
+    "aliases": [
+     "pocket:bazset-midwaymcr"
+    ],
+    "name": "bazset.MidwayMCR (Pocket)",
+    "game": "Bally Midway MCR Multicore",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "bazset/OpenFPGA_BAZSET"
+    },
+    "description": "openFPGA arcade multi core · Bally Midway 1981",
+    "developer": "bazset",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-29",
+    "download": {
+     "label": "Pocket 1.0.0",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/32b138a58ab267de9bfd9967ab4bc190a751bb88/MidwayMCR/MidwayMCR_Pocket.zip"
     },
     "links": [
      {
@@ -221649,6 +222176,45 @@
     "download": {
      "label": "Pocket 1.0.0",
      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/fee4e1312cdffaeb203ecef9b809db50b3b1c5d0/NamcoSystem1/NamcoSystem1_Pocket.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
+    "id": "bazset/openfpga_bazset#bazset-nichibutsuarmedf",
+    "aliases": [
+     "pocket:bazset-nichibutsuarmedf"
+    ],
+    "name": "bazset.NichibutsuArmedF (Pocket)",
+    "game": "Nichibutsu Armed F",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "bazset/OpenFPGA_BAZSET"
+    },
+    "description": "openFPGA arcade multi core · Nichibutsu 1988",
+    "developer": "bazset",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-30",
+    "download": {
+     "label": "Pocket 1.0.0",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a14c7887e9c47120513b3af84d8fada5052b14d5/NichibutsuArmedF/NichibutsuArmedF_Pocket.zip"
     },
     "links": [
      {
@@ -222051,6 +222617,45 @@
     ]
    },
    {
+    "id": "bazset/openfpga_bazset#bazset-snk68",
+    "aliases": [
+     "pocket:bazset-snk68"
+    ],
+    "name": "bazset.SNK68 (Pocket)",
+    "game": "SNK 68K Multicore",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "bazset/OpenFPGA_BAZSET"
+    },
+    "description": "openFPGA arcade multi core · SNK 1988",
+    "developer": "bazset",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-30",
+    "download": {
+     "label": "Pocket 1.0.0",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/f130724828553864cc53905804715629afe3145a/SNK68/SNK68_Pocket.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
     "id": "bazset/openfpga_bazset#bazset-segasystem12",
     "aliases": [
      "pocket:bazset-segasystem12"
@@ -222329,7 +222934,7 @@
      "pocket:bazset-taitof2"
     ],
     "name": "bazset.TaitoF2 (Pocket)",
-    "game": "Taito F2",
+    "game": "Taito F2 Multicore",
     "categories": [
      "Analogue Pocket"
     ],
@@ -222346,11 +222951,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.0.1",
-    "catalogDate": "2026-12-13",
+    "catalogVersion": "1.0.2",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 1.0.1",
-     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Taito_F2/Taito_F2_Pocket.zip"
+     "label": "Pocket 1.0.2",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0089264d913643cbf50b0220636f4d73a643094c/Taito_F2/Taito_F2_Pocket.zip"
     },
     "links": [
      {
@@ -222624,6 +223229,45 @@
     "download": {
      "label": "Pocket 1.0.0",
      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
+    "id": "bazset/openfpga_bazset#bazset-williams",
+    "aliases": [
+     "pocket:bazset-williams"
+    ],
+    "name": "bazset.Williams (Pocket)",
+    "game": "Williams Multicore",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "bazset/OpenFPGA_BAZSET"
+    },
+    "description": "openFPGA arcade multi core · Williams 1980",
+    "developer": "bazset",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "1.0.0",
+    "catalogDate": "2026-12-29",
+    "download": {
+     "label": "Pocket 1.0.0",
+     "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/3006969983c6a7618e4ce64a4c37b6b21e30418f/Williams/Williams_Pocket.zip"
     },
     "links": [
      {
@@ -227201,6 +227845,46 @@
     ]
    },
    {
+    "id": "jotego/jtbin#jotego-jtargus",
+    "aliases": [
+     "pocket:jotego-jtargus"
+    ],
+    "name": "jotego.jtargus (Pocket)",
+    "game": "jtargus",
+    "categories": [
+     "Analogue Pocket"
+    ],
+    "type": "core",
+    "tags": [
+     "FPGA",
+     "License required"
+    ],
+    "repo": {
+     "host": "github",
+     "path": "jotego/jtbin"
+    },
+    "description": "openFPGA arcade core · JT FPGA 2026",
+    "developer": "jotego",
+    "targets": [
+     "Analogue Pocket"
+    ],
+    "catalogVersion": "7ee9bd0",
+    "catalogDate": "2026-12-27",
+    "download": {
+     "label": "Pocket 7ee9bd0",
+     "url": "https://raw.githubusercontent.com/jotego/jtbin/149b149f8c896b719e41140294c4d4d161ee0063/pocket/zips/jotego.jtargus.zip"
+    },
+    "links": [
+     {
+      "label": "openFPGA inventory",
+      "url": "https://openfpga-cores-inventory.github.io/analogue-pocket/"
+     }
+    ],
+    "sources": [
+     "pocket"
+    ]
+   },
+   {
     "id": "jotego/jtbin#jotego-jtbiocom",
     "aliases": [
      "pocket:jotego-jtbiocom"
@@ -230737,11 +231421,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.3.6",
+    "catalogVersion": "0.3.9",
     "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 0.3.6",
-     "url": "https://github.com/laserrapt0r/openfpga-roadrash/releases/download/v0.3.6/roadrash-pocket-v0.3.6.zip"
+     "label": "Pocket 0.3.9",
+     "url": "https://github.com/laserrapt0r/openfpga-roadrash/releases/download/v0.3.9/roadrash-pocket-v0.3.9.zip"
     },
     "links": [
      {
@@ -234490,11 +235174,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.2.0",
-    "catalogDate": "2026-12-24",
+    "catalogVersion": "0.3.0",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 0.2.0",
-     "url": "https://github.com/syltendo/openfpga-bomberman/releases/download/v0.2.0/bomberman-pocket-v0.2.0.zip"
+     "label": "Pocket 0.3.0",
+     "url": "https://github.com/syltendo/openfpga-bomberman/releases/download/v0.3.0/bomberman-pocket-v0.3.0.zip"
     },
     "links": [
      {
@@ -234529,11 +235213,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.3.0",
-    "catalogDate": "2026-12-28",
+    "catalogVersion": "0.4.0",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 0.3.0",
-     "url": "https://github.com/syltendo/openfpga-gradius/releases/download/v0.3.0/gradius-pocket-v0.3.0.zip"
+     "label": "Pocket 0.4.0",
+     "url": "https://github.com/syltendo/openfpga-gradius/releases/download/v0.4.0/gradius-pocket-v0.4.0.zip"
     },
     "links": [
      {
@@ -234607,11 +235291,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.1.3",
-    "catalogDate": "2026-12-21",
+    "catalogVersion": "0.2.0",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 0.1.3",
-     "url": "https://github.com/syltendo/openfpga-salamander/releases/download/v0.1.3/salamander-pocket-v0.1.3.zip"
+     "label": "Pocket 0.2.0",
+     "url": "https://github.com/syltendo/openfpga-salamander/releases/download/v0.2.0/salamander-pocket-v0.2.0.zip"
     },
     "links": [
      {
@@ -234646,11 +235330,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.2.1",
-    "catalogDate": "2026-12-28",
+    "catalogVersion": "1.2.3",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 1.2.1",
-     "url": "https://github.com/openfpgaOS/Diablo/releases/download/diablo-v1.2.1/diablo-v1.2.1.zip"
+     "label": "Pocket 1.2.3",
+     "url": "https://github.com/openfpgaOS/Diablo/releases/download/diablo-v1.2.3/diablo-v1.2.3.zip"
     },
     "links": [
      {
@@ -234685,11 +235369,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "1.2.1",
-    "catalogDate": "2026-12-28",
+    "catalogVersion": "1.2.3",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 1.2.1",
-     "url": "https://github.com/openfpgaOS/Wolfenstein/releases/download/wolfenstein-v1.2.1/wolfenstein-v1.2.1.zip"
+     "label": "Pocket 1.2.3",
+     "url": "https://github.com/openfpgaOS/Wolfenstein/releases/download/wolfenstein-v1.2.3/wolfenstein-v1.2.3.zip"
     },
     "links": [
      {
@@ -234724,11 +235408,11 @@
     "targets": [
      "Analogue Pocket"
     ],
-    "catalogVersion": "0.6.1",
-    "catalogDate": "2026-12-28",
+    "catalogVersion": "0.7.0",
+    "catalogDate": "2026-12-29",
     "download": {
-     "label": "Pocket 0.6.1",
-     "url": "https://github.com/openfpgaOS/Half-Life/releases/download/halflife-v0.6.1/halflife-v0.6.1.zip"
+     "label": "Pocket 0.7.0",
+     "url": "https://github.com/openfpgaOS/Half-Life/releases/download/halflife-v0.7.0/halflife-v0.7.0.zip"
     },
     "links": [
      {
