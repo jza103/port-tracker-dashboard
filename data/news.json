@@ -1,6 +1,32 @@
 {
  "articles": [
   {
+   "title": "Unofficial PC port of GTA VI Suspect v3.2.2 fixes crashes on graphics cards AMD Radeon",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYm9mQXNZaGFuOVNneGhxajgyU3kyVWpUMkNhbGxmWFM3OHFhMS1hLUtfTFNlTkJMM0dNbXJEV0F0ZzNfYWhxdlNUR1hiVDBHSGxUanZHNE5jcGtULWVvZXZYbzYycThkZHhnLTZ6akZ6UVJ0ay11N3YtSU1VMVF1eEFxWUt3V0JtV0ZqWm9NRVlFYldMbVg5S05RQTJGUzB4Q1JYNVd1YlhmTVN3ZnhXalY1UkhNbjhWcHNBaUhUVQ?oc=5",
+   "date": "2026-12-31T03:04:02.000Z",
+   "source": "Google News",
+   "outlet": "GameGPU",
+   "summary": "",
+   "image": null,
+   "text": "Unofficial PC port of GTA VI Suspect v3.2.2 fixes crashes on graphics cards AMD Radeon - GameGPU Unofficial PC port of GTA VI Suspect v3.2.2 fixes crashes on graphics cards AMD Radeon GameGPU",
+   "repos": [],
+   "firstSeen": "2026-12-31T06:55:48.430Z"
+  },
+  {
+   "title": "FPGA Tetris Does It All Without a CPU",
+   "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
+   "date": "2026-12-31T00:00:21.000Z",
+   "source": "Hackaday",
+   "outlet": "Hackaday",
+   "summary": "Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]'s Tetris on a field-programmable gate array …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png",
+   "text": "FPGA Tetris Does It All Without a CPU Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]'s Tetris on a field-programmable gate array (FPGA) is along those lines, because the entire game state along with every pixel and sound is generated entirely in Verilog. It's a great example of the sort of thing an FPGA is capable of. The development board lacks only a joystick attachment. Verilog is a hardware description language (HDL) which defines digital circuits, logic components, and their interconnections. While [Dilshan]'s implementation of Tetris isn't literally made from a mass of digital logic chips, it's implementation on an FPGA chip is functionally identical. There is no processor, no software, no program memory and no frame buffer. The FPGA development board [Dilshan] uses is the Sipeed Tang Primer 20K, which is easily available and quite economical. Should you wish to try it out for yourself, the project's GitHub repository has everything you need. If you're curious about FPGAs in general, we have primers you might find helpful . FPGAs can be put to all sorts of uses, and getting started doesn't need to break the bank. You might be making your own Nintendo game boy in Verilog before you know it.",
+   "repos": [
+    "github:dilshan/fpga-tetris"
+   ],
+   "firstSeen": "2026-12-31T06:55:48.430Z"
+  },
+  {
    "title": "I CAN'T BELIEVE SF2HD IS AI SLOP... WHAT IS HAPPENING?!",
    "url": "https://www.youtube.com/watch?v=79-77Vet0Ls",
    "date": "2026-12-30T22:11:28.000Z",
@@ -32,7 +58,7 @@
    "outlet": "XDA",
    "summary": "The unofficial AI-assisted port features multiplayer bots, classic game modes, and 60fps.",
    "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/halo-3-browser-port-214b59cf8b3719703f05c416cf3022bc.jpg",
-   "text": "Someone brought Halo 3's iconic multiplayer to the web, and all 11 original maps are playable right in your browser Halo 3 has finally been given the browser port treatment. Stephen Jayakar recently ported Halo 3 , complete with its 11 OG maps and local network multiplayer, to the web. In a recent Reddit post , Jayakar outlines how they utilized an existing Halo 3 decompilation for the project.",
+   "text": "Someone brought Halo 3's iconic multiplayer to the web, and all 11 original maps are playable right in your browser Halo 3 has finally been given the browser port treatment. Stephen Jayakar has ported Halo 3 , complete with its 11 OG maps and local network multiplayer, to the web. In a recent Reddit post , Jayakar outlined how they utilized an existing Halo 3 decompilation for the project.",
    "repos": [
     "github:summers-aaron/halo-3",
     "github:stephenjayakar/halo3-webasm"
@@ -690,6 +716,18 @@
    "text": "Developer Claims GTA VI Code Recompiled to C; Graphics Translation Still Pending - Windows Forum Developer Claims GTA VI Code Recompiled to C; Graphics Translation Still Pending Windows Forum",
    "repos": [],
    "firstSeen": "2026-12-29T12:51:35.623Z"
+  },
+  {
+   "title": "Developer Claims GTA VI Code Recompiled to C; Graphics Translation Still Pending",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTDNxcGV2TWRaQ1ItUVd1ZG9zSzY3czFqYl9VOWNoVlY3UGlYMkVGYS1EMklRdTNWaWV2Nm5ZTTJkT1BxRHhHMXhfUFVQTzJvUFEyVVV0em9rMWZ0eGtLNmI0UEZqWFFBSllVSXoyY2xKNnI0V0FQOGI1VWR2SVhLNHhWS3NDWGMyZERLV0dqYW5nLUlEUDZxLTlDc3RfM3dLcEVjM0JKMklqQVJaUDlKa0lnTWtiUlhiSklncncwajc?oc=5",
+   "date": "2026-12-28T18:37:09.000Z",
+   "source": "Google News",
+   "outlet": "Windows Forum",
+   "summary": "",
+   "image": null,
+   "text": "Developer Claims GTA VI Code Recompiled to C; Graphics Translation Still Pending - Windows Forum Developer Claims GTA VI Code Recompiled to C; Graphics Translation Still Pending Windows Forum",
+   "repos": [],
+   "firstSeen": "2026-12-31T06:55:48.430Z"
   },
   {
    "title": "Chrono Trigger finally has the unofficial PC port I've always wanted, complete with 60fps and widescreen support",
